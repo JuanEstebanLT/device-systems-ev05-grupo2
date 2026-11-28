@@ -2,19 +2,19 @@
 
 **Empieza aquí:** [Flujo metodológico](00_Flujo_metodologico.md) · [Nomenclatura](00_Nomenclatura.md)
 
-> Copia de trabajo de la plantilla del instructor. Completar y contrastar con los criterios originales. No se han diseñado ni ejecutado pruebas. La nomenclatura INT y sus funcionalidades son propuestas del equipo.
+> Copia de trabajo. Las fases 01 a 04 están desarrolladas como diseño documental pendiente de revisión. No se han ejecutado pruebas. La nomenclatura INT y sus funcionalidades son propuestas del equipo.
 
 | Control del banco | Valor |
 |---|---|
 | Proyecto | Device Systems · EV05 · Equipo 2 |
 | Historia | HU-029 Informar el estado de los listados · RF-029 |
-| Versión del banco | 0.1 (borrador) |
-| Versión del producto | ___ |
+| Versión del banco | 1.0 (borrador completo; pendiente revisión) |
+| Versión del producto | Pendiente de identificar antes de ejecución |
 | Responsable de elaboración | Diego Bermúdez (previsto) |
 | Responsable de revisión | Manuela Córdoba Robledo (previsto; pendiente) |
-| Última actualización | __/__/____ |
+| Última actualización | 28/11/2026 |
 | Estado del artefacto | Borrador |
-| Estado de ejecución | No ejecutado |
+| Estado de ejecución | 17 casos No ejecutado |
 
 **Issue:** [#8](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/8) · **Criterios oficiales:** 5.
 
@@ -51,11 +51,11 @@ HU-029/
 
 | Artefacto | Formato | Ejemplo con tu historia |
 |---|---|---|
-| Escenario | `ESC-INT-LIS-NNN` | ___ |
-| Caso | `INT-LIS-NNN` | ___ |
-| Script | `SCR-INT-LIS-NNN` | ___ |
-| Dato | `D-NNN[A-D]` | ___ |
-| Incidencia | `INC-INT-LIS-NNN` | ___ |
+| Escenario | `ESC-INT-LIS-NNN` | `ESC-INT-LIS-001` |
+| Caso | `INT-LIS-NNN` | `INT-LIS-001` |
+| Script | `SCR-INT-LIS-NNN` | `SCR-INT-LIS-001` |
+| Dato | `D-NNN[A-D]` | `D-001` |
+| Incidencia | `INC-INT-LIS-NNN` | `INC-INT-LIS-001` |
 
 ## Estado de los artefactos
 

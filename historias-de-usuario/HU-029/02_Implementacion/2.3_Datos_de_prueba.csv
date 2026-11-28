@@ -1,2 +1,18 @@
-id_dato,caso,campo_1,campo_2,campo_3,campo_4,particion,resultado_esperado
-D-001,INT-LIS-001,,,,,,
+﻿dato,caso,perfil,fixture,condicion_valores_ficticios,resultado_esperado
+D-001,INT-LIS-001,Persona con acceso al listado,LISTA-ENSAYO-01; respuesta demorada,LISTA-ENSAYO-01; respuesta demorada,Se muestra estado de carga identificable mientras no llega respuesta; no se muestran datos previos como actuales.
+D-002,INT-LIS-002,Perfil autorizado,LISTA-ENSAYO-01 con REG-001,LISTA-ENSAYO-01 con REG-001,Se muestra el registro real devuelto y no otro dato.
+D-003,INT-LIS-003,Perfil autorizado,"LISTA-ENSAYO-02 con REG-001, REG-002 y REG-003","LISTA-ENSAYO-02 con REG-001, REG-002 y REG-003",Se muestran los registros devueltos conforme a consulta; no se agregan elementos ficticios.
+D-004,INT-LIS-004,Perfil autorizado,Consulta TERM-SIN-COINCIDENCIA; respuesta exitosa vacía,Consulta TERM-SIN-COINCIDENCIA; respuesta exitosa vacía,Se informa ausencia de coincidencias; no se anuncia fallo.
+D-005,INT-LIS-005,Perfil autorizado,Respuesta controlada de error con identificador TEST-LIS-005,Respuesta controlada de error con identificador TEST-LIS-005,Se comunica el error y se ofrece Reintentar; no se presenta vacío exitoso ni dato simulado.
+D-006,INT-LIS-006,Perfil autorizado,Interrupción controlada sin respuesta; no inventar código/ID,Interrupción controlada sin respuesta; no inventar código/ID,Se informa fallo y se ofrece Reintentar; no se simula éxito vacío.
+D-007,INT-LIS-007,Perfil autorizado,Primera respuesta error; segundo envío demorado,Primera respuesta error; segundo envío demorado,Se inicia una nueva solicitud y se vuelve a identificar carga hasta su respuesta.
+D-008,INT-LIS-008,Perfil autorizado,Primera respuesta error; segunda responde REG-101,Primera respuesta error; segunda responde REG-101,Se presentan los registros de la segunda respuesta y desaparece error obsoleto.
+D-009,INT-LIS-009,Perfil autorizado,Primera respuesta error; segunda respuesta exitosa vacía,Primera respuesta error; segunda respuesta exitosa vacía,"Se informa ausencia de coincidencias, no error."
+D-010,INT-LIS-010,Perfil autorizado,Error inicial y segundo error controlado,Error inicial y segundo error controlado,Se comunica nuevo fallo y la acción queda disponible conforme al diseño.
+D-011,INT-LIS-011,Perfil autorizado,Contador de solicitudes de ensayo; misma consulta,contador N; tras retry N+1,Contador aumenta en uno y se repite consulta vigente; no solo se redibuja aviso.
+D-012,INT-LIS-012,Perfil autorizado,Copia de solo lectura de registros antes/después; error seguido de retry,Copia de solo lectura de registros antes/después; error seguido de retry,"No se crean, actualizan ni eliminan registros."
+D-013,INT-LIS-013,Perfil autorizado y perfil sin permiso,Mismo listado protegido; sesiones separadas y datos de ensayo,listado protegido; perfiles separado,Reintento vuelve a aplicar permisos y no expone datos al perfil no autorizado.
+D-014,INT-LIS-014,Perfil autorizado,Error incluye TEST-LIS-014 según fixture,error con TEST-LIS-014,El aviso muestra exactamente el ID recibido para relacionar atención.
+D-015,INT-LIS-015,Perfil autorizado,Error sin identificador en la respuesta disponible,error sin ID,El aviso no crea ni muestra ID no recibido.
+D-016,INT-LIS-016,Perfil autorizado,Carga/error/reintento; teclado y lector disponibles,Carga/error/reintento; teclado y lector disponibles,"Estado/aviso se anuncia; control tiene nombre, foco visible y se activa por teclado."
+D-017,INT-LIS-017,Perfil autorizado,Misma consulta y build en dos tamaños,Misma consulta y build en dos tamaños,Mensajes y control Reintentar legibles y utilizables sin texto cortado/acción oculta.
