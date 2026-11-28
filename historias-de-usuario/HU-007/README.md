@@ -6,12 +6,12 @@ Banco de diseño de pruebas basado en HU-007, RF-007 y RN-007. No corresponde a 
 
 | Control del banco | Valor |
 |---|---|
-| Versión del banco | 0.3 (borrador corregido para revisión) |
+| Versión del banco | 0.4 (ajustes tras revisión interna; confirmación pendiente) |
 | Versión del producto | Pendiente de confirmar |
 | Responsable de elaboración | Juan Esteban Lezcano Tejada |
 | Revisor previsto | Manuela Córdoba Robledo |
-| Última actualización documental | 27/11/2026 |
-| Estado del artefacto | Borrador; revisión independiente pendiente |
+| Última actualización documental | 28/11/2026 |
+| Estado del artefacto | Borrador; cambios solicitados por Manuela, atendidos; confirmación interna y revisión externa pendientes |
 | Estado de ejecución | No ejecutado |
 | Issue | [#3](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/3) |
 
@@ -22,7 +22,7 @@ Banco de diseño de pruebas basado en HU-007, RF-007 y RN-007. No corresponde a 
 | Fase | Artefactos | Estado |
 |---|---|---|
 | 01 Preparación | [Análisis](01_Preparacion/1.1_Analisis_de_la_HU.md), [criterios](01_Preparacion/1.2_Criterios_de_aceptacion.md), [técnicas](01_Preparacion/1.3_Tipos_y_tecnicas_de_prueba.md), [escenarios](01_Preparacion/1.4_Escenarios_de_prueba.md) | Borrador elaborado |
-| 02 Implementación | [Plan](02_Implementacion/2.1_Plan_de_pruebas.md), [matriz](02_Implementacion/2.2_Matriz_de_trazabilidad.md), [datos](02_Implementacion/2.3_Datos_de_prueba.md), [CSV](02_Implementacion/2.3_Datos_de_prueba.csv), [índice de casos y scripts](02_Implementacion/2.4_Casos_de_prueba/00_Indice_de_casos.md), [ambiente](02_Implementacion/2.6_Ambiente_de_pruebas.md), [revisión](02_Implementacion/2.7_Revision_por_pares.md) | Borrador elaborado; ambiente y revisión pendientes |
+| 02 Implementación | [Plan](02_Implementacion/2.1_Plan_de_pruebas.md), [matriz](02_Implementacion/2.2_Matriz_de_trazabilidad.md), [datos](02_Implementacion/2.3_Datos_de_prueba.md), [CSV](02_Implementacion/2.3_Datos_de_prueba.csv), [índice de casos y scripts](02_Implementacion/2.4_Casos_de_prueba/00_Indice_de_casos.md), [ambiente](02_Implementacion/2.6_Ambiente_de_pruebas.md), [revisión](02_Implementacion/2.7_Revision_por_pares.md) | Borrador elaborado; ambiente y confirmación de revisión pendientes |
 | 03 Ejecución | [Preparación](03_Ejecucion/3.1_Preparacion_de_la_ejecucion.md), [registro](03_Ejecucion/3.2_Registro_de_ejecucion.md) | Documentación preparada; no ejecutado |
 | 04 Evaluación | [Incidencias](04_Evaluacion/4.1_Gestion_de_incidencias.md), [informe](04_Evaluacion/4.2_Informe_de_resultados.md), [mejora continua](04_Evaluacion/4.3_Plan_de_mejora_continua.md) | Evaluación documental; sin resultados observados |
 
@@ -39,7 +39,7 @@ Banco de diseño de pruebas basado en HU-007, RF-007 y RN-007. No corresponde a 
 | RNF | 2 con recorrido completo propuesto; RNF-002 parcial |
 | Casos ejecutados | 0/13 |
 
-La cobertura es provisional y no equivale a aceptación del producto. PA-01 a PA-03 y revisión del banco siguen pendientes. La observación del PR #13 sobre criterios faltantes en 4.2 se atendió; falta verificar el ajuste en revisión.
+La cobertura es provisional y no equivale a aceptación del producto. PA-01 a PA-03 siguen pendientes. Manuela confirmó en PR #14 el ajuste del informe 4.2 solicitado en PR #13. Las observaciones nuevas del PR #14 se atendieron en v0.4; falta nueva confirmación y revisión cruzada según lo reportado en PR #16. La regla 28 se traza a INT-NAV-004 sin sumar CA.
 
 ## Convención de identificadores
 
