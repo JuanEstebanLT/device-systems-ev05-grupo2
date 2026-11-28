@@ -6,7 +6,20 @@ Diseño y gestión de pruebas de software — SENA.
 
 Diseñar pruebas trazables a las historias de usuario de Device Systems, documentar escenarios, datos, casos y scripts, revisar los artefactos entre pares y presentar el diseño al cliente. La entrega corresponde al diseño de pruebas; no implica resultados de ejecución observados.
 
-La asignación oficial de historias al equipo está pendiente de confirmación. No se fija un subconjunto de HU hasta disponer de esa información.
+El equipo 2 trabaja el módulo **Permisos, navegación y estados de interfaz**: seis historias de usuario y 33 criterios de aceptación.
+
+## Product Backlog
+
+| Historia | Título | Issue | Responsable previsto | Revisor previsto | Criterios | Páginas |
+| --- | --- | --- | --- | --- | ---: | --- |
+| HU-007 | Presentar navegación según permisos | [#3](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/3) | @JuanEstebanLT | @robledocordoba123-cmyk | 7 | 14–15 |
+| HU-008 | Controlar el acceso a pantallas | [#4](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/4) | @robledocordoba123-cmyk | @diegobermudez098-can | 6 | 16–17 |
+| HU-025 | Mostrar el inicio según el perfil | [#7](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/7) | @diegobermudez098-can | @JuanEstebanLT | 5 | 52–53 |
+| HU-026 | Consultar información del servicio | [#5](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/5) | @JuanEstebanLT | @diegobermudez098-can | 5 | 54–55 |
+| HU-027 | Conservar los filtros en la dirección | [#6](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/6) | @robledocordoba123-cmyk | @JuanEstebanLT | 5 | 56–57 |
+| HU-029 | Informar el estado de los listados | [#8](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/8) | @diegobermudez098-can | @robledocordoba123-cmyk | 5 | 60–61 |
+
+El alcance de seis HU fue confirmado por el líder del equipo el 27 de noviembre de 2026 (hora de Colombia), tras la observación registrada por Manuela en el PR #2. La guía del 19 de noviembre mencionada en esa revisión no se ha contrastado directamente. La asignación efectiva de HU-025 y HU-029 a Diego está pendiente de que acepte la invitación al repositorio y GitHub permita asignarle issues. Los revisores son una distribución propuesta y no representan revisiones ya realizadas.
 
 ## Equipo
 
@@ -23,7 +36,7 @@ La asignación oficial de historias al equipo está pendiente de confirmación. 
 - [Milestones](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/milestones)
 - [Guía de contribución](CONTRIBUTING.md)
 
-El flujo es Backlog → Ready → In Progress → In Review → Done. Cada issue tiene un responsable y cada cambio se integra por pull request con revisión de otro integrante.
+El flujo es Backlog → Ready → In Progress → In Review → Done. Cada issue tiene un responsable previsto y cada cambio se integra por pull request con revisión de otro integrante.
 
 ## Organización documental
 
