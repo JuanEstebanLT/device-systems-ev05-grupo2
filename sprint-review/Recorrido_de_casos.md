@@ -1,13 +1,13 @@
 # Recorrido guiado · HU-007
 
 **Estado:** propuesta de presentación, sin ejecución.
-**Referencia de trabajo:** [PR #14](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/14), versión documental 0.2. La HU se elige por el riesgo de acceso excesivo y pérdida de funciones permitidas.
+**Referencia de trabajo:** [PR #14](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/14), versión documental 0.3 (borrador corregido). La HU se elige por el riesgo de acceso excesivo y pérdida de funciones permitidas.
 
 ## Cadena de navegación
 
-[Tablero #8](https://github.com/users/JuanEstebanLT/projects/8) → [issue #3](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/3) → [ficha HU-007](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/256b43c/historias-de-usuario/HU-007/README.md) → [criterios](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/256b43c/historias-de-usuario/HU-007/01_Preparacion/1.2_Criterios_de_aceptacion.md) → [matriz](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/256b43c/historias-de-usuario/HU-007/02_Implementacion/2.2_Matriz_de_trazabilidad.md) → caso → script → resultado esperado.
+[Tablero #8](https://github.com/users/JuanEstebanLT/projects/8) → [issue #3](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/3) → [ficha HU-007](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/6a1ee3b43efb1c440d8d332beb871edb253b1569/historias-de-usuario/HU-007/README.md) → [criterios](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/6a1ee3b43efb1c440d8d332beb871edb253b1569/historias-de-usuario/HU-007/01_Preparacion/1.2_Criterios_de_aceptacion.md) → [matriz](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/6a1ee3b43efb1c440d8d332beb871edb253b1569/historias-de-usuario/HU-007/02_Implementacion/2.2_Matriz_de_trazabilidad.md) → caso → script → resultado esperado.
 
-Los enlaces de diseño apuntan al commit de cierre de la HU-007; si se modifica el banco, actualizarlos al commit revisado. La matriz general provisional está en [PR #17](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/17).
+Los enlaces de diseño apuntan al commit corregido del PR #14. Si la revisión introduce cambios posteriores, actualizar al commit aprobado antes de la presentación. La matriz general provisional está en [PR #17](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/17).
 
 ## Caso habitual · INT-NAV-002
 
@@ -16,7 +16,7 @@ Los enlaces de diseño apuntan al commit de cierre de la HU-007; si se modifica 
 > Dado que tengo sesión con rol usuario, Cuando consulto el menú, Entonces se muestran las funciones permitidas de cuenta y consulta, incluida la solicitud de préstamo para mí y Mis préstamos, sin acciones de gestión de equipos, panel detallado ni devoluciones.
 
 - Riesgo: acceso excesivo o pérdida de funciones propias.
-- [Caso INT-NAV-002](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/256b43c/historias-de-usuario/HU-007/02_Implementacion/2.4_Casos_de_prueba/INT-NAV-002.md) · [Script SCR-INT-NAV-002](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/256b43c/historias-de-usuario/HU-007/02_Implementacion/2.5_Scripts_de_prueba/SCR-INT-NAV-002.md).
+- [Caso INT-NAV-002](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/6a1ee3b43efb1c440d8d332beb871edb253b1569/historias-de-usuario/HU-007/02_Implementacion/2.4_Casos_de_prueba/INT-NAV-002.md) · [Script SCR-INT-NAV-002](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/6a1ee3b43efb1c440d8d332beb871edb253b1569/historias-de-usuario/HU-007/02_Implementacion/2.5_Scripts_de_prueba/SCR-INT-NAV-002.md).
 - Datos: D-002; cuenta ficticia U01, rol usuario, sesión vigente. No se emplean credenciales reales.
 - Condiciones previas: ambiente QA autorizado, versión y rutas registradas, punto de control restaurado y perfil confirmado. Ambiente todavía no confirmado.
 - Tipo de prueba: funcional, caja negra, tabla de decisión.
@@ -37,7 +37,7 @@ Postcondición: sesión de usuario permanece vigente. Evidencia futura: captura 
 > Dado que una función no se muestra porque mi rol no la permite, Cuando abro directamente su dirección, Entonces el control de acceso sigue aplicándose y la ocultación del menú no concede permiso.
 
 - Riesgo: acceso indebido a pantalla protegida.
-- [Caso INT-NAV-009](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/256b43c/historias-de-usuario/HU-007/02_Implementacion/2.4_Casos_de_prueba/INT-NAV-009.md) · [Script SCR-INT-NAV-009](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/256b43c/historias-de-usuario/HU-007/02_Implementacion/2.5_Scripts_de_prueba/SCR-INT-NAV-009.md).
+- [Caso INT-NAV-009](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/6a1ee3b43efb1c440d8d332beb871edb253b1569/historias-de-usuario/HU-007/02_Implementacion/2.4_Casos_de_prueba/INT-NAV-009.md) · [Script SCR-INT-NAV-009](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/6a1ee3b43efb1c440d8d332beb871edb253b1569/historias-de-usuario/HU-007/02_Implementacion/2.5_Scripts_de_prueba/SCR-INT-NAV-009.md).
 - Datos: D-009; cuenta ficticia U01, rol usuario; equipo ficticio E00; dirección real de edición pendiente de confirmar.
 - Condiciones previas: ambiente QA autorizado, versión y ruta verificadas, punto de control restaurado, sesión de U01 vigente, E00 registrado y cuenta de control autorizada disponible para consulta posterior.
 - Tipo de prueba: funcional, caja negra, tabla de decisión.
@@ -49,17 +49,17 @@ Postcondición: sesión de usuario permanece vigente. Evidencia futura: captura 
 | 3 | Inspeccionar la respuesta. | Acceso denegado; no se muestra edición ni se cierra la sesión por rol insuficiente. |
 | 4 | Consultar E00 con una cuenta de control autorizada. | Registro sin cambios respecto al punto de control. |
 
-Postcondición: E00 intacto y sesión U01 vigente. Evidencia futura: menú, dirección, rechazo y consulta de control. Estado: no ejecutado; cobertura parcial de CA-06 por confirmación de rutas y contrato. La comprobación complementaria de operación protegida se documenta en [INT-NAV-013](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/256b43c/historias-de-usuario/HU-007/02_Implementacion/2.4_Casos_de_prueba/INT-NAV-013.md). No inventar dirección, respuesta HTTP ni captura.
+Postcondición: E00 intacto y sesión U01 vigente. Evidencia futura: menú, dirección, rechazo y consulta de control. Estado: no ejecutado; cobertura parcial de CA-06 por confirmación de rutas y contrato. La comprobación complementaria de operación protegida se documenta en [INT-NAV-013](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/6a1ee3b43efb1c440d8d332beb871edb253b1569/historias-de-usuario/HU-007/02_Implementacion/2.4_Casos_de_prueba/INT-NAV-013.md). No inventar dirección, respuesta HTTP ni captura.
 
 ## Condiciones de calidad
 
 | Condición | Relación con el recorrido | Diseño complementario |
 |---|---|---|
 | RNF-002 | Comprobación del permiso y conservación de registros ante rechazo. | INT-NAV-009 e INT-NAV-013; parcial. |
-| RNF-004 | Controles identificables, alcanzables y activables con teclado. | [INT-NAV-011](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/256b43c/historias-de-usuario/HU-007/02_Implementacion/2.4_Casos_de_prueba/INT-NAV-011.md). |
-| RNF-005 | Acciones permitidas utilizables en computador y móvil. | [INT-NAV-012](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/256b43c/historias-de-usuario/HU-007/02_Implementacion/2.4_Casos_de_prueba/INT-NAV-012.md). |
+| RNF-004 | Controles identificables, alcanzables y activables con teclado. | [INT-NAV-011](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/6a1ee3b43efb1c440d8d332beb871edb253b1569/historias-de-usuario/HU-007/02_Implementacion/2.4_Casos_de_prueba/INT-NAV-011.md). |
+| RNF-005 | Acciones permitidas utilizables en computador y móvil. | [INT-NAV-012](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/6a1ee3b43efb1c440d8d332beb871edb253b1569/historias-de-usuario/HU-007/02_Implementacion/2.4_Casos_de_prueba/INT-NAV-012.md). |
 
-Los casos complementarios no se consideran ejecutados durante la exposición. [Datos CSV](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/256b43c/historias-de-usuario/HU-007/02_Implementacion/2.3_Datos_de_prueba.csv) · [Revisión por pares](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/256b43c/historias-de-usuario/HU-007/02_Implementacion/2.7_Revision_por_pares.md).
+Los casos complementarios no se consideran ejecutados durante la exposición. [Datos CSV](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/6a1ee3b43efb1c440d8d332beb871edb253b1569/historias-de-usuario/HU-007/02_Implementacion/2.3_Datos_de_prueba.csv) · [Revisión por pares](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/6a1ee3b43efb1c440d8d332beb871edb253b1569/historias-de-usuario/HU-007/02_Implementacion/2.7_Revision_por_pares.md).
 
 ## Pregunta al cliente
 
