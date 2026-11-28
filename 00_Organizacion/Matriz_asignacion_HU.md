@@ -15,10 +15,12 @@ Total: 6 HU, 33 CA; cada HU tiene un autor y una revisión interna distinta del 
 
 ## Revisión saliente
 
-| HU del Grupo 3 | Revisor propuesto Grupo 2 | Estado |
-|---|---|---|
-| HU-010, HU-011 | @JuanEstebanLT | Pendiente de acuerdo y acceso |
-| HU-012, HU-013 | @robledocordoba123-cmyk | Pendiente de acuerdo y acceso |
-| HU-022, HU-024 | @diegobermudez098-can | Pendiente de acuerdo y acceso |
+| HU del Grupo 3 | Revisor propuesto Grupo 2 | Issue | Estado |
+|---|---|---|---|
+| HU-010, HU-011 | @JuanEstebanLT | [#21](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/21) | Pendiente de acuerdo y acceso |
+| HU-012, HU-013 | @robledocordoba123-cmyk | [#22](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/22) | Pendiente de acuerdo y acceso |
+| HU-022, HU-024 | @diegobermudez098-can | [#23](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/23) | Pendiente de acuerdo y acceso |
 
 No se acredita asignación externa ni revisión realizada mientras no exista PR o registro verificable. Cada aprendiz debe presentar sus PR propias y al menos una revisión real.
+
+[Plan de migración por módulo](Plan_de_migracion_HU.md).

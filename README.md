@@ -36,7 +36,7 @@ Alcance confirmado directamente en GA-220501096-05, EV05 pp. 17–23, documento 
 - [Milestones](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/milestones)
 - [Guía de contribución](CONTRIBUTING.md)
 
-Flujo actual Backlog / Ready → In Progress → In Review → Done; equivalentes a Pendiente → En curso → En revisión → Hecho de la guía. Adaptación de nombres y campos del Project pendiente. Los PR de HU solo se integran tras aprobación de Grupo 1; revisión interna previa.
+Flujo del Project: Pendiente → Listo → En curso → En revisión → Hecho. El estado adicional Listo distingue tareas preparadas. Campos HU, Modulo, Iteracion y Esfuerzo estimado (h) configurados; 13 issues y 4 vistas (Tablero Scrum, Product Backlog, Sprint 1 y Revisión cruzada) al 28/11/2026. Iteración candidata y estimaciones iniciales, no capacidad acordada. Los PR de HU solo se integran tras aprobación de Grupo 1; revisión interna previa.
 
 ## Organización documental
 
@@ -74,4 +74,4 @@ No publicar materiales originales del instructor sin autorización ni datos o cr
 
 ## Transición de estructura
 
-Conservar las rutas actuales mientras hay PR de HU abiertos. Plan de migración: carpetas de origen según guía, con `Proceso_Pruebas_HU-NNN_Nombre`, tras coordinar las ramas y validar los enlaces. No duplicar bancos ni moverlos unilateralmente. Ver [matriz](00_Organizacion/Matriz_asignacion_HU.md).
+Conservar las rutas actuales mientras hay PR de HU abiertos. Plan de migración: carpetas de origen según guía, con `Proceso_Pruebas_HU-NNN_Nombre`, tras coordinar las ramas y validar los enlaces. No duplicar bancos ni moverlos unilateralmente. Ver [matriz](00_Organizacion/Matriz_asignacion_HU.md) y [plan de migración](00_Organizacion/Plan_de_migracion_HU.md).

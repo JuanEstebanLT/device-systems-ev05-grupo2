@@ -48,3 +48,8 @@ Asignaciones de HU confirmadas en GitHub; reparto de exposición pendiente de co
 | HU-022, HU-024 | @diegobermudez098-can | Pendiente de acuerdo y acceso |
 
 El Grupo 1 revisa nuestras seis HU y designa personas; el Grupo 2 revisa todas las HU de Grupo 3. [Capacidad](../Sprint_1/Capacidad_QA.md) y [Sprint Backlog](../Sprint_1/Sprint_Backlog_QA.md) pendientes de acuerdo real. [Mapa de riesgos](../00_Organizacion/Mapa_de_riesgos.md) prevalece para el seguimiento actualizado.
+
+
+## Actualización de seguimiento · 28/11/2026
+
+Project #8 configurado con 22 campos, 13 issues, 4 vistas y estados en español; evidencia de configuración compartida por el líder. Revisiones salientes registradas en #21, #22 y #23, pendientes de acceso a Grupo 3. [Plan de migración](../00_Organizacion/Plan_de_migracion_HU.md) define rutas objetivo propuestas; no se ha movido ningún banco. PR #18 actualizado con guion v0.2 y retrospectiva preparada; sesión, ensayo y acuerdos reales pendientes. No cerrar #1 hasta confirmar accesos, estructura y aprobación.
