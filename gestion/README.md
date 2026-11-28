@@ -8,3 +8,8 @@ El [tablero del proyecto #8](https://github.com/users/JuanEstebanLT/projects/8) 
 - [Issue #11: matriz](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/11) y [#12: Sprint Review](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/12).
 
 No registrar fechas, acuerdos, aprobaciones ni ejecuciones no evidenciados.
+
+## Documentos oficiales de organización y planificación
+
+- [Organización](../00_Organizacion/Ficha_equipo_QA.md), [asignaciones](../00_Organizacion/Matriz_asignacion_HU.md), [riesgos](../00_Organizacion/Mapa_de_riesgos.md).
+- [Refinamiento](../Sprint_1/Acta_de_refinamiento.md), [capacidad](../Sprint_1/Capacidad_QA.md), [Sprint Backlog](../Sprint_1/Sprint_Backlog_QA.md).

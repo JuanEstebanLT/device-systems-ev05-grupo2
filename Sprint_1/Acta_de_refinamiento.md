@@ -1,0 +1,20 @@
+# Acta de refinamiento · Sprint 1
+
+Estado: registro preparatorio, no reunión acreditada. Fuente: GA-220501096-05, EV05, pp. 17–23; Historias de usuario de Device Systems. Corte 28/11/2026 (Colombia).
+
+## Hechos verificables
+
+Alcance de seis HU confirmado por guía p. 18 y asignaciones GitHub; cuatro PR de autoría publicadas al corte (#14, #15, #19, #20); HU-008 y HU-027 pendientes de publicación. Grupo 1 revisa Grupo 2, Grupo 2 revisa Grupo 3. Fecha reportada por Manuela en PR #16: diseño 02/12/2026 23:59 y Review 03/12/2026 14:30; cotejar Classroom. PDF Review especifica 15 min; Manuela reporta 20 min en Classroom, confirmar.
+
+## Preguntas al PO
+
+| ID | HU / tema | Pregunta | Responsable | Respuesta / evidencia |
+|---|---|---|---|---|
+| P-01 | 007/008 | ¿Rutas protegidas y contrato de rechazo autorizados? | Juan / Manuela | Pendiente |
+| P-02 | 026 | ¿Mapeo, unidades, metadatos y presentación ante respuesta incompleta o sin respuesta? | Juan | Pendiente |
+| P-03 | 025/029 | ¿Datos de referencia, alcance de últimos préstamos y recurso de respuesta controlada? | Diego | Pendiente |
+| P-04 | 027 | ¿Parámetros de URL y comportamiento con filtros según listado? | Manuela | Pendiente |
+| P-05 | Equipo | ¿Cuentas del instructor y revisores Grupo 1, repo del Grupo 3, clasificación exacta de módulos? | Líder | Pendiente |
+| P-06 | Sprint | ¿Disponibilidad, esfuerzo y objetivo acordados? | Equipo | Pendiente |
+
+Fecha real de reunión, participantes, decisión y evidencia: completar únicamente cuando se realice. Aplicar DoR y capacidad antes de comprometer el Sprint. Registrar respuestas en esta acta, no convertir propuestas en requisitos.
