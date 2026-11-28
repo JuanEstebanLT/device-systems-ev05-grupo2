@@ -4,7 +4,7 @@
 
 | Campo | Registro |
 |---|---|
-| Fecha y hora reales | Pendiente |
+| Fecha y hora reales | Pendiente (03/12/2026, 14:30 como límite reportado en Classroom; cotejar) |
 | Lugar o medio | Pendiente |
 | Cliente / representante | Pendiente |
 | Integrantes asistentes | Pendiente de confirmar |
@@ -26,6 +26,14 @@ Completar únicamente después de escuchar y confirmar la observación. Clasific
 | Acuerdo | Artefacto o backlog afectado | Cambio a realizar | PR/commit/issue | Estado verificado |
 |---|---|---|---|---|
 | — | — | — | — | — |
+
+## Retrospectiva (evento interno separado)
+
+| Mejora concreta acordada | Responsable confirmado | Momento de verificación | Evidencia |
+|---|---|---|---|
+| Pendiente de sesión | — | — | — |
+
+Consultar [Retrospectiva](Retrospectiva_Sprint_1.md). Registrar únicamente el acuerdo real del equipo, no una decisión del cliente.
 
 ## Confirmación de cierre
 
