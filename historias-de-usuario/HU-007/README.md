@@ -6,12 +6,12 @@ Banco de diseño de pruebas basado en HU-007, RF-007 y RN-007. No corresponde a 
 
 | Control del banco | Valor |
 |---|---|
-| Versión del banco | 0.4 (ajustes tras revisión interna; confirmación pendiente) |
+| Versión del banco | 0.5 (autoinspección y trazabilidad; confirmación interna pendiente) |
 | Versión del producto | Pendiente de confirmar |
 | Responsable de elaboración | Juan Esteban Lezcano Tejada |
 | Revisor previsto | Manuela Córdoba Robledo |
 | Última actualización documental | 28/11/2026 |
-| Estado del artefacto | Borrador; cambios solicitados por Manuela, atendidos; confirmación interna y revisión externa pendientes |
+| Estado del artefacto | Borrador; cambios solicitados por Manuela, atendidos; autoinspección adicional v0.5; confirmación interna y revisión externa pendientes |
 | Estado de ejecución | No ejecutado |
 | Issue | [#3](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/3) |
 
@@ -39,7 +39,7 @@ Banco de diseño de pruebas basado en HU-007, RF-007 y RN-007. No corresponde a 
 | RNF | 2 con recorrido completo propuesto; RNF-002 parcial |
 | Casos ejecutados | 0/13 |
 
-La cobertura es provisional y no equivale a aceptación del producto. PA-01 a PA-03 siguen pendientes. Manuela confirmó en PR #14 el ajuste del informe 4.2 solicitado en PR #13. Las observaciones nuevas del PR #14 se atendieron en v0.4; falta nueva confirmación y revisión cruzada según lo reportado en PR #16. La regla 28 se traza a INT-NAV-004 sin sumar CA.
+La cobertura es provisional y no equivale a aceptación del producto. PA-01 a PA-03 siguen pendientes. Manuela confirmó en PR #14 el ajuste del informe 4.2 solicitado en PR #13. Las observaciones nuevas del PR #14 se atendieron en v0.4; falta nueva confirmación y revisión cruzada según lo reportado en PR #16. La regla 28 se traza a INT-NAV-004 sin sumar CA. v0.5 añade las variantes por fila de matriz, campo de incidencia, datos lógicos P01–P03 y precisión del script de visitante. Pendiente nueva revisión; no modifica el número de casos ni la cobertura.
 
 ## Convención de identificadores
 

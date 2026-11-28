@@ -17,6 +17,6 @@
 | 1 | Paso | Abrir el menú de administrador. | Gestión de préstamos, panel y devoluciones disponibles. |
 | 2 | Paso | Abrir inventario. | Inventario accesible. |
 | 3 | Verificación | Inspeccionar las acciones del equipo E00. | Registrar, Editar y Eliminar dispositivo disponibles. |
-| 4 | Verificación | Inspeccionar las opciones de navegación administrativa del usuario A01, incluidos submenús visibles. | No se ofrecen nuevas pantallas web administrativas para listar, crear, editar o eliminar usuarios derivadas del servicio. No se confunde la consulta autorizada de usuarios ni el perfil propio con esas pantallas nuevas. |
+| 4 | Verificación | Inspeccionar las opciones de navegación administrativa de la cuenta A01, incluidos submenús visibles. | No se ofrecen nuevas pantallas web administrativas para listar, crear, editar o eliminar usuarios derivadas del servicio. No se confunde la consulta autorizada de usuarios ni el perfil propio con esas pantallas nuevas. |
 
 **Al terminar:** No se ejecuta eliminación; equipo intacto. Registrar resultado observado, divergencia y evidencia solo cuando se ejecute en [3.2](../../03_Ejecucion/3.2_Registro_de_ejecucion.md). Por ahora: No ejecutado.

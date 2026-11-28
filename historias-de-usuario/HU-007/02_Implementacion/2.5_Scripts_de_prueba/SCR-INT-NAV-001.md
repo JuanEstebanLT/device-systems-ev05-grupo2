@@ -15,7 +15,7 @@
 | N.º | Tipo | Paso o punto de verificación | Resultado esperado |
 | --- | --- | --- | --- |
 | 1 | Paso | Abrir Inicio sin sesión. | Inicio público visible. |
-| 2 | Paso | Abrir el menú. | Se muestran las opciones públicas de consulta, Registro e Iniciar sesión. |
+| 2 | Paso | Abrir el menú. | Se muestran Inventario, historial público de equipos, Registro e Iniciar sesión. |
 | 3 | Verificación | Inspeccionar opciones protegidas. | No se ofrecen como autorizadas cuenta, préstamos propios ni gestión. |
 
 **Al terminar:** Se conserva el estado visitante. Registrar resultado observado, divergencia y evidencia solo cuando se ejecute en [3.2](../../03_Ejecucion/3.2_Registro_de_ejecucion.md). Por ahora: No ejecutado.
