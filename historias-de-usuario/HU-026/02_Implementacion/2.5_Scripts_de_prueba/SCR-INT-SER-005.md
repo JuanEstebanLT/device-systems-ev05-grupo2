@@ -9,7 +9,7 @@
 | Nombre | SCR-INT-SER-005 |
 | Descripción | Fallo de conexión sin respuesta |
 | Caso asociado | INT-SER-005 · CA-HU-026-04; RF-028 |
-| Antes de empezar | Ambiente QA autorizado; versión y contrato registrados; punto de control restaurado. Simular pérdida de conexión solo en QA local; para B partir de consulta R-A exitosa independiente. |
+| Antes de empezar | Ambiente QA autorizado; versión y contrato registrados; punto de control restaurado. Simular pérdida de conexión solo en QA local; D-005A: visitante sin sesión; D-005B: sesión válida de U01 y consulta R-A exitosa independiente. |
 | Variantes | D-005A, D-005B; [datos de referencia](../2.3_Datos_de_prueba.md). Repetir de manera independiente. |
 
 | N.º | Tipo | Paso o punto de verificación | Resultado esperado |

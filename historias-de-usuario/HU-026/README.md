@@ -6,12 +6,12 @@ Banco de diseño de pruebas basado en HU-026 y RF-026. No corresponde a resultad
 
 | Control del banco | Valor |
 |---|---|
-| Versión del banco | 0.3 (diseño aprobado internamente; registro de revisión añadido) |
+| Versión del banco | 0.4 (autoinspección de trazabilidad; nueva revisión pendiente) |
 | Versión del producto | Pendiente de confirmar |
 | Responsable de elaboración | Juan Esteban Lezcano Tejada |
 | Revisor previsto | Diego Bermúdez |
 | Última actualización documental | 28/11/2026 |
-| Estado del artefacto | Revisión interna aprobada en PR #15 sobre f7e5107; revisión cruzada pendiente |
+| Estado del artefacto | Aprobación interna histórica sobre f7e5107; v0.4 pendiente de confirmación interna y revisión cruzada |
 | Estado de ejecución | No ejecutado |
 | Issue | [#5](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/5) |
 
@@ -22,7 +22,7 @@ Banco de diseño de pruebas basado en HU-026 y RF-026. No corresponde a resultad
 | Fase | Artefactos | Estado |
 |---|---|---|
 | 01 Preparación | [Análisis](01_Preparacion/1.1_Analisis_de_la_HU.md), [criterios](01_Preparacion/1.2_Criterios_de_aceptacion.md), [técnicas](01_Preparacion/1.3_Tipos_y_tecnicas_de_prueba.md), [escenarios](01_Preparacion/1.4_Escenarios_de_prueba.md) | Borrador elaborado |
-| 02 Implementación | [Plan](02_Implementacion/2.1_Plan_de_pruebas.md), [matriz](02_Implementacion/2.2_Matriz_de_trazabilidad.md), [datos](02_Implementacion/2.3_Datos_de_prueba.md), [CSV](02_Implementacion/2.3_Datos_de_prueba.csv), [índice de casos y scripts](02_Implementacion/2.4_Casos_de_prueba/00_Indice_de_casos.md), [ambiente](02_Implementacion/2.6_Ambiente_de_pruebas.md), [revisión](02_Implementacion/2.7_Revision_por_pares.md) | Borrador elaborado; ambiente y revisión externa pendientes |
+| 02 Implementación | [Plan](02_Implementacion/2.1_Plan_de_pruebas.md), [matriz](02_Implementacion/2.2_Matriz_de_trazabilidad.md), [datos](02_Implementacion/2.3_Datos_de_prueba.md), [CSV](02_Implementacion/2.3_Datos_de_prueba.csv), [índice de casos y scripts](02_Implementacion/2.4_Casos_de_prueba/00_Indice_de_casos.md), [ambiente](02_Implementacion/2.6_Ambiente_de_pruebas.md), [revisión](02_Implementacion/2.7_Revision_por_pares.md) | Borrador elaborado; ambiente, confirmación de v0.4 y revisión externa pendientes |
 | 03 Ejecución | [Preparación](03_Ejecucion/3.1_Preparacion_de_la_ejecucion.md), [registro](03_Ejecucion/3.2_Registro_de_ejecucion.md) | Documentación preparada; no ejecutado |
 | 04 Evaluación | [Incidencias](04_Evaluacion/4.1_Gestion_de_incidencias.md), [informe](04_Evaluacion/4.2_Informe_de_resultados.md), [mejora continua](04_Evaluacion/4.3_Plan_de_mejora_continua.md) | Evaluación documental; sin resultados observados |
 

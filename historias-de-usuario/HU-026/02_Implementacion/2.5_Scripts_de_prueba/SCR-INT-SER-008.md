@@ -9,7 +9,7 @@
 | Nombre | SCR-INT-SER-008 |
 | Descripción | Consulta adaptable |
 | Caso asociado | INT-SER-008 · RNF-005 |
-| Antes de empezar | Ambiente QA autorizado; versión y contrato registrados; punto de control restaurado. R-A; navegador y dimensiones de prueba registrados; tamaños propuestos, no requisitos oficiales. |
+| Antes de empezar | Ambiente QA autorizado; versión y contrato registrados; punto de control restaurado. Visitante sin sesión; R-A; navegador y dimensiones de prueba registrados; tamaños propuestos, no requisitos oficiales. |
 | Variantes | D-008A, D-008B; [datos de referencia](../2.3_Datos_de_prueba.md). Repetir de manera independiente. |
 
 | N.º | Tipo | Paso o punto de verificación | Resultado esperado |

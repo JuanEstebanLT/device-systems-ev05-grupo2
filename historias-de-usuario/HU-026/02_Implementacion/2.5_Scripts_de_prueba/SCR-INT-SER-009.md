@@ -9,7 +9,7 @@
 | Nombre | SCR-INT-SER-009 |
 | Descripción | Consulta sin modificación |
 | Caso asociado | INT-SER-009 · Restricción HU-026 |
-| Antes de empezar | Ambiente QA autorizado; versión y contrato registrados; punto de control restaurado. Punto de control P0 restaurado; acceso de lectura QA autorizado, sin escrituras concurrentes. |
+| Antes de empezar | Ambiente QA autorizado; versión y contrato registrados; punto de control restaurado. Sesión válida de U01, R-A y punto de control P0 restaurado; acceso de lectura QA autorizado, sin escrituras concurrentes. |
 | Variantes | D-009; [datos de referencia](../2.3_Datos_de_prueba.md). Repetir de manera independiente. |
 
 | N.º | Tipo | Paso o punto de verificación | Resultado esperado |

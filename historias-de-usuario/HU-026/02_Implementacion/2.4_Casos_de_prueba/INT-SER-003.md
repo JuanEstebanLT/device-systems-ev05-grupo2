@@ -14,7 +14,7 @@
 | Escenario | ESC-INT-SER-003 · Calidad |
 | Tipo de prueba y técnica | No funcional / integración · equivalencia · caja negra |
 | Prioridad | Alta |
-| Precondición | Ambiente QA autorizado; versión y contrato registrados; punto de control restaurado. Ambiente QA controlado con marcadores ficticios en configuración interna, no inyectados en respuesta pública; R-A. |
+| Precondición | Ambiente QA autorizado; versión y contrato registrados; punto de control restaurado. Ambiente QA controlado con marcadores ficticios en configuración interna, no inyectados en respuesta pública; R-A. D-003A: visitante sin sesión y marcador QA-PASS-DEMO; D-003B: sesión de U01 y marcador QA-CONFIG-DEMO. Comprobar el perfil antes de cada variante. |
 | Datos de entrada | D-003A, D-003B de [2.3 Datos](../2.3_Datos_de_prueba.md) |
 | Resultado esperado | D-003A: Marcador ausente de respuesta pública y bloque.; D-003B: Marcador ausente de respuesta pública y bloque. |
 | Postcondición | Restablecer ambiente, conectividad y respuesta de referencia; conservar registros de negocio. No guardar secretos. |

@@ -9,7 +9,7 @@
 | Nombre | SCR-INT-SER-003 |
 | Descripción | Protección de datos sensibles |
 | Caso asociado | INT-SER-003 · CA-HU-026-03; RNF-001 |
-| Antes de empezar | Ambiente QA autorizado; versión y contrato registrados; punto de control restaurado. Ambiente QA controlado con marcadores ficticios en configuración interna, no inyectados en respuesta pública; R-A. |
+| Antes de empezar | Ambiente QA autorizado; versión y contrato registrados; punto de control restaurado. Ambiente QA controlado con marcadores ficticios en configuración interna, no inyectados en respuesta pública; R-A. D-003A: visitante sin sesión y marcador QA-PASS-DEMO; D-003B: sesión de U01 y marcador QA-CONFIG-DEMO. Comprobar el perfil antes de cada variante. |
 | Variantes | D-003A, D-003B; [datos de referencia](../2.3_Datos_de_prueba.md). Repetir de manera independiente. |
 
 | N.º | Tipo | Paso o punto de verificación | Resultado esperado |
