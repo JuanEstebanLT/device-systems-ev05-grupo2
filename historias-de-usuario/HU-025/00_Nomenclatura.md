@@ -44,7 +44,9 @@ Cada código identifica un solo artefacto y permite seguir la cadena **historia 
 | Módulo (`MOD`) | INT — Permisos, navegación y estados de interfaz (propuesto) |
 | Funcionalidad (`FUN`) | INI — Mostrar el inicio según el perfil (propuesto) |
 | Prefijo resultante | `INT-INI` |
-| ¿Se verificó que la combinación no existe? | ☐ Sí |
+| ¿Se verificó que la combinación no existe? | Pendiente; se conserva `INT-INI`, prefijo asignado en la guía individual. |
+
+Nota: en la nomenclatura del ejemplo HU-001 el módulo de HU-025 a HU-029 aparece como `EXP` (Experiencia de uso). El equipo usa `INT` para sus seis historias, igual que HU-026. Falta confirmar con el instructor cuál código se debe usar.
 
 ## 5. Estados
 

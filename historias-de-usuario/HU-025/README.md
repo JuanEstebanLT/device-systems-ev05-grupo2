@@ -2,19 +2,19 @@
 
 **Empieza aquí:** [Flujo metodológico](00_Flujo_metodologico.md) · [Nomenclatura](00_Nomenclatura.md)
 
-> Copia de trabajo de la plantilla del instructor. Completar y contrastar con los criterios originales. No se han diseñado ni ejecutado pruebas. La nomenclatura INT y sus funcionalidades son propuestas del equipo.
+> Copia de trabajo de la plantilla del instructor. Las fases 01 a 04 están desarrolladas como diseño documental y pendientes de revisión por pares/PO. No se ha ejecutado ninguna prueba. La nomenclatura INT y sus funcionalidades son propuestas del equipo.
 
 | Control del banco | Valor |
 |---|---|
 | Proyecto | Device Systems · EV05 · Equipo 2 |
 | Historia | HU-025 Mostrar el inicio según el perfil · RF-025 |
-| Versión del banco | 0.1 (borrador) |
-| Versión del producto | ___ |
+| Versión del banco | 1.0 (borrador completo, pendiente de revisión) |
+| Versión del producto | Pendiente de identificar antes de ejecución |
 | Responsable de elaboración | Diego Bermúdez (previsto) |
 | Responsable de revisión | Juan Esteban Lezcano Tejada (previsto; pendiente) |
-| Última actualización | __/__/____ |
+| Última actualización | 28/11/2026 |
 | Estado del artefacto | Borrador |
-| Estado de ejecución | No ejecutado |
+| Estado de ejecución | No ejecutado (25 casos) |
 
 **Issue:** [#7](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/7) · **Criterios oficiales:** 5.
 
@@ -51,11 +51,11 @@ HU-025/
 
 | Artefacto | Formato | Ejemplo con tu historia |
 |---|---|---|
-| Escenario | `ESC-INT-INI-NNN` | ___ |
-| Caso | `INT-INI-NNN` | ___ |
-| Script | `SCR-INT-INI-NNN` | ___ |
-| Dato | `D-NNN[A-D]` | ___ |
-| Incidencia | `INC-INT-INI-NNN` | ___ |
+| Escenario | `ESC-INT-INI-NNN` | `ESC-INT-INI-001` |
+| Caso | `INT-INI-NNN` | `INT-INI-001` |
+| Script | `SCR-INT-INI-NNN` | `SCR-INT-INI-001` |
+| Dato | `D-NNN[A-D]` | `D-017A` |
+| Incidencia | `INC-INT-INI-NNN` | `INC-INT-INI-001` |
 
 ## Estado de los artefactos
 
