@@ -9,7 +9,7 @@
 | Nombre | SCR-INT-NAV-006 |
 | Descripción | Comprobar eliminación restringida por historial |
 | Caso asociado | INT-NAV-006 · CA-HU-007-04 |
-| Antes de empezar | Ambiente QA autorizado, versión y rutas registradas; punto de control restaurado; verificar el perfil y los datos indicados. Preparar sesión según cada fila de datos (visitante sin sesión). Confirmar permiso de uso de datos descartables y disponibilidad de restauración. |
+| Antes de empezar | Ambiente QA autorizado, versión y rutas registradas; punto de control restaurado; verificar el perfil y los datos indicados. Sesión vigente de A01, rol administrador; preparar E01, E02 o E03 con el préstamo correspondiente a D-006A/B/C, conservando registro previo. Confirmar permiso de uso de datos descartables y disponibilidad de restauración. |
 | Variantes | D-006A; D-006B; D-006C; consultar [datos](../2.3_Datos_de_prueba.md) y repetir cada fila independientemente. |
 
 | N.º | Tipo | Paso o punto de verificación | Resultado esperado |

@@ -14,7 +14,7 @@
 | Escenario | ESC-INT-NAV-011 · Calidad |
 | Tipo de prueba y técnica | No funcional · Caja negra · Recorrido por teclado |
 | Prioridad | Alta |
-| Precondición | Ambiente QA autorizado, versión y rutas registradas; punto de control restaurado; verificar el perfil y los datos indicados. Preparar sesión según cada fila de datos (visitante sin sesión). |
+| Precondición | Ambiente QA autorizado, versión y rutas registradas; punto de control restaurado; verificar el perfil y los datos indicados. Preparar visitante sin sesión o sesión vigente de U01, S01 o A01 según D-011A/B/C/D; teclado disponible. |
 | Datos de entrada | D-011A; D-011B; D-011C; D-011D de [2.3 Datos](../2.3_Datos_de_prueba.md) |
 | Resultado esperado | D-011A: Controles permitidos identificables, alcanzables y activables con teclado.; D-011B: Controles permitidos identificables, alcanzables y activables con teclado.; D-011C: Controles permitidos identificables, alcanzables y activables con teclado.; D-011D: Controles permitidos identificables, alcanzables y activables con teclado. |
 | Postcondición | Sin modificaciones de registros; cancelar acciones de gestión. |

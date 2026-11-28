@@ -9,7 +9,7 @@
 | Nombre | SCR-INT-NAV-002 |
 | Descripción | Comprobar menú de usuario |
 | Caso asociado | INT-NAV-002 · CA-HU-007-02 |
-| Antes de empezar | Ambiente QA autorizado, versión y rutas registradas; punto de control restaurado; verificar el perfil y los datos indicados. Preparar sesión según cada fila de datos (visitante sin sesión). |
+| Antes de empezar | Ambiente QA autorizado, versión y rutas registradas; punto de control restaurado; verificar el perfil y los datos indicados. Sesión vigente de U01, rol usuario; Mis préstamos disponible para la verificación. |
 | Variantes | D-002; consultar [datos](../2.3_Datos_de_prueba.md) y repetir cada fila independientemente. |
 
 | N.º | Tipo | Paso o punto de verificación | Resultado esperado |

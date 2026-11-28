@@ -9,7 +9,7 @@
 | Nombre | SCR-INT-NAV-009 |
 | Descripción | Comprobar dirección directa con rol insuficiente |
 | Caso asociado | INT-NAV-009 · CA-HU-007-06 |
-| Antes de empezar | Ambiente QA autorizado, versión y rutas registradas; punto de control restaurado; verificar el perfil y los datos indicados. Preparar sesión según cada fila de datos (visitante sin sesión). |
+| Antes de empezar | Ambiente QA autorizado, versión y rutas registradas; punto de control restaurado; verificar el perfil y los datos indicados. Sesión vigente de U01, rol usuario; E00 registrado y dirección real de edición confirmada; conservar instantánea previa y disponer de S01 o A01 para consulta autorizada en sesión separada. |
 | Variantes | D-009; consultar [datos](../2.3_Datos_de_prueba.md) y repetir cada fila independientemente. |
 
 | N.º | Tipo | Paso o punto de verificación | Resultado esperado |

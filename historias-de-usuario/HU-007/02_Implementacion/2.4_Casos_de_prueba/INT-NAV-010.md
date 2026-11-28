@@ -14,7 +14,7 @@
 | Escenario | ESC-INT-NAV-010 · Alterno |
 | Tipo de prueba y técnica | Funcional · Caja negra · Transición de estados |
 | Prioridad | Alta |
-| Precondición | Ambiente QA autorizado, versión y rutas registradas; punto de control restaurado; verificar el perfil y los datos indicados. Preparar sesión según cada fila de datos (visitante sin sesión). |
+| Precondición | Ambiente QA autorizado, versión y rutas registradas; punto de control restaurado; verificar el perfil y los datos indicados. Sesión vigente de U01, S01 o A01 según D-010A/B/C antes del cierre. |
 | Datos de entrada | D-010A; D-010B; D-010C de [2.3 Datos](../2.3_Datos_de_prueba.md) |
 | Resultado esperado | D-010A: Menú visitante; no se conserva acceso a funciones protegidas.; D-010B: Menú visitante; no se conserva acceso a funciones protegidas.; D-010C: Menú visitante; no se conserva acceso a funciones protegidas. |
 | Postcondición | Estado visitante. |

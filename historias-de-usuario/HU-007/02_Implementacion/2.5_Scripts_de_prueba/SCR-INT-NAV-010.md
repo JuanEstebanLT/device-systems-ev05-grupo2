@@ -9,7 +9,7 @@
 | Nombre | SCR-INT-NAV-010 |
 | Descripción | Comprobar menú tras cerrar sesión |
 | Caso asociado | INT-NAV-010 · CA-HU-007-07 |
-| Antes de empezar | Ambiente QA autorizado, versión y rutas registradas; punto de control restaurado; verificar el perfil y los datos indicados. Preparar sesión según cada fila de datos (visitante sin sesión). |
+| Antes de empezar | Ambiente QA autorizado, versión y rutas registradas; punto de control restaurado; verificar el perfil y los datos indicados. Sesión vigente de U01, S01 o A01 según D-010A/B/C antes del cierre. |
 | Variantes | D-010A; D-010B; D-010C; consultar [datos](../2.3_Datos_de_prueba.md) y repetir cada fila independientemente. |
 
 | N.º | Tipo | Paso o punto de verificación | Resultado esperado |

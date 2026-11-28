@@ -14,7 +14,7 @@
 | Escenario | ESC-INT-NAV-009 · Excepción |
 | Tipo de prueba y técnica | Funcional · Caja negra · Tabla de decisión |
 | Prioridad | Alta |
-| Precondición | Ambiente QA autorizado, versión y rutas registradas; punto de control restaurado; verificar el perfil y los datos indicados. Preparar sesión según cada fila de datos (visitante sin sesión). |
+| Precondición | Ambiente QA autorizado, versión y rutas registradas; punto de control restaurado; verificar el perfil y los datos indicados. Sesión vigente de U01, rol usuario; E00 registrado y dirección real de edición confirmada; conservar instantánea previa y disponer de S01 o A01 para consulta autorizada en sesión separada. |
 | Datos de entrada | D-009 de [2.3 Datos](../2.3_Datos_de_prueba.md) |
 | Resultado esperado | D-009: Acceso denegado; no se muestra pantalla de gestión ni se modifica el equipo. |
 | Postcondición | E00 intacto; sesión del usuario no pierde vigencia por rechazo. |

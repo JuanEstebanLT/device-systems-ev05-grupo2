@@ -14,7 +14,7 @@
 | Escenario | ESC-INT-NAV-006 · Excepción |
 | Tipo de prueba y técnica | Funcional · Caja negra · Partición de equivalencia y límite: 1 préstamo |
 | Prioridad | Alta |
-| Precondición | Ambiente QA autorizado, versión y rutas registradas; punto de control restaurado; verificar el perfil y los datos indicados. Preparar sesión según cada fila de datos (visitante sin sesión). Confirmar permiso de uso de datos descartables y disponibilidad de restauración. |
+| Precondición | Ambiente QA autorizado, versión y rutas registradas; punto de control restaurado; verificar el perfil y los datos indicados. Sesión vigente de A01, rol administrador; preparar E01, E02 o E03 con el préstamo correspondiente a D-006A/B/C, conservando registro previo. Confirmar permiso de uso de datos descartables y disponibilidad de restauración. |
 | Datos de entrada | D-006A; D-006B; D-006C de [2.3 Datos](../2.3_Datos_de_prueba.md) |
 | Resultado esperado | D-006A: Eliminación rechazada; se informa restricción; E01 y su préstamo activo permanecen.; D-006B: Eliminación rechazada; se informa restricción; E02 y su préstamo vencido permanecen.; D-006C: Eliminación rechazada; se informa restricción; E03 y su préstamo devuelto permanecen. |
 | Postcondición | Equipo y préstamo sin cambios. Repetir con cada variante de forma independiente. |

@@ -6,7 +6,7 @@ Banco de diseño de pruebas basado en HU-007, RF-007 y RN-007. No corresponde a 
 
 | Control del banco | Valor |
 |---|---|
-| Versión del banco | 0.2 (borrador para revisión) |
+| Versión del banco | 0.3 (borrador corregido para revisión) |
 | Versión del producto | Pendiente de confirmar |
 | Responsable de elaboración | Juan Esteban Lezcano Tejada |
 | Revisor previsto | Manuela Córdoba Robledo |
@@ -53,10 +53,14 @@ La cobertura es provisional y no equivale a aceptación del producto. PA-01 a PA
 
 ## Recorrido sugerido para revisión
 
-Caso habitual: [INT-NAV-005](02_Implementacion/2.4_Casos_de_prueba/INT-NAV-005.md) y [script](02_Implementacion/2.5_Scripts_de_prueba/SCR-INT-NAV-005.md), eliminación confirmada de un equipo ficticio sin préstamos. Excepción: [INT-NAV-006](02_Implementacion/2.4_Casos_de_prueba/INT-NAV-006.md) y [script](02_Implementacion/2.5_Scripts_de_prueba/SCR-INT-NAV-006.md), equipo con historial. Ambos se vinculan al CA-HU-007-04; el recorrido es una explicación del diseño, no una demostración ejecutada. Selección final de la HU para el Sprint Review a acordar con el equipo.
+Caso habitual: [INT-NAV-002](02_Implementacion/2.4_Casos_de_prueba/INT-NAV-002.md) y [script](02_Implementacion/2.5_Scripts_de_prueba/SCR-INT-NAV-002.md), menú del usuario (CA-02). Excepción: [INT-NAV-009](02_Implementacion/2.4_Casos_de_prueba/INT-NAV-009.md) y [script](02_Implementacion/2.5_Scripts_de_prueba/SCR-INT-NAV-009.md), acceso directo con rol insuficiente (CA-06, parcial). Propuesta alineada con el [PR #18](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/18); casos 005/006 quedan disponibles como recorrido alternativo de CA-04. No se acredita ejecución.
+
+## Aclaraciones de diseño
+
+[Contrato lógico y decisiones pendientes](02_Implementacion/2.8_Contrato_logico_y_pendientes.md). El diseño no afirma conocer rutas ni respuestas técnicas reales.
 
 ## Estado de los artefactos
 
 Borrador → Revisado (tras 2.7) → Aprobado (aceptación del PO) → Obsoleto (si cambia la historia).
 
-Fuentes de trabajo: *Historias de usuario de Device Systems*, pp. 13–14, 15–16 y 35–36; *Cómo presentar al cliente el diseño de pruebas*, guía de Sprint Review; plantilla del instructor adaptada al grupo.
+Fuentes de trabajo: *Historias de usuario de Device Systems*, pp. 14–15, 16–17 y 36–37; *Cómo presentar al cliente el diseño de pruebas*, guía de Sprint Review; plantilla del instructor adaptada al grupo.

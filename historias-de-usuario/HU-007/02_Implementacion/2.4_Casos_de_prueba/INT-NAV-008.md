@@ -14,7 +14,7 @@
 | Escenario | ESC-INT-NAV-008 · Alterno |
 | Tipo de prueba y técnica | Funcional · Caja negra · Transición de estados |
 | Prioridad | Alta |
-| Precondición | Ambiente QA autorizado, versión y rutas registradas; punto de control restaurado; verificar el perfil y los datos indicados. Preparar sesión según cada fila de datos (visitante sin sesión). |
+| Precondición | Ambiente QA autorizado, versión y rutas registradas; punto de control restaurado; verificar el perfil y los datos indicados. Sesión vigente de U01, S01 o A01 según D-008A/B/C; aislar cada perfil. |
 | Datos de entrada | D-008A; D-008B; D-008C de [2.3 Datos](../2.3_Datos_de_prueba.md) |
 | Resultado esperado | D-008A: Redirige a Inicio sin presentar formulario de Iniciar sesión.; D-008B: Redirige a Inicio sin presentar formulario de Iniciar sesión.; D-008C: Redirige a Inicio sin presentar formulario de Iniciar sesión. |
 | Postcondición | Sesión vigente. |

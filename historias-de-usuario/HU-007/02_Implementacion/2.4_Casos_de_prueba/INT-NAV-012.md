@@ -14,7 +14,7 @@
 | Escenario | ESC-INT-NAV-012 · Calidad |
 | Tipo de prueba y técnica | No funcional · Caja negra · Comparación de configuraciones |
 | Prioridad | Alta |
-| Precondición | Ambiente QA autorizado, versión y rutas registradas; punto de control restaurado; verificar el perfil y los datos indicados. Preparar sesión según cada fila de datos (visitante sin sesión). |
+| Precondición | Ambiente QA autorizado, versión y rutas registradas; punto de control restaurado; verificar el perfil y los datos indicados. Preparar visitante sin sesión o sesión vigente de U01, S01 o A01 según D-012A a H; configurar dimensión de la variante. |
 | Datos de entrada | D-012A; D-012B; D-012C; D-012D; D-012E; D-012F; D-012G; D-012H de [2.3 Datos](../2.3_Datos_de_prueba.md) |
 | Resultado esperado | D-012A: Opciones permitidas localizables, legibles y utilizables; no se pierden por diseño.; D-012B: Opciones permitidas localizables, legibles y utilizables; no se pierden por diseño.; D-012C: Opciones permitidas localizables, legibles y utilizables; no se pierden por diseño.; D-012D: Opciones permitidas localizables, legibles y utilizables; no se pierden por diseño.; D-012E: Opciones permitidas localizables, legibles y utilizables; no se pierden por diseño.; D-012F: Opciones permitidas localizables, legibles y utilizables; no se pierden por diseño.; D-012G: Opciones permitidas localizables, legibles y utilizables; no se pierden por diseño.; D-012H: Opciones permitidas localizables, legibles y utilizables; no se pierden por diseño. |
 | Postcondición | Datos sin cambios. Repetir por perfil y dimensión. |

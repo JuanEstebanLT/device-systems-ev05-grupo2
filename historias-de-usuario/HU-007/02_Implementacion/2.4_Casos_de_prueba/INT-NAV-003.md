@@ -14,7 +14,7 @@
 | Escenario | ESC-INT-NAV-003 · Básico |
 | Tipo de prueba y técnica | Funcional · Caja negra · Tabla de decisión |
 | Prioridad | Alta |
-| Precondición | Ambiente QA autorizado, versión y rutas registradas; punto de control restaurado; verificar el perfil y los datos indicados. Preparar sesión según cada fila de datos (visitante sin sesión). |
+| Precondición | Ambiente QA autorizado, versión y rutas registradas; punto de control restaurado; verificar el perfil y los datos indicados. Sesión vigente de S01, rol soporte; E00 registrado. |
 | Datos de entrada | D-003 de [2.3 Datos](../2.3_Datos_de_prueba.md) |
 | Resultado esperado | D-003: Registro y edición de equipos, gestión de préstamos, panel y devoluciones accesibles; Eliminar dispositivo no se muestra. |
 | Postcondición | Sesión soporte vigente; equipo intacto. |

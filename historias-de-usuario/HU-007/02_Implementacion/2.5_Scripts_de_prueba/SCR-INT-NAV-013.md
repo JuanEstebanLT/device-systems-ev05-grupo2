@@ -9,7 +9,7 @@
 | Nombre | SCR-INT-NAV-013 |
 | Descripción | Comprobar operación protegida sin permiso |
 | Caso asociado | INT-NAV-013 · CA-HU-007-06; RNF-002 |
-| Antes de empezar | Ambiente QA autorizado, versión y rutas registradas; punto de control restaurado; verificar el perfil y los datos indicados. Preparar sesión según cada fila de datos (visitante sin sesión). Confirmar permiso de uso de datos descartables y disponibilidad de restauración. |
+| Antes de empezar | Ambiente QA autorizado, versión y rutas registradas; punto de control restaurado; verificar el perfil y los datos indicados. Sesión vigente de S01, rol soporte; E00 sin préstamos; operación protegida documentada y autorizada exclusivamente en QA; conservar instantánea previa y cuenta de control A01 en sesión separada. Confirmar permiso de uso de datos descartables y disponibilidad de restauración. |
 | Variantes | D-013; consultar [datos](../2.3_Datos_de_prueba.md) y repetir cada fila independientemente. |
 
 | N.º | Tipo | Paso o punto de verificación | Resultado esperado |

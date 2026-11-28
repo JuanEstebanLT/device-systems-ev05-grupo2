@@ -14,7 +14,7 @@
 | Escenario | ESC-INT-NAV-005 · Básico |
 | Tipo de prueba y técnica | Funcional · Caja negra · Valor límite: 0 préstamos |
 | Prioridad | Alta |
-| Precondición | Ambiente QA autorizado, versión y rutas registradas; punto de control restaurado; verificar el perfil y los datos indicados. Preparar sesión según cada fila de datos (visitante sin sesión). Confirmar permiso de uso de datos descartables y disponibilidad de restauración. |
+| Precondición | Ambiente QA autorizado, versión y rutas registradas; punto de control restaurado; verificar el perfil y los datos indicados. Sesión vigente de A01, rol administrador; E00 sin préstamos y registro previo conservado. Confirmar permiso de uso de datos descartables y disponibilidad de restauración. |
 | Datos de entrada | D-005 de [2.3 Datos](../2.3_Datos_de_prueba.md) |
 | Resultado esperado | D-005: Se elimina solo tras confirmar; deja de aparecer en inventario. |
 | Postcondición | Restaurar E00 desde datos de prueba autorizados antes de otra variante. |

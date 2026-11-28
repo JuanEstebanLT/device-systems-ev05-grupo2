@@ -14,7 +14,7 @@
 | Escenario | ESC-INT-NAV-013 · Excepción |
 | Tipo de prueba y técnica | Funcional y no funcional · Caja negra · Partición de equivalencia |
 | Prioridad | Alta |
-| Precondición | Ambiente QA autorizado, versión y rutas registradas; punto de control restaurado; verificar el perfil y los datos indicados. Preparar sesión según cada fila de datos (visitante sin sesión). Confirmar permiso de uso de datos descartables y disponibilidad de restauración. |
+| Precondición | Ambiente QA autorizado, versión y rutas registradas; punto de control restaurado; verificar el perfil y los datos indicados. Sesión vigente de S01, rol soporte; E00 sin préstamos; operación protegida documentada y autorizada exclusivamente en QA; conservar instantánea previa y cuenta de control A01 en sesión separada. Confirmar permiso de uso de datos descartables y disponibilidad de restauración. |
 | Datos de entrada | D-013 de [2.3 Datos](../2.3_Datos_de_prueba.md) |
 | Resultado esperado | D-013: Solicitud rechazada por rol; E00 y sus registros permanecen. |
 | Postcondición | E00 intacto; no se usan servicios reales ni credenciales ajenas. |
