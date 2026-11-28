@@ -6,7 +6,7 @@ Banco de diseño de pruebas basado en HU-026 y RF-026. No corresponde a resultad
 
 | Control del banco | Valor |
 |---|---|
-| Versión del banco | 0.2 (borrador para revisión) |
+| Versión del banco | 0.3 (borrador corregido para revisión) |
 | Versión del producto | Pendiente de confirmar |
 | Responsable de elaboración | Juan Esteban Lezcano Tejada |
 | Revisor previsto | Diego Bermúdez |
@@ -55,8 +55,12 @@ La cobertura es provisional. PA-01 a PA-04, contrato, ambiente y revisión indep
 
 Caso habitual: [INT-SER-001](02_Implementacion/2.4_Casos_de_prueba/INT-SER-001.md) y [script](02_Implementacion/2.5_Scripts_de_prueba/SCR-INT-SER-001.md), consulta completa (CA-01). Excepción: [INT-SER-004](02_Implementacion/2.4_Casos_de_prueba/INT-SER-004.md) y [script](02_Implementacion/2.5_Scripts_de_prueba/SCR-INT-SER-004.md), fallo con respuesta (CA-04). Explicar el oráculo y la evidencia prevista, incluyendo el contrato pendiente; no simular resultados reales. Selección final de la HU para Sprint Review por acordar.
 
+## Aclaraciones de diseño
+
+[Contrato lógico y decisiones pendientes](02_Implementacion/2.8_Contrato_logico_y_pendientes.md). Los campos conceptuales no equivalen a nombres de una API real.
+
 ## Estado de los artefactos
 
 Borrador → Revisado (tras 2.7) → Aprobado (aceptación del PO) → Obsoleto (si cambia la historia).
 
-Fuentes de trabajo: *Historias de usuario de Device Systems*, pp. 53–54 y 57–58; guía de Sprint Review del diseño de pruebas; plantilla del instructor adaptada al equipo.
+Fuentes de trabajo: *Historias de usuario de Device Systems*, pp. 54–55 y 58–59; guía de Sprint Review del diseño de pruebas; plantilla del instructor adaptada al equipo.
