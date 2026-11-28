@@ -41,3 +41,5 @@ Los 23 casos incluyen recorridos de calidad y restricciones no contabilizados co
 - Solicitar validación del equipo y revisión independiente antes de cerrar #11. La Sprint Review (#12) usará el corte validado.
 
 [Volver a la matriz](Matriz_general_de_trazabilidad.md)
+
+La autoinspección del autor corrige inconsistencias de precondiciones y referencias; no modifica los totales ni sustituye la revisión independiente. Consultar las versiones vigentes de los PR #14 y #15 y sus anexos de contrato lógico.
