@@ -1,20 +1,20 @@
 # SCR-INT-INI-019 - Falla una sola consulta del inicio
 
-[Índice](../2.4_Casos_de_prueba/00_Indice_de_casos.md) · [Caso](../2.4_Casos_de_prueba/INT-INI-019.md) · [Matriz](../2.2_Matriz_de_trazabilidad.md)
+[Índice](../2.4_Casos_de_prueba/00_Indice_de_casos.md) · [Caso](../2.4_Casos_de_prueba/INT-INI-019.md) · [Matriz](../2.2_Matriz_de_trazabilidad.md) · [Dato D-019](../2.3_Datos_de_prueba.md#datos-por-caso)
 
 Estado del artefacto: Borrador para revisión · Ejecución: No ejecutado
 
-Caso INT-INI-019 · HU-025 · RF-025 · CA-HU-025-05 · ESC-INT-INI-019 · Riesgo R-06: Confusión entre vacío y error
-Antes de empezar: confirmar precondiciones, ambiente 2.6 y dato D-019; no ejecutar en producción.
-Resultado esperado: Bloque fallido informa error sin datos simulados; presentación del bloque restante según PA-03.
+Caso INT-INI-019 · HU-025/RF-025 · dato/escenario D-019
+
+Precondición: ambiente QA autorizado y build registrada; no usar producción. Soporte; F-INI-BASE; D-019; deje inventario exitoso y falle solo la consulta de préstamos en fixture controlada.
 
 | N.º | Tipo | Paso o verificación | Resultado esperado |
 |---:|---|---|---|
-| 1 | Verificación | Confirmar la URL/build de ensayo y consultar que no sea producción. | El ambiente autorizado queda identificado; si falta, no iniciar. |
-| 2 | Verificación | Restaurar el fixture y preparar el perfil indicado en el caso. | Datos coinciden con Dato asignado; no se exponen credenciales. |
-| 3 | Paso | Configurar fallo parcial autorizado y abrir Inicio. | La condición del escenario queda preparada en el ambiente. |
-| 4 | Paso | Abrir o recargar Inicio y esperar el estado de la consulta. | Se observa el estado real de la solicitud. |
-| 5 | Verificación | Inspeccionar respuesta/aviso con herramientas autorizadas y contrato confirmado. | Permiso/error/ID recibido observable; no se infiere una ruta. |
-| 6 | Verificación | Comparar con el punto de control; restaurar datos si aplica y registrar solo evidencia real después de ejecutar. | El banco permanece No ejecutado hasta una corrida real. |
+| 1 | Verificación | Confirme ambiente no productivo, build y fixture D-019; deténgase si falta autorización/configuración. | La precondición coincide con 2.3/2.6; no se usan credenciales/datos reales. |
+| 2 | Verificación | Inicie sesión como Soporte y abra Inicio en sesión limpia. | El punto de partida queda registrado para una comparación repetible. |
+| 3 | Paso | Observe por separado el resultado del bloque de inventario y el error del bloque de préstamos. | Se prepara únicamente la condición indicada para el escenario. |
+| 4 | Paso | Compare inventario con 3/1 portátil y 2/1 tableta; para préstamos, registre el error sin simular valores. Tratamiento del bloque exitoso queda sujeto a PA-03. | El fallo parcial se distingue del éxito de inventario; no se marca completo el oráculo de preservación hasta resolver PA-03. |
+| 5 | Verificación | Registre observaciones y evidencia anonimizada solo después de ejecutar; compare/restaure fixture cuando aplique. | Sin corrida autorizada no se informa un resultado ni se crea evidencia. |
+| 6 | Verificación | Anote paso divergente/incidencia real en 3.2 y 4.1. | Actualmente No ejecutado; incidencia no evaluable. |
 
-Al terminar una ejecución real: registrar estado, primer paso divergente e evidencia en 3.2. Actualmente no hay corrida.
+No se ha ejecutado.

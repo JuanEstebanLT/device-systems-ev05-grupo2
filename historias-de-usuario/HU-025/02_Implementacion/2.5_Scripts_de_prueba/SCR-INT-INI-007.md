@@ -1,20 +1,20 @@
 # SCR-INT-INI-007 - Estado de carga identificable
 
-[Índice](../2.4_Casos_de_prueba/00_Indice_de_casos.md) · [Caso](../2.4_Casos_de_prueba/INT-INI-007.md) · [Matriz](../2.2_Matriz_de_trazabilidad.md)
+[Índice](../2.4_Casos_de_prueba/00_Indice_de_casos.md) · [Caso](../2.4_Casos_de_prueba/INT-INI-007.md) · [Matriz](../2.2_Matriz_de_trazabilidad.md) · [Dato D-007](../2.3_Datos_de_prueba.md#datos-por-caso)
 
 Estado del artefacto: Borrador para revisión · Ejecución: No ejecutado
 
-Caso INT-INI-007 · HU-025 · RF-025 · RNF-004; RF-029 paso 5 · ESC-INT-INI-007 · Riesgo R-08: Accesibilidad/adaptación insuficiente
-Antes de empezar: confirmar precondiciones, ambiente 2.6 y dato D-007; no ejecutar en producción.
-Resultado esperado: Se identifica el estado de carga y no aparecen datos anteriores como actuales.
+Caso INT-INI-007 · HU-025/RF-025 · dato/escenario D-007
+
+Precondición: ambiente QA autorizado y build registrada; no usar producción. Visitante; D-007; configure respuesta demorada y registre el contenido previo visible antes de la consulta.
 
 | N.º | Tipo | Paso o verificación | Resultado esperado |
 |---:|---|---|---|
-| 1 | Verificación | Confirmar la URL/build de ensayo y consultar que no sea producción. | El ambiente autorizado queda identificado; si falta, no iniciar. |
-| 2 | Verificación | Restaurar el fixture y preparar el perfil indicado en el caso. | Datos coinciden con Dato asignado; no se exponen credenciales. |
-| 3 | Paso | Mantener pendiente la respuesta y abrir Inicio. | La condición del escenario queda preparada en el ambiente. |
-| 4 | Paso | Abrir o recargar Inicio y esperar el estado de la consulta. | Se observa el estado real de la solicitud. |
-| 5 | Verificación | Inspeccionar el bloque, permiso, mensaje o fecha que indica el caso. | El resultado observable coincide con el criterio esperado, según fixture. |
-| 6 | Verificación | Comparar con el punto de control; restaurar datos si aplica y registrar solo evidencia real después de ejecutar. | El banco permanece No ejecutado hasta una corrida real. |
+| 1 | Verificación | Confirme ambiente no productivo, build y fixture D-007; deténgase si falta autorización/configuración. | La precondición coincide con 2.3/2.6; no se usan credenciales/datos reales. |
+| 2 | Verificación | Abra Inicio mientras la respuesta sigue pendiente. | El punto de partida queda registrado para una comparación repetible. |
+| 3 | Paso | Observe el indicador/aviso de carga y cualquier bloque previo sin entregar aún la respuesta. | Se prepara únicamente la condición indicada para el escenario. |
+| 4 | Paso | Compruebe que carga se identifica y contenido anterior no se presenta como resultado actual. | Carga identificable; ningún dato obsoleto se representa como actual. |
+| 5 | Verificación | Registre observaciones y evidencia anonimizada solo después de ejecutar; compare/restaure fixture cuando aplique. | Sin corrida autorizada no se informa un resultado ni se crea evidencia. |
+| 6 | Verificación | Anote paso divergente/incidencia real en 3.2 y 4.1. | Actualmente No ejecutado; incidencia no evaluable. |
 
-Al terminar una ejecución real: registrar estado, primer paso divergente e evidencia en 3.2. Actualmente no hay corrida.
+No se ha ejecutado.

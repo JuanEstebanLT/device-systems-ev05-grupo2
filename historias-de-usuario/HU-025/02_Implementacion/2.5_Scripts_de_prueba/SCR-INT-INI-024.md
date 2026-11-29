@@ -1,20 +1,18 @@
-# SCR-INT-INI-024 - Identificador de atención en aviso de error
+# SCR-INT-INI-024 - Identificador de error presente y ausente
 
-[Índice](../2.4_Casos_de_prueba/00_Indice_de_casos.md) · [Caso](../2.4_Casos_de_prueba/INT-INI-024.md) · [Matriz](../2.2_Matriz_de_trazabilidad.md)
+[Índice](../2.4_Casos_de_prueba/00_Indice_de_casos.md) · [Caso](../2.4_Casos_de_prueba/INT-INI-024.md) · [Matriz](../2.2_Matriz_de_trazabilidad.md) · [Dato D-024](../2.3_Datos_de_prueba.md#datos-por-caso)
 
 Estado del artefacto: Borrador para revisión · Ejecución: No ejecutado
+Caso INT-INI-024 · HU-025/RF-025
 
-Caso INT-INI-024 · HU-025 · RF-025 · RNF-008 / CC-015 transversal; RF-028 · ESC-INT-INI-024 · Riesgo R-05: Datos ficticios o error sin trazabilidad
-Antes de empezar: confirmar precondiciones, ambiente 2.6 y dato D-024; no ejecutar en producción.
-Resultado esperado: Se muestra valor recibido si existe; si falta, no se inventa.
+Precondición: ambiente QA no productivo, build autorizada; no usar datos reales. D-024; preparar dos respuestas de ensayo independientes: error con TEST-ERR-024 y error sin ID.
 
 | N.º | Tipo | Paso o verificación | Resultado esperado |
 |---:|---|---|---|
-| 1 | Verificación | Confirmar la URL/build de ensayo y consultar que no sea producción. | El ambiente autorizado queda identificado; si falta, no iniciar. |
-| 2 | Verificación | Restaurar el fixture y preparar el perfil indicado en el caso. | Datos coinciden con Dato asignado; no se exponen credenciales. |
-| 3 | Paso | Abrir Inicio para ambas respuestas y comparar el identificador mostrado. | La condición del escenario queda preparada en el ambiente. |
-| 4 | Paso | Abrir o recargar Inicio y esperar el estado de la consulta. | Se observa el estado real de la solicitud. |
-| 5 | Verificación | Inspeccionar respuesta/aviso con herramientas autorizadas y contrato confirmado. | Permiso/error/ID recibido observable; no se infiere una ruta. |
-| 6 | Verificación | Comparar con el punto de control; restaurar datos si aplica y registrar solo evidencia real después de ejecutar. | El banco permanece No ejecutado hasta una corrida real. |
+| 1 | Verificación | Confirme ambiente, build, autorización y fixture D-024; detenga la corrida si falta alguno. | La preparación coincide con 2.3/2.6; no se ejecuta en producción. |
+| 2 | Paso | Abra Inicio para el primer caso, reciba el error con ID; restaure fixture y repita sesión/consulta con error sin ID. | Solo se prepara la condición de ensayo indicada. |
+| 3 | Verificación | En el primer aviso compare el ID mostrado exactamente con TEST-ERR-024; en el segundo revise visual y anuncio accesible para confirmar ausencia de ID fabricado. | Se conserva el identificador cuando llega y no se inventa cuando falta; no asumir texto/campo no acordado. |
+| 4 | Verificación | Registre evidencia anonimizada y compare/restaure fixture únicamente durante una futura corrida autorizada. | No se inventan observaciones ni evidencia. |
+| 5 | Verificación | Registre resultado, paso divergente e incidencia real en 3.2/4.1. | Actualmente No ejecutado; incidencia no evaluable. |
 
-Al terminar una ejecución real: registrar estado, primer paso divergente e evidencia en 3.2. Actualmente no hay corrida.
+No se ha ejecutado.
