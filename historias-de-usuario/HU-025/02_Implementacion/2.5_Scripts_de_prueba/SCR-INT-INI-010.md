@@ -1,20 +1,19 @@
 # SCR-INT-INI-010 - Préstamos coherentes con los registros de referencia
 
-[Índice](../2.4_Casos_de_prueba/00_Indice_de_casos.md) · [Caso](../2.4_Casos_de_prueba/INT-INI-010.md) · [Matriz](../2.2_Matriz_de_trazabilidad.md)
+[Índice](../2.4_Casos_de_prueba/00_Indice_de_casos.md) · [Caso](../2.4_Casos_de_prueba/INT-INI-010.md) · [Matriz](../2.2_Matriz_de_trazabilidad.md) · [Dato D-010](../2.3_Datos_de_prueba.md#datos-por-caso)
 
 Estado del artefacto: Borrador para revisión · Ejecución: No ejecutado
 
-Caso INT-INI-010 · HU-025 · RF-025 · CA-HU-025-02; CA-HU-025-03; CA-HU-025-04 · ESC-INT-INI-010 · Riesgo R-04: Cifras incoherentes o cambios no autorizados
-Antes de empezar: confirmar precondiciones, ambiente 2.6 y dato D-010; no ejecutar en producción.
-Resultado esperado: Bloques visibles coinciden con los registros por estado y perfil; detalles PA-02 quedan identificados.
+Precondición: QA autorizado, build registrada, F-INI-BASE restaurado. Probar cada perfil en sesión independiente; no mezclar resultados. PA-01 y PA-02 siguen condicionando la evaluación de vencidos/últimos.
 
-| N.º | Tipo | Paso o verificación | Resultado esperado |
-|---:|---|---|---|
-| 1 | Verificación | Confirmar la URL/build de ensayo y consultar que no sea producción. | El ambiente autorizado queda identificado; si falta, no iniciar. |
-| 2 | Verificación | Restaurar el fixture y preparar el perfil indicado en el caso. | Datos coinciden con Dato asignado; no se exponen credenciales. |
-| 3 | Paso | Comparar los bloques visibles con el estado de cada préstamo en el punto de control. | La condición del escenario queda preparada en el ambiente. |
-| 4 | Paso | Abrir o recargar Inicio y esperar el estado de la consulta. | Se observa el estado real de la solicitud. |
-| 5 | Verificación | Inspeccionar el bloque, permiso, mensaje o fecha que indica el caso. | El resultado observable coincide con el criterio esperado, según fixture. |
-| 6 | Verificación | Comparar con el punto de control; restaurar datos si aplica y registrar solo evidencia real después de ejecutar. | El banco permanece No ejecutado hasta una corrida real. |
+| Paso | Acción / verificación | Resultado esperado |
+|---:|---|---|
+| 1 | Registrar punto de control: E-001..E-005; L-001 activo de A; L-002 vencido de A; L-003 activo de B; L-004 devuelto de A. | Inventario portátil 3/1 y tableta 2/1; estados/propietarios conocidos. |
+| 2 | Iniciar sesión como Usuario A y luego abrir Inicio en su sesión. | Vista de U-A; L-003 ajeno no aparece; L-001 propio aparece; L-002 según PA-01; L-004 devuelto no se cuenta como vigente. |
+| 3 | Cerrar A. Iniciar sesión como Soporte y abrir Inicio por separado. | Activos corresponden a L-001/L-003 (2); vencido a L-002 (1); L-004 excluido de vigentes. |
+| 4 | Cerrar Soporte. Iniciar sesión como Administrador y abrir Inicio por separado. | Mismos registros de referencia; bloques permitidos al administrador concuerdan. |
+| 5 | Para Soporte/Admin, si se muestra «últimos préstamos», anotar IDs, orden y fechas. | Referencia cronológica descendente: L-003, L-001, L-004, L-002; cantidad y criterio de estados quedan sujetos a PA-02. |
+| 6 | Comparar cada resumen mostrado contra 2.3 y registrar qué perfiles/elementos se observaron. | No se atribuyen préstamos a la persona incorrecta; los agregados observables coinciden; no se afirma completitud de PA no resueltas. |
+| 7 | Comparar el fixture después de las consultas con el punto de control inicial. | E-001..E-005 y L-001..L-004 sin cambios. |
 
-Al terminar una ejecución real: registrar estado, primer paso divergente e evidencia en 3.2. Actualmente no hay corrida.
+Sin ejecución. Registrar perfiles, IDs/valores observados, evidencia anonimizada y divergencia real en 3.2 solo tras autorización.

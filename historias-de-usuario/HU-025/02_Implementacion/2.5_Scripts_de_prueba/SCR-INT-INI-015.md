@@ -1,20 +1,18 @@
 # SCR-INT-INI-015 - Separación de préstamos entre personas
 
-[Índice](../2.4_Casos_de_prueba/00_Indice_de_casos.md) · [Caso](../2.4_Casos_de_prueba/INT-INI-015.md) · [Matriz](../2.2_Matriz_de_trazabilidad.md)
+[Índice](../2.4_Casos_de_prueba/00_Indice_de_casos.md) · [Caso](../2.4_Casos_de_prueba/INT-INI-015.md) · [Matriz](../2.2_Matriz_de_trazabilidad.md) · [Dato D-015](../2.3_Datos_de_prueba.md#datos-por-caso)
 
-Estado del artefacto: Borrador para revisión · Ejecución: No ejecutado
+Estado: Borrador para revisión · Ejecución: No ejecutado
 
-Caso INT-INI-015 · HU-025 · RF-025 · CA-HU-025-02 · ESC-INT-INI-015 · Riesgo R-02: Mezcla de préstamos/perfiles
-Antes de empezar: confirmar precondiciones, ambiente 2.6 y dato D-015; no ejecutar en producción.
-Resultado esperado: A ve solo préstamos propios; B ve solo los suyos; no hay datos cruzados.
+Precondición: QA no productivo; F-INI-BASE restaurado; cuentas ficticias A y B en dos sesiones/perfiles independientes. L-001 pertenece a A, L-002 vencido pertenece a A, L-003 activo pertenece a B y L-004 devuelto pertenece a A. No intercambiar sesiones.
 
-| N.º | Tipo | Paso o verificación | Resultado esperado |
-|---:|---|---|---|
-| 1 | Verificación | Confirmar la URL/build de ensayo y consultar que no sea producción. | El ambiente autorizado queda identificado; si falta, no iniciar. |
-| 2 | Verificación | Restaurar el fixture y preparar el perfil indicado en el caso. | Datos coinciden con Dato asignado; no se exponen credenciales. |
-| 3 | Paso | Abrir Inicio en sesiones separadas como A y B y contrastar los identificadores propios. | La condición del escenario queda preparada en el ambiente. |
-| 4 | Paso | Abrir o recargar Inicio y esperar el estado de la consulta. | Se observa el estado real de la solicitud. |
-| 5 | Verificación | Inspeccionar el bloque, permiso, mensaje o fecha que indica el caso. | El resultado observable coincide con el criterio esperado, según fixture. |
-| 6 | Verificación | Comparar con el punto de control; restaurar datos si aplica y registrar solo evidencia real después de ejecutar. | El banco permanece No ejecutado hasta una corrida real. |
+| Paso | Acción / verificación | Resultado esperado |
+|---:|---|---|
+| 1 | Abrir una sesión privada/aislada para Usuario A e iniciar sesión. | Sesión A activa, sin datos de B previamente cargados. |
+| 2 | Abrir una segunda sesión aislada para Usuario B e iniciar sesión. | Sesión B activa e independiente de A. |
+| 3 | En sesión A, abrir Inicio y anotar los IDs de préstamos visibles. | L-001 propio debe aparecer; L-003 de B y L-004 devuelto no deben aparecer como vigentes; L-002 conforme a PA-01. |
+| 4 | En sesión B, abrir Inicio y anotar los IDs visibles. | L-003 propio debe aparecer; no deben aparecer L-001/L-002/L-004 de A. |
+| 5 | Contrastar propietario/estado de cada ID con D-015. | Ningún registro se atribuye a otra persona. L-002 no se juzga hasta respuesta de PA-01. |
+| 6 | Cerrar ambas sesiones y verificar que el fixture permanece intacto. | E-001..E-005 y L-001..L-004 sin cambios; sin sesión compartida. |
 
-Al terminar una ejecución real: registrar estado, primer paso divergente e evidencia en 3.2. Actualmente no hay corrida.
+No ejecutado. Conservar solo evidencia anonimizada en una ejecución real autorizada.

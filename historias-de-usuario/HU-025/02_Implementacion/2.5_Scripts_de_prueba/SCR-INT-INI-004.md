@@ -9,11 +9,12 @@ Precondición: QA no productivo, cuenta Soporte ficticia, F-INI-BASE restaurado 
 | Paso | Acción / verificación | Resultado esperado |
 |---:|---|---|
 | 1 | Confirmar ambiente autorizado/build; restaurar F-INI-BASE y anotar IDs. | E-001..E-005 y L-001..L-004 coinciden con 2.3. |
-| 2 | Iniciar sesión como Soporte y abrir/recargar Inicio. | Se muestra el perfil correcto. |
-| 3 | Comparar inventario por tipo. | Portátil: 3 total/1 disponible; tableta: 2/1. |
-| 4 | Contrastar contador/lista de activos con L-001 y L-003. | Referencia: 2 préstamos activos. Registrar formato real que ofrece la UI. |
-| 5 | Contrastar vencidos con L-002 y no contar L-004 devuelto. | Referencia: 1 vencido/no devuelto; 1 devuelto excluido de vigentes. |
-| 6 | Si hay bloque «últimos préstamos», anotar IDs/orden y comparar fecha: L-003 (11/20 12:00Z), L-001 (11/20 10:00Z), L-004 (11/15), L-002 (10/20). | No inventar cantidad máxima; completitud y orden se califican cuando PA-02 los defina. |
-| 7 | Comparar con el punto de control y comprobar que la consulta no lo modificó. | Registros intactos. |
+| 2 | Iniciar sesión como Soporte desde la pantalla de ingreso. | La sesión de soporte se inicia; aún no se evalúa el resumen. |
+| 3 | Abrir Inicio desde la navegación disponible para Soporte. | Se carga el Inicio del perfil Soporte. |
+| 4 | Comparar inventario por tipo. | Portátil: 3 total/1 disponible; tableta: 2/1. |
+| 5 | Contrastar contador/lista de activos con L-001 y L-003. | Referencia: 2 préstamos activos. Registrar el formato visible. |
+| 6 | Contrastar vencidos con L-002 y no contar L-004 devuelto. | Referencia: 1 vencido/no devuelto; L-004 excluido de vigentes. |
+| 7 | Si aparece «últimos préstamos», anotar IDs/orden y contrastar fechas: L-003 (20/11 12:00Z), L-001 (20/11 10:00Z), L-004 (15/11), L-002 (20/10). | No inventar cantidad máxima; completitud y orden se califican cuando PA-02 los defina. |
+| 8 | Comparar con el punto de control y comprobar que la consulta no lo modificó. | Registros intactos. |
 
 Sin ejecución acreditada. Evidencias se incorporan a 3.2 solo tras una corrida autorizada.

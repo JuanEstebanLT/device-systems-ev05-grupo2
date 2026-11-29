@@ -1,20 +1,19 @@
 # SCR-INT-INI-005 - Inicio de administrador
 
-[Índice](../2.4_Casos_de_prueba/00_Indice_de_casos.md) · [Caso](../2.4_Casos_de_prueba/INT-INI-005.md) · [Matriz](../2.2_Matriz_de_trazabilidad.md)
+[Índice](../2.4_Casos_de_prueba/00_Indice_de_casos.md) · [Caso](../2.4_Casos_de_prueba/INT-INI-005.md) · [Matriz](../2.2_Matriz_de_trazabilidad.md) · [Dato D-005](../2.3_Datos_de_prueba.md#datos-por-caso)
 
 Estado del artefacto: Borrador para revisión · Ejecución: No ejecutado
 
-Caso INT-INI-005 · HU-025 · RF-025 · CA-HU-025-03 · ESC-INT-INI-005 · Riesgo R-03: Resumen incompleto de soporte/administración
-Antes de empezar: confirmar precondiciones, ambiente 2.6 y dato D-005; no ejecutar en producción.
-Resultado esperado: Se muestra el resumen exigido para administrador; detalles no definidos sujetos a PA-02.
+Precondición: ambiente QA autorizado y build registrada; F-INI-BASE restaurado; cuenta Administrador ficticia. PA-02 debe resolverse antes de calificar la completitud/cantidad de «últimos préstamos».
 
-| N.º | Tipo | Paso o verificación | Resultado esperado |
-|---:|---|---|---|
-| 1 | Verificación | Confirmar la URL/build de ensayo y consultar que no sea producción. | El ambiente autorizado queda identificado; si falta, no iniciar. |
-| 2 | Verificación | Restaurar el fixture y preparar el perfil indicado en el caso. | Datos coinciden con Dato asignado; no se exponen credenciales. |
-| 3 | Paso | Iniciar sesión como Administrador y abrir Inicio. | La condición del escenario queda preparada en el ambiente. |
-| 4 | Paso | Abrir o recargar Inicio y esperar el estado de la consulta. | Se observa el estado real de la solicitud. |
-| 5 | Verificación | Inspeccionar el bloque, permiso, mensaje o fecha que indica el caso. | El resultado observable coincide con el criterio esperado, según fixture. |
-| 6 | Verificación | Comparar con el punto de control; restaurar datos si aplica y registrar solo evidencia real después de ejecutar. | El banco permanece No ejecutado hasta una corrida real. |
+| Paso | Acción / verificación | Resultado esperado |
+|---:|---|---|
+| 1 | Confirmar ambiente no productivo; restaurar E-001..E-005 y L-001..L-004. | Inventario: portátil 3/1 disponibles, tableta 2/1; activos L-001/L-003, vencido L-002, devuelto L-004. |
+| 2 | Iniciar sesión como Administrador desde la pantalla de ingreso. | Se inicia la sesión de Administrador; aún no se evalúa Inicio. |
+| 3 | Abrir Inicio desde la navegación del Administrador. | Inicio carga con el perfil actual. |
+| 4 | Verificar inventario por tipo en Inicio. | Portátil total 3/disponible 1; tableta total 2/disponible 1. |
+| 5 | Contrastar resumen de activos/vencidos con los registros. | Referencia: 2 activos (L-001, L-003), 1 vencido/no devuelto (L-002); L-004 devuelto no cuenta como vigente. |
+| 6 | Si existe bloque de últimos préstamos, anotar IDs/orden/fecha que muestra. | Referencia por fecha: L-003, L-001, L-004, L-002; cantidad y criterio de inclusión pendientes de PA-02. |
+| 7 | Comprobar que no aparezcan IDs de fixture distintos ni cambien los registros tras la consulta. | Vista contrastada; E-001..E-005 y L-001..L-004 sin cambios. |
 
-Al terminar una ejecución real: registrar estado, primer paso divergente e evidencia en 3.2. Actualmente no hay corrida.
+No se ha ejecutado. Registrar evidencia real en 3.2 solo tras una corrida autorizada.
