@@ -1,19 +1,19 @@
 # SCR-INT-LIS-012 - Reintento no modifica registros
 
-[Índice](../2.4_Casos_de_prueba/00_Indice_de_casos.md) · [Caso](../2.4_Casos_de_prueba/INT-LIS-012.md) · [Matriz](../2.2_Matriz_de_trazabilidad.md)
+[Índice](../2.4_Casos_de_prueba/00_Indice_de_casos.md) · [Caso](../2.4_Casos_de_prueba/INT-LIS-012.md) · [Matriz](../2.2_Matriz_de_trazabilidad.md) · [Dato D-012](../2.3_Datos_de_prueba.md#datos-por-caso)
 
 Estado del artefacto: Borrador para revisión · Ejecución: No ejecutado
-Caso INT-LIS-012 · HU-029/RF-029 · CA-HU-029-05 · ESC-INT-LIS-012 · Riesgo R-05: Retry modifica datos o evita permisos
-Antes de empezar: confirmar precondiciones y fixture D-012; nunca usar producción ni rutas no documentadas.
-Resultado esperado: No se crean, actualizan ni eliminan registros.
+Caso INT-LIS-012 · HU-029/RF-029 · R-05
 
-| N.º | Tipo | Paso o verificación | Resultado esperado |
-|---:|---|---|---|
-| 1 | Verificación | Confirmar ambiente, build, listado y permisos registrados en 2.6. | Si dato requerido falta, detener; no iniciar en producción. |
-| 2 | Verificación | Restaurar la fixture indicada en 2.3 y disponer la respuesta controlada. | La condición coincide con Dato del caso y no usa valores reales. |
-| 3 | Paso | Comparar registros de ensayo antes y después de reintentar. | Se prepara la solicitud/respuesta indicada sin inferir contrato. |
-| 4 | Paso | Abrir/actualizar el listado o seleccionar Reintentar según el escenario. | Se observa la transición de estado correspondiente. |
-| 5 | Verificación | Inspeccionar datos, vacío, error, identificador o accesibilidad según el caso. | El resultado observable coincide con CA/RNF asociado. |
-| 6 | Verificación | Comparar con la fixture y registrar evidencia únicamente después de una futura ejecución real. | Por ahora el caso continúa No ejecutado. |
+Precondición: ambiente no productivo, build/listado y perfil autorizados registrados en 2.6; datos ficticios de 2.3. No usar producción ni asumir URL, payload, códigos o mensajes no acordados.
 
-Al ejecutar en una corrida real: registrar resultado, paso divergente y evidencia en 3.2. No hay corrida actualmente.
+| N.º | Acción / verificación | Resultado esperado |
+|---:|---|---|
+| 1 | Confirme ambiente, build, listado, permisos y fixture D-012 antes de preparar la corrida. | Si falta una definición necesaria, detener; ninguna prueba se ejecuta en producción. |
+| 2 | Cargue el punto de control de solo lectura D-012 y anote los valores/IDs ficticios presentes antes de consultar. | La condición inicial corresponde a D-012; registre el estado de partida sin alterar datos ajenos al ensayo. |
+| 3 | Provoque el error de ensayo y active Reintentar una vez. | Se realiza únicamente la transición prevista para INT-LIS-012. |
+| 4 | Tome una segunda instantánea con el mismo mecanismo autorizado y compare IDs, valores y cantidad fila por fila. | Antes y después coinciden: no se creó, actualizó ni eliminó ningún registro. |
+| 5 | Compare con la respuesta/fixture y punto de control aplicables; anote evidencia anonimizada solo durante una futura corrida autorizada. | No se declara resultado real antes de ejecutar. |
+| 6 | Registre en 3.2 resultado, paso divergente, evidencia e incidencia observada; actualice 4.1 si aparece defecto. | Hasta la corrida, estado No ejecutado e incidencia no evaluable. |
+
+No ejecutado; no hay evidencia empírica.

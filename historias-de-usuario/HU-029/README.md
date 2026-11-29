@@ -2,19 +2,19 @@
 
 **Empieza aquí:** [Flujo metodológico](00_Flujo_metodologico.md) · [Nomenclatura](00_Nomenclatura.md)
 
-> Copia de trabajo. Las fases 01 a 04 están desarrolladas como diseño documental pendiente de revisión. No se han ejecutado pruebas. La nomenclatura INT y sus funcionalidades son propuestas del equipo.
+> Copia de trabajo. Las fases 01 a 04 están preparadas como diseño documental parcial pendiente de revisión y de resolver PA-01..PA-04. No se han ejecutado pruebas. La nomenclatura INT y sus funcionalidades son propuestas del equipo.
 
 | Control del banco | Valor |
 |---|---|
 | Proyecto | Device Systems · EV05 · Equipo 2 |
 | Historia | HU-029 Informar el estado de los listados · RF-029 |
-| Versión del banco | 1.0 (borrador completo; pendiente revisión) |
+| Versión del banco | 1.0 (diseño parcial; pendiente revisión) |
 | Versión del producto | Pendiente de identificar antes de ejecución |
 | Responsable de elaboración | Diego Bermúdez (previsto) |
 | Responsable de revisión | Manuela Córdoba Robledo (previsto; pendiente) |
 | Última actualización | 28/11/2026 |
 | Estado del artefacto | Borrador |
-| Estado de ejecución | 17 casos No ejecutado |
+| Estado de ejecución | 17 casos No ejecutado; cobertura parcial sujeta a PA-01..PA-04 |
 
 **Issue:** [#8](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/8) · **Criterios oficiales:** 5.
 
