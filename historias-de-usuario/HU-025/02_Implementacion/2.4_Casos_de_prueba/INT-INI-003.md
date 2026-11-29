@@ -13,7 +13,7 @@ Estado del artefacto: Borrador para revisión por pares · Ejecución: No ejecut
 | Tipo/técnica | Funcional · Caja negra · partición de equivalencia/transición/tabla de decisión según 1.3 |
 | Prioridad | Media |
 | Precondiciones | 1. Ambiente de ensayo, URL/build y accesos se identifican en 2.6; no usar producción ni cuentas reales.<br>2. Restaurar el fixture indicado; perfiles/credenciales se preparan por canal seguro, nunca se guardan en archivos.<br>3. Resolver PA aplicable o registrar aceptación del supuesto provisional. |
-| Datos ficticios | D-003 · F-INI-SIN-CURSO: solo L-006 devuelto; ver [2.3 Datos](../2.3_Datos_de_prueba.md) |
+| Datos ficticios | D-003 · F-INI-SIN-CURSO: solo L-008 devuelto; ver [2.3 Datos](../2.3_Datos_de_prueba.md) |
 | Pasos del caso | 1. Confirmar ambiente/perfil/fixture. 2. Iniciar sesión como Usuario C y abrir Inicio. 3. Seguir el script asociado. 4. Comparar estado visible con datos ficticios. 5. Restaurar punto de control si aplica. |
 | Resultado observable esperado | Se ve inventario y ausencia de préstamos; el préstamo devuelto no aparece como en curso. |
 | Postcondición | No alterar datos persistentes; restaurar fixture si el caso incluye cambio controlado. |

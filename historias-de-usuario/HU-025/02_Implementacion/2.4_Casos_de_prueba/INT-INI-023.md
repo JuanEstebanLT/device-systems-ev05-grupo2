@@ -1,21 +1,17 @@
 # INT-INI-023 - Fechas en español y hora local
 
-[Índice](00_Indice_de_casos.md) · [Matriz](../2.2_Matriz_de_trazabilidad.md) · [Script asociado](../2.5_Scripts_de_prueba/SCR-INT-INI-023.md)
+[Índice](00_Indice_de_casos.md) · [Matriz](../2.2_Matriz_de_trazabilidad.md) · [Script](../2.5_Scripts_de_prueba/SCR-INT-INI-023.md) · [Datos D-023](../2.3_Datos_de_prueba.md#datos-por-caso)
 
 Estado del artefacto: Borrador para revisión por pares · Ejecución: No ejecutado
 
 | Elemento | Contenido |
 |---|---|
-| Identificador y nombre | INT-INI-023 · Fechas en español y hora local |
-| Requerimiento/criterio | HU-025 / RF-025 · RNF-007 / CC-013 |
-| Escenario | ESC-INT-INI-023 · Fechas en español y hora local · Calidad |
-| Riesgo | R-07: Fecha local incorrecta |
-| Tipo/técnica | No funcional · Caja negra · partición de equivalencia/transición/tabla de decisión según 1.3 |
-| Prioridad | Media |
-| Precondiciones | 1. Ambiente de ensayo, URL/build y accesos se identifican en 2.6; no usar producción ni cuentas reales.<br>2. Restaurar el fixture indicado; perfiles/credenciales se preparan por canal seguro, nunca se guardan en archivos.<br>3. Resolver PA aplicable o registrar aceptación del supuesto provisional. |
-| Datos ficticios | D-023 · Instantes UTC 2026-11-20T04:59Z, 05:00Z, 05:01Z; ver [2.3 Datos](../2.3_Datos_de_prueba.md) |
-| Pasos del caso | 1. Confirmar ambiente/perfil/fixture. 2. Mostrar préstamos con instantes y cambiar zona local de prueba. 3. Seguir el script asociado. 4. Comparar estado visible con datos ficticios. 5. Restaurar punto de control si aplica. |
-| Resultado observable esperado | Fechas en español/hora local y representan los mismos instantes UTC. |
-| Postcondición | No alterar datos persistentes; restaurar fixture si el caso incluye cambio controlado. |
-| Evidencia prevista | Evidencia prevista: captura anonimizadas de estado visible; referencia al fixture; si aplica, respuesta autorizada o consulta de solo lectura. No hay evidencia capturada. |
-| Estado real | No ejecutado; no hay resultado real. |
+| Identificador / criterio | INT-INI-023 · HU-025 / RF-025 · RNF-007 / CC-013 |
+| Escenario / riesgo | ESC-INT-INI-023 · Fechas en español y hora local · R-07 |
+| Técnica / prioridad | No funcional, caja negra; valores límite alrededor de medianoche · Media |
+| Precondiciones | Ambiente QA y perfiles ficticios aprobados; fixture aislado F-INI-FECHAS restaurado. El campo de fecha visible se mapea al contrato confirmado, sin asumir ruta/nombre de API. |
+| Datos | D-023: L-005/E-006=04:59Z; L-006/E-007=05:00Z; L-007/E-008=05:01Z, todos activos de Usuario A. Ver tabla de conversión en 2.3. |
+| Pasos | 1. Configurar zona `America/Bogota`; cargar F-INI-FECHAS. 2. Localizar por ID cada préstamo y observar su fecha. 3. Comparar L-005/006/007 con `19/11/2026 23:59`, `20/11/2026 00:00`, `20/11/2026 00:01` respectivamente. 4. Cambiar a `Europe/Madrid`; volver a cargar la misma respuesta/fixture. 5. Comparar con `20/11/2026 05:59`, `20/11/2026 06:00`, `20/11/2026 06:01`. 6. Verificar presentación en español y que no cambie el instante UTC. 7. Restaurar zona del equipo y fixture. |
+| Resultado esperado | Cada fecha corresponde al mismo instante y al huso configurado; en Bogotá L-005 cae el día anterior y L-006/007 el 20/11. Madrid muestra los tres el 20/11. El formato visual exacto puede variar, pero idioma, fecha y minuto deben corresponder. |
+| Postcondición / evidencia | Restaurar zona original y fixture. Evidencia solo después de ejecutar; hoy no hay evidencia ni corrida. |
+| Estado real | No ejecutado. |

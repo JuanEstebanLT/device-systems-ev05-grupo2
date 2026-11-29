@@ -2,19 +2,18 @@
 
 [Índice](../2.4_Casos_de_prueba/00_Indice_de_casos.md) · [Caso](../2.4_Casos_de_prueba/INT-INI-002.md) · [Matriz](../2.2_Matriz_de_trazabilidad.md)
 
-Estado del artefacto: Borrador para revisión · Ejecución: No ejecutado
+Estado: Borrador para revisión · Ejecución: No ejecutado
 
-Caso INT-INI-002 · HU-025 · RF-025 · CA-HU-025-02 · ESC-INT-INI-002 · Riesgo R-02: Mezcla de préstamos/perfiles
-Antes de empezar: confirmar precondiciones, ambiente 2.6 y dato D-002; no ejecutar en producción.
-Resultado esperado: Se ve inventario y solo préstamos propios en curso; inclusión de vencidos sujeta a PA-01.
+Precondición: QA no productivo aprobado; F-INI-BASE restaurado; Usuario A ficticio; registrar build. PA-01 requiere respuesta antes de concluir sobre L-002. No usar producción.
 
-| N.º | Tipo | Paso o verificación | Resultado esperado |
-|---:|---|---|---|
-| 1 | Verificación | Confirmar la URL/build de ensayo y consultar que no sea producción. | El ambiente autorizado queda identificado; si falta, no iniciar. |
-| 2 | Verificación | Restaurar el fixture y preparar el perfil indicado en el caso. | Datos coinciden con Dato asignado; no se exponen credenciales. |
-| 3 | Paso | Iniciar sesión como Usuario A y abrir Inicio. | La condición del escenario queda preparada en el ambiente. |
-| 4 | Paso | Abrir o recargar Inicio y esperar el estado de la consulta. | Se observa el estado real de la solicitud. |
-| 5 | Verificación | Inspeccionar el bloque, permiso, mensaje o fecha que indica el caso. | El resultado observable coincide con el criterio esperado, según fixture. |
-| 6 | Verificación | Comparar con el punto de control; restaurar datos si aplica y registrar solo evidencia real después de ejecutar. | El banco permanece No ejecutado hasta una corrida real. |
+| Paso | Acción / verificación | Resultado esperado |
+|---:|---|---|
+| 1 | Confirmar que ambiente/build son los autorizados y no corresponden a producción. | Si no se confirma, detener sin iniciar corrida. |
+| 2 | Cargar F-INI-BASE. Comprobar E-001..E-005, L-001..L-004 y punto de referencia. | Portátil 3 total/1 disponible; tableta 2/1; no se cambian datos. |
+| 3 | Iniciar sesión como Usuario A y abrir Inicio. | Perfil actual identificado como U-A; sin datos de la sesión anterior. |
+| 4 | Comparar inventario mostrado. | Coincide exactamente con portátil 3/1 y tableta 2/1. |
+| 5 | Revisar préstamos propios e IDs/propietarios según D-002. | L-001 activo de A aparece; L-003 de B no; L-004 devuelto no aparece como vigente. |
+| 6 | Comparar L-002 (vencido/no devuelto) con respuesta documentada de PA-01. | Incluir/excluir únicamente según acuerdo del PO; si no hay respuesta, dejar este oráculo pendiente y no aprobar cobertura completa. |
+| 7 | Verificar que no aparezcan resúmenes exclusivos de soporte/admin y que no haya cambios en el fixture. | Sin bloque restringido ni alteración de registros. |
 
-Al terminar una ejecución real: registrar estado, primer paso divergente e evidencia en 3.2. Actualmente no hay corrida.
+No se ha ejecutado este script. Tras una corrida real, registrar resultado/evidencia en 3.2.

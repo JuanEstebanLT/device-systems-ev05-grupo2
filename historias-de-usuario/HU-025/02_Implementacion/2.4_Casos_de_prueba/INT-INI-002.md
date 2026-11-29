@@ -1,21 +1,19 @@
 # INT-INI-002 - Inicio de usuario con préstamos en curso
 
-[Índice](00_Indice_de_casos.md) · [Matriz](../2.2_Matriz_de_trazabilidad.md) · [Script asociado](../2.5_Scripts_de_prueba/SCR-INT-INI-002.md)
+[Índice](00_Indice_de_casos.md) · [Matriz](../2.2_Matriz_de_trazabilidad.md) · [Script](../2.5_Scripts_de_prueba/SCR-INT-INI-002.md) · [Datos D-002](../2.3_Datos_de_prueba.md#datos-por-caso)
 
 Estado del artefacto: Borrador para revisión por pares · Ejecución: No ejecutado
 
 | Elemento | Contenido |
 |---|---|
-| Identificador y nombre | INT-INI-002 · Inicio de usuario con préstamos en curso |
-| Requerimiento/criterio | HU-025 / RF-025 · CA-HU-025-02 |
-| Escenario | ESC-INT-INI-002 · Inicio de usuario con préstamos en curso · Alterno |
-| Riesgo | R-02: Mezcla de préstamos/perfiles |
-| Tipo/técnica | Funcional · Caja negra · partición de equivalencia/transición/tabla de decisión según 1.3 |
+| Identificador | INT-INI-002 |
+| Criterio/RNF | HU-025 / RF-025 · CA-HU-025-02; RNF-002 / CC-003 |
+| Escenario/riesgo | ESC-INT-INI-002 · Usuario con préstamos en curso · R-02: mezcla de préstamos/perfiles |
+| Técnica | Funcional, caja negra; partición de equivalencia y tabla de decisión. |
 | Prioridad | Alta |
-| Precondiciones | 1. Ambiente de ensayo, URL/build y accesos se identifican en 2.6; no usar producción ni cuentas reales.<br>2. Restaurar el fixture indicado; perfiles/credenciales se preparan por canal seguro, nunca se guardan en archivos.<br>3. Resolver PA aplicable o registrar aceptación del supuesto provisional. |
-| Datos ficticios | D-002 · F-INI-BASE: L-001 activo y L-002 vencido de Usuario A; ver [2.3 Datos](../2.3_Datos_de_prueba.md) |
-| Pasos del caso | 1. Confirmar ambiente/perfil/fixture. 2. Iniciar sesión como Usuario A y abrir Inicio. 3. Seguir el script asociado. 4. Comparar estado visible con datos ficticios. 5. Restaurar punto de control si aplica. |
-| Resultado observable esperado | Se ve inventario y solo préstamos propios en curso; inclusión de vencidos sujeta a PA-01. |
-| Postcondición | No alterar datos persistentes; restaurar fixture si el caso incluye cambio controlado. |
-| Evidencia prevista | Evidencia prevista: captura anonimizadas de estado visible; referencia al fixture; si aplica, respuesta autorizada o consulta de solo lectura. No hay evidencia capturada. |
-| Estado real | No ejecutado; no hay resultado real. |
+| Precondiciones | QA no productivo aprobado; F-INI-BASE restaurado; sesión ficticia de Usuario A. Registrar versión/build. No iniciar si PA-01 no tiene decisión del PO para clasificar L-002 en «en curso». |
+| Datos | D-002: L-001 activo y L-002 vencido de A; L-003 activo de B; L-004 devuelto de A. Totales inventario: portátil 3/1 disponibles, tableta 2/1. |
+| Pasos | 1. Confirmar el fixture y la sesión U-A. 2. Abrir/recargar Inicio. 3. Comparar inventario con 3/1 y 2/1. 4. Identificar préstamos que aparecen en el bloque propio. 5. Contrastar IDs/propietarios con L-001 a L-004 en el punto de control. |
+| Resultado esperado | El inventario coincide. L-001 aparece como propio activo; L-003 (ajeno) y L-004 (devuelto) no aparecen como préstamos en curso. L-002 solo se clasifica según respuesta de PA-01; no se declara cobertura completa para ese punto antes de la decisión. |
+| Postcondición/evidencia | No cambia ningún registro. Evidencia prevista: captura anonimizada y comparación autorizada, solo después de ejecutar; hoy no existe evidencia. |
+| Estado real | No ejecutado. |

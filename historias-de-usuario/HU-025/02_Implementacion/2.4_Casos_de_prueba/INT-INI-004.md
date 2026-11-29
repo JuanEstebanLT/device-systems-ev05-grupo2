@@ -1,21 +1,19 @@
 # INT-INI-004 - Inicio de soporte
 
-[Índice](00_Indice_de_casos.md) · [Matriz](../2.2_Matriz_de_trazabilidad.md) · [Script asociado](../2.5_Scripts_de_prueba/SCR-INT-INI-004.md)
+[Índice](00_Indice_de_casos.md) · [Matriz](../2.2_Matriz_de_trazabilidad.md) · [Script](../2.5_Scripts_de_prueba/SCR-INT-INI-004.md) · [Datos D-004](../2.3_Datos_de_prueba.md#datos-por-caso)
 
 Estado del artefacto: Borrador para revisión por pares · Ejecución: No ejecutado
 
 | Elemento | Contenido |
 |---|---|
-| Identificador y nombre | INT-INI-004 · Inicio de soporte |
-| Requerimiento/criterio | HU-025 / RF-025 · CA-HU-025-03 |
-| Escenario | ESC-INT-INI-004 · Inicio de soporte · Alterno |
-| Riesgo | R-03: Resumen incompleto de soporte/administración |
-| Tipo/técnica | Funcional · Caja negra · partición de equivalencia/transición/tabla de decisión según 1.3 |
-| Prioridad | Media |
-| Precondiciones | 1. Ambiente de ensayo, URL/build y accesos se identifican en 2.6; no usar producción ni cuentas reales.<br>2. Restaurar el fixture indicado; perfiles/credenciales se preparan por canal seguro, nunca se guardan en archivos.<br>3. Resolver PA aplicable o registrar aceptación del supuesto provisional. |
-| Datos ficticios | D-004 · F-INI-BASE con préstamos de Usuario A y B; ver [2.3 Datos](../2.3_Datos_de_prueba.md) |
-| Pasos del caso | 1. Confirmar ambiente/perfil/fixture. 2. Iniciar sesión como Soporte y abrir Inicio. 3. Seguir el script asociado. 4. Comparar estado visible con datos ficticios. 5. Restaurar punto de control si aplica. |
-| Resultado observable esperado | Se muestran resúmenes de activos, vencidos y últimos préstamos según PA-02; contrastan con registros. |
-| Postcondición | No alterar datos persistentes; restaurar fixture si el caso incluye cambio controlado. |
-| Evidencia prevista | Evidencia prevista: captura anonimizadas de estado visible; referencia al fixture; si aplica, respuesta autorizada o consulta de solo lectura. No hay evidencia capturada. |
-| Estado real | No ejecutado; no hay resultado real. |
+| Identificador | INT-INI-004 |
+| Criterio/RNF | HU-025 / RF-025 · CA-HU-025-03; RNF-002 / CC-002 |
+| Escenario/riesgo | ESC-INT-INI-004 · Inicio de soporte · R-03: resumen incompleto |
+| Técnica | Funcional, caja negra; partición de equivalencia y comparación contra fixture. |
+| Prioridad | Alta |
+| Precondiciones | QA aprobado, F-INI-BASE restaurado y cuenta ficticia Soporte. Registrar versión/build. No iniciar si PA-02 no define qué resumen se espera o cómo se evalúa su completitud. |
+| Datos | D-004: activos L-001 y L-003 (2); vencido/no devuelto L-002 (1); devuelto L-004 (1, excluido de vigentes). Últimos por fecha: L-003, L-001, L-004, L-002. |
+| Pasos | 1. Confirmar perfil Soporte y punto de control. 2. Abrir/recargar Inicio. 3. Comparar inventario: portátil 3/1, tableta 2/1. 4. Contrastar contadores visibles de activos y vencidos con los IDs anteriores. 5. Si existe lista de últimos, registrar los IDs/orden que muestra y compararlos con las fechas; evaluar completitud/cantidad solo cuando PA-02 lo defina. 6. Confirmar que L-004 no cuenta como vigente. |
+| Resultado esperado | Los bloques permitidos a Soporte corresponden a los registros. Oráculo de referencia: 2 activos, 1 vencido, 1 devuelto no vigente. La cantidad/formato de contadores y el alcance/orden de «últimos» permanecen parciales hasta respuesta de PA-02. |
+| Postcondición/evidencia | Fixture sin cambios; capturas anonimizadas y consulta de referencia autorizada solo tras ejecución real. |
+| Estado real | No ejecutado. |

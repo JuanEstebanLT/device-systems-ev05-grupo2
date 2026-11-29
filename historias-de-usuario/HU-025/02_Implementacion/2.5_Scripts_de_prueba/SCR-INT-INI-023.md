@@ -2,19 +2,16 @@
 
 [Índice](../2.4_Casos_de_prueba/00_Indice_de_casos.md) · [Caso](../2.4_Casos_de_prueba/INT-INI-023.md) · [Matriz](../2.2_Matriz_de_trazabilidad.md)
 
-Estado del artefacto: Borrador para revisión · Ejecución: No ejecutado
+Estado: Borrador para revisión · Ejecución: No ejecutado
 
-Caso INT-INI-023 · HU-025 · RF-025 · RNF-007 / CC-013 · ESC-INT-INI-023 · Riesgo R-07: Fecha local incorrecta
-Antes de empezar: confirmar precondiciones, ambiente 2.6 y dato D-023; no ejecutar en producción.
-Resultado esperado: Fechas en español/hora local y representan los mismos instantes UTC.
+Precondición: QA aprobado, build/contrato registrados, fixture aislado F-INI-FECHAS cargado con tres préstamos activos de Usuario A. Anotar y restaurar la zona original del equipo. No asumir campo ni ruta de servicio.
 
-| N.º | Tipo | Paso o verificación | Resultado esperado |
-|---:|---|---|---|
-| 1 | Verificación | Confirmar la URL/build de ensayo y consultar que no sea producción. | El ambiente autorizado queda identificado; si falta, no iniciar. |
-| 2 | Verificación | Restaurar el fixture y preparar el perfil indicado en el caso. | Datos coinciden con Dato asignado; no se exponen credenciales. |
-| 3 | Paso | Mostrar préstamos con instantes y cambiar zona local de prueba. | La condición del escenario queda preparada en el ambiente. |
-| 4 | Paso | Mostrar préstamos con instantes y cambiar zona local de prueba. | Se completa el recorrido de calidad indicado. |
-| 5 | Verificación | Inspeccionar el bloque, permiso, mensaje o fecha que indica el caso. | El resultado observable coincide con el criterio esperado, según fixture. |
-| 6 | Verificación | Comparar con el punto de control; restaurar datos si aplica y registrar solo evidencia real después de ejecutar. | El banco permanece No ejecutado hasta una corrida real. |
+| Paso | Acción / verificación | Resultado esperado |
+|---:|---|---|
+| 1 | Configurar zona `America/Bogota`; recargar la misma respuesta/fixture. | L-005 04:59Z → 19/11/2026 23:59; L-006 05:00Z → 20/11/2026 00:00; L-007 05:01Z → 20/11/2026 00:01. |
+| 2 | Verificar fecha de cada ID de préstamo y presentación en español. | Coinciden día y minuto; valor no se desplaza ni se asigna a otro préstamo. |
+| 3 | Cambiar zona a `Europe/Madrid`, recargar la misma respuesta/fixture. | L-005→20/11 05:59; L-006→20/11 06:00; L-007→20/11 06:01 (CET, UTC+01). |
+| 4 | Comparar cada valor local con su instante UTC de origen. | Se conserva el instante; solo cambia su representación local. |
+| 5 | Restaurar zona del equipo y fixture de QA. | Ambos se devuelven al punto de control; registrar evidencia únicamente si se ejecutó. |
 
-Al terminar una ejecución real: registrar estado, primer paso divergente e evidencia en 3.2. Actualmente no hay corrida.
+No se ha ejecutado.

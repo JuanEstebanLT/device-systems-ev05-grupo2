@@ -1,21 +1,19 @@
 # INT-INI-014 - Usuario sin acceso a resúmenes de soporte
 
-[Índice](00_Indice_de_casos.md) · [Matriz](../2.2_Matriz_de_trazabilidad.md) · [Script asociado](../2.5_Scripts_de_prueba/SCR-INT-INI-014.md)
+[Índice](00_Indice_de_casos.md) · [Matriz](../2.2_Matriz_de_trazabilidad.md) · [Script](../2.5_Scripts_de_prueba/SCR-INT-INI-014.md) · [Datos D-014](../2.3_Datos_de_prueba.md#datos-por-caso)
 
 Estado del artefacto: Borrador para revisión por pares · Ejecución: No ejecutado
 
 | Elemento | Contenido |
 |---|---|
-| Identificador y nombre | INT-INI-014 · Usuario sin acceso a resúmenes de soporte |
-| Requerimiento/criterio | HU-025 / RF-025 · CA-HU-025-02; CA-HU-025-03; RNF-002 / CC-003 |
-| Escenario | ESC-INT-INI-014 · Usuario sin acceso a resúmenes de soporte · Excepción |
-| Riesgo | R-01: Exposición de información restringida |
-| Tipo/técnica | Funcional · Caja negra · partición de equivalencia/transición/tabla de decisión según 1.3 |
+| Identificador | INT-INI-014 |
+| Criterio/RNF | HU-025 / RF-025 · CA-HU-025-02/03; RNF-002 / CC-003 |
+| Escenario/riesgo | ESC-INT-INI-014 · Usuario no autorizado · R-01: exposición de información restringida |
+| Técnica | Funcional, caja negra; tabla de decisión/permisos y comparación de datos. |
 | Prioridad | Alta |
-| Precondiciones | 1. Ambiente de ensayo, URL/build y accesos se identifican en 2.6; no usar producción ni cuentas reales.<br>2. Restaurar el fixture indicado; perfiles/credenciales se preparan por canal seguro, nunca se guardan en archivos.<br>3. Resolver PA aplicable o registrar aceptación del supuesto provisional. |
-| Datos ficticios | D-014 · F-INI-BASE; intento controlado conforme al contrato confirmado; ver [2.3 Datos](../2.3_Datos_de_prueba.md) |
-| Pasos del caso | 1. Confirmar ambiente/perfil/fixture. 2. Iniciar sesión como Usuario A y comprobar rechazo de resumen protegido. 3. Seguir el script asociado. 4. Comparar estado visible con datos ficticios. 5. Restaurar punto de control si aplica. |
-| Resultado observable esperado | Usuario no obtiene resúmenes exclusivos; rechazo según contrato y registros sin cambio. |
-| Postcondición | No alterar datos persistentes; restaurar fixture si el caso incluye cambio controlado. |
-| Evidencia prevista | Evidencia prevista: captura anonimizadas de estado visible; referencia al fixture; si aplica, respuesta autorizada o consulta de solo lectura. No hay evidencia capturada. |
-| Estado real | No ejecutado; no hay resultado real. |
+| Precondiciones | QA no productivo; F-INI-BASE; cuenta de Usuario A; contrato de consultas confirmado antes de probar una respuesta del servicio. No inventar rutas/códigos. |
+| Datos | D-014: U-A tiene L-001/L-002; L-003 pertenece a B; resúmenes de personal se derivan de L-001..L-004. |
+| Pasos | 1. Iniciar sesión como U-A y abrir Inicio. 2. Verificar por separado qué bloques aparecen en la interfaz. 3. Confirmar que no se muestran contadores/listas de activos, vencidos o últimos préstamos exclusivos de Soporte/Administrador. 4. Contrastar préstamos propios con D-014: L-003 y sus datos de B no deben exponerse; L-002 sigue sujeto a PA-01. 5. Si el contrato permite una solicitud protegida directa, ejecutar únicamente el método/ruta documentados en QA y comprobar rechazo conforme al contrato; si no existe operación directa definida, no inventarla ni inferir seguridad del solo hecho de ocultar un bloque. 6. Comparar registros antes/después. |
+| Resultado esperado | La interfaz de Usuario A no expone resúmenes de personal ni datos ajenos. Cualquier rechazo de servicio se contrasta con el contrato real; PA-01 y contrato pendientes limitan la completitud. No se altera F-INI-BASE. |
+| Postcondición/evidencia | Registros intactos. Evidencia prevista: pantalla y, solo si hay contrato autorizado, respuesta sin tokens/secretos. No hay evidencia capturada. |
+| Estado real | No ejecutado. |
