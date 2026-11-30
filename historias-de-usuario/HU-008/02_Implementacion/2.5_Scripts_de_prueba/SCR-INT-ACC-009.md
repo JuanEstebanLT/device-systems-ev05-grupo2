@@ -7,7 +7,7 @@
 | Elemento | Contenido |
 |---|---|
 | Nombre | SCR-INT-ACC-009 |
-| Descripción | Pasos y puntos de verificación para comprobar: verificar que al escribir la dirección de una pantalla protegida se aplican las mismas comprobaciones de sesión y rol. |
+| Descripción | Pasos y puntos de verificación para comprobar que al escribir la dirección de una pantalla protegida se aplican las mismas comprobaciones de sesión y rol. |
 | Caso asociado | INT-ACC-009 · CA-HU-008-05 |
 | Antes de empezar | Punto de control PC-008 restaurado. Para D-009A sin sesión; para D-009B y D-009C sesión vigente de U01. Direcciones de Editar dispositivo (E00) y Registrar devolución (P01) registradas en 3.1 (PA-01). |
 | Variantes | D-009A, D-009B, D-009C. Repetir el script completo por cada variante, desde PC-008. |

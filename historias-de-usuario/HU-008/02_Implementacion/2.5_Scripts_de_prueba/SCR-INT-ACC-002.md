@@ -7,7 +7,7 @@
 | Elemento | Contenido |
 |---|---|
 | Nombre | SCR-INT-ACC-002 |
-| Descripción | Pasos y puntos de verificación para comprobar: verificar que, sin sesión, la pantalla del Panel de préstamos pide iniciar sesión y no responde con Acceso denegado. |
+| Descripción | Pasos y puntos de verificación para comprobar que, sin sesión, la pantalla del Panel de préstamos pide iniciar sesión y no responde con Acceso denegado. |
 | Caso asociado | INT-ACC-002 · CA-HU-008-01; regla 27 |
 | Antes de empezar | Punto de control PC-008 restaurado. Navegador sin sesión iniciada. Dirección del Panel de préstamos registrada en 3.1 (PA-01). |
 | Variantes | D-002. Repetir el script completo por cada variante, desde PC-008. |

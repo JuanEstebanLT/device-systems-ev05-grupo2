@@ -7,7 +7,7 @@
 | Elemento | Contenido |
 |---|---|
 | Nombre | SCR-INT-ACC-005 |
-| Descripción | Pasos y puntos de verificación para comprobar: verificar que con sesión de usuario el Panel de préstamos responde Acceso denegado, sin datos del panel y sin cerrar la sesión. |
+| Descripción | Pasos y puntos de verificación para comprobar que con sesión de usuario el Panel de préstamos responde Acceso denegado, sin datos del panel y sin cerrar la sesión. |
 | Caso asociado | INT-ACC-005 · CA-HU-008-03; reglas 24, 26 y 27 |
 | Antes de empezar | Punto de control PC-008 restaurado. Sesión vigente de U01. |
 | Variantes | D-005. Repetir el script completo por cada variante, desde PC-008. |

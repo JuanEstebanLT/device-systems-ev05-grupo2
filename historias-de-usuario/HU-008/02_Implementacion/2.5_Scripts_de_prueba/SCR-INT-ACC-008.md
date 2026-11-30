@@ -7,7 +7,7 @@
 | Elemento | Contenido |
 |---|---|
 | Nombre | SCR-INT-ACC-008 |
-| Descripción | Pasos y puntos de verificación para comprobar: verificar que una persona usuaria con sesión abre Mis préstamos y ve solo sus préstamos. |
+| Descripción | Pasos y puntos de verificación para comprobar que una persona usuaria con sesión abre Mis préstamos y ve solo sus préstamos. |
 | Caso asociado | INT-ACC-008 · CA-HU-008-04 |
 | Antes de empezar | Punto de control PC-008 restaurado. Sesión vigente de U01. |
 | Variantes | D-008. Repetir el script completo por cada variante, desde PC-008. |

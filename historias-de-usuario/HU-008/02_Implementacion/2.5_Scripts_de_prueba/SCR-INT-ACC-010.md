@@ -7,7 +7,7 @@
 | Elemento | Contenido |
 |---|---|
 | Nombre | SCR-INT-ACC-010 |
-| Descripción | Pasos y puntos de verificación para comprobar: verificar que con rol de soporte el Panel de préstamos se abre igual desde el menú y escribiendo su dirección. |
+| Descripción | Pasos y puntos de verificación para comprobar que con rol de soporte el Panel de préstamos se abre igual desde el menú y escribiendo su dirección. |
 | Caso asociado | INT-ACC-010 · CA-HU-008-05; CA-HU-008-04 |
 | Antes de empezar | Punto de control PC-008 restaurado. Sesión vigente de S01. |
 | Variantes | D-010. Repetir el script completo por cada variante, desde PC-008. |

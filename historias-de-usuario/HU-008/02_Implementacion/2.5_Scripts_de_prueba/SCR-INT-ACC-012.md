@@ -7,7 +7,7 @@
 | Elemento | Contenido |
 |---|---|
 | Nombre | SCR-INT-ACC-012 |
-| Descripción | Pasos y puntos de verificación para comprobar: verificar que un visitante abre el Inventario y el historial de un dispositivo sin que se le pida iniciar sesión. |
+| Descripción | Pasos y puntos de verificación para comprobar que un visitante abre el Inventario y el historial de un dispositivo sin que se le pida iniciar sesión. |
 | Caso asociado | INT-ACC-012 · Regla 25 |
 | Antes de empezar | Punto de control PC-008 restaurado. Navegador sin sesión. |
 | Variantes | D-012A, D-012B. Repetir el script completo por cada variante, desde PC-008. |

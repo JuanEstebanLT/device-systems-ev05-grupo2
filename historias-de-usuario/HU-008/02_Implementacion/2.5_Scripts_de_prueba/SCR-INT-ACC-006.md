@@ -7,7 +7,7 @@
 | Elemento | Contenido |
 |---|---|
 | Nombre | SCR-INT-ACC-006 |
-| Descripción | Pasos y puntos de verificación para comprobar: verificar que con sesión de usuario la pantalla Registrar dispositivo responde Acceso denegado y el inventario no cambia. |
+| Descripción | Pasos y puntos de verificación para comprobar que con sesión de usuario la pantalla Registrar dispositivo responde Acceso denegado y el inventario no cambia. |
 | Caso asociado | INT-ACC-006 · CA-HU-008-03 |
 | Antes de empezar | Punto de control PC-008 restaurado (inventario con 3 equipos: E00, E01, E02). Sesión vigente de U01. |
 | Variantes | D-006. Repetir el script completo por cada variante, desde PC-008. |

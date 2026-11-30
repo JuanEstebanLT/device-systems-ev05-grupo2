@@ -7,7 +7,7 @@
 | Elemento | Contenido |
 |---|---|
 | Nombre | SCR-INT-ACC-007 |
-| Descripción | Pasos y puntos de verificación para comprobar: verificar que soporte y administrador abren Registrar dispositivo desde el menú con su formulario disponible. |
+| Descripción | Pasos y puntos de verificación para comprobar que soporte y administrador abren Registrar dispositivo desde el menú con su formulario disponible. |
 | Caso asociado | INT-ACC-007 · CA-HU-008-04 |
 | Antes de empezar | Punto de control PC-008 restaurado. Sesión vigente de S01 o de A01, según la variante. |
 | Variantes | D-007A, D-007B. Repetir el script completo por cada variante, desde PC-008. |

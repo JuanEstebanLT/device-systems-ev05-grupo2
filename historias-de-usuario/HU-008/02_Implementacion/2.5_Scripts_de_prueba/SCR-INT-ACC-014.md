@@ -7,7 +7,7 @@
 | Elemento | Contenido |
 |---|---|
 | Nombre | SCR-INT-ACC-014 |
-| Descripción | Pasos y puntos de verificación para comprobar: verificar que si una persona usuaria solicita al servicio el registro de un dispositivo, la operación se rechaza y el inventario no cambia. |
+| Descripción | Pasos y puntos de verificación para comprobar que si una persona usuaria solicita al servicio el registro de un dispositivo, la operación se rechaza y el inventario no cambia. |
 | Caso asociado | INT-ACC-014 · RNF-002; CA-HU-008-03 |
 | Antes de empezar | Punto de control PC-008 restaurado. Sesión vigente de U01. Contrato de la operación de registro y acceso al servicio de QA confirmados (PA-04). Si no se confirman, el caso queda Bloqueado. |
 | Variantes | D-014. Repetir el script completo por cada variante, desde PC-008. |

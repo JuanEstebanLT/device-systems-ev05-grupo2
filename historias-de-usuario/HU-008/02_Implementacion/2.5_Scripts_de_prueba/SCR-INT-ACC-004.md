@@ -7,7 +7,7 @@
 | Elemento | Contenido |
 |---|---|
 | Nombre | SCR-INT-ACC-004 |
-| Descripción | Pasos y puntos de verificación para comprobar: verificar que, si se pidió el Panel de préstamos sin sesión e inicia sesión soporte o administrador, se abre el panel. |
+| Descripción | Pasos y puntos de verificación para comprobar que, si se pidió el Panel de préstamos sin sesión e inicia sesión soporte o administrador, se abre el panel. |
 | Caso asociado | INT-ACC-004 · CA-HU-008-02 |
 | Antes de empezar | Punto de control PC-008 restaurado. Navegador sin sesión. Cuentas S01 y A01 activas. Cada variante se ejecuta en una ventana privada nueva. |
 | Variantes | D-004A, D-004B. Repetir el script completo por cada variante, desde PC-008. |

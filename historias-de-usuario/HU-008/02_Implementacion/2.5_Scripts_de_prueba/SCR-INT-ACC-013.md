@@ -7,7 +7,7 @@
 | Elemento | Contenido |
 |---|---|
 | Nombre | SCR-INT-ACC-013 |
-| Descripción | Pasos y puntos de verificación para comprobar: verificar que una pantalla existente pero restringida muestra Acceso denegado, mientras una dirección que no existe muestra Página no encontrada. |
+| Descripción | Pasos y puntos de verificación para comprobar que una pantalla existente pero restringida muestra Acceso denegado, mientras una dirección que no existe muestra Página no encontrada. |
 | Caso asociado | INT-ACC-013 · Regla 26; CA-HU-008-03 |
 | Antes de empezar | Punto de control PC-008 restaurado. Sesión vigente de U01. Dirección inexistente de control acordada en 3.1 (PA-01). |
 | Variantes | D-013A, D-013B. Repetir el script completo por cada variante, desde PC-008. |

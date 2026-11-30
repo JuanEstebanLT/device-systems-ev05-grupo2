@@ -7,7 +7,7 @@
 | Elemento | Contenido |
 |---|---|
 | Nombre | SCR-INT-ACC-003 |
-| Descripción | Pasos y puntos de verificación para comprobar: verificar que, si se pidió Mis préstamos sin sesión e inicia sesión una cuenta con permiso, se abre Mis préstamos. |
+| Descripción | Pasos y puntos de verificación para comprobar que, si se pidió Mis préstamos sin sesión e inicia sesión una cuenta con permiso, se abre Mis préstamos. |
 | Caso asociado | INT-ACC-003 · CA-HU-008-02 |
 | Antes de empezar | Punto de control PC-008 restaurado. Navegador sin sesión. Cuenta U01 activa con el préstamo P01 (equipo E01). |
 | Variantes | D-003. Repetir el script completo por cada variante, desde PC-008. |

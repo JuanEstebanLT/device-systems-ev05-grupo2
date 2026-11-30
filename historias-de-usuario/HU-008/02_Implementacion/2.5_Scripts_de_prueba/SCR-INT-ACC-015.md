@@ -7,7 +7,7 @@
 | Elemento | Contenido |
 |---|---|
 | Nombre | SCR-INT-ACC-015 |
-| Descripción | Pasos y puntos de verificación para comprobar: verificar que la solicitud de ingreso y Acceso denegado se identifican, se leen y permiten continuar con teclado, en computador y en teléfono móvil. |
+| Descripción | Pasos y puntos de verificación para comprobar que la solicitud de ingreso y Acceso denegado se identifican, se leen y permiten continuar con teclado, en computador y en teléfono móvil. |
 | Caso asociado | INT-ACC-015 · RNF-004; RNF-005 |
 | Antes de empezar | Punto de control PC-008 restaurado. Navegador y dispositivos acordados en 3.1 (PA-05). Para el Acceso denegado, sesión vigente de U01. |
 | Variantes | D-015A, D-015B, D-015C, D-015D. Repetir el script completo por cada variante, desde PC-008. |

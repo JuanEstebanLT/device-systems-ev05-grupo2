@@ -7,7 +7,7 @@
 | Elemento | Contenido |
 |---|---|
 | Nombre | SCR-INT-ACC-011 |
-| Descripción | Pasos y puntos de verificación para comprobar: verificar que si se pidió una pantalla de soporte sin sesión y luego ingresa una persona usuaria, no se abre y se informa Acceso denegado. |
+| Descripción | Pasos y puntos de verificación para comprobar que si se pidió una pantalla de soporte sin sesión y luego ingresa una persona usuaria, no se abre y se informa Acceso denegado. |
 | Caso asociado | INT-ACC-011 · CA-HU-008-06; regla 27 |
 | Antes de empezar | Punto de control PC-008 restaurado. Navegador sin sesión. Cuenta U01 activa. Cada variante en una ventana privada nueva. |
 | Variantes | D-011A, D-011B. Repetir el script completo por cada variante, desde PC-008. |

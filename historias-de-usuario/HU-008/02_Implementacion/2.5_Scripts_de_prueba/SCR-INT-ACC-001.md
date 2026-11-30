@@ -7,7 +7,7 @@
 | Elemento | Contenido |
 |---|---|
 | Nombre | SCR-INT-ACC-001 |
-| Descripción | Pasos y puntos de verificación para comprobar: verificar que, sin sesión, la pantalla Mis préstamos no muestra contenido y se solicita iniciar sesión. |
+| Descripción | Pasos y puntos de verificación para comprobar que, sin sesión, la pantalla Mis préstamos no muestra contenido y se solicita iniciar sesión. |
 | Caso asociado | INT-ACC-001 · CA-HU-008-01 |
 | Antes de empezar | Punto de control PC-008 restaurado. Navegador sin sesión iniciada (ventana privada nueva). Dirección de Mis préstamos registrada en 3.1 (PA-01). |
 | Variantes | D-001. Repetir el script completo por cada variante, desde PC-008. |
