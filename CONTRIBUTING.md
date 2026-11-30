@@ -6,9 +6,9 @@
 4. Elaborar exclusivamente los artefactos del issue. Usar datos ficticios y los identificadores originales de HU, criterios, casos y scripts.
 5. Revisar cambios con `git status` y `git diff`, hacer commit descriptivo y publicar la rama.
 6. Abrir un pull request hacia main, vincular el issue con `Closes #numero` cuando el PR resuelva todo el trabajo y mover la tarjeta a In Review.
-7. Otro integrante revisa trazabilidad, cobertura, datos, precondiciones, pasos y resultados esperados; documenta observaciones reales.
-8. Corregir y solicitar una nueva aprobación cuando corresponda. Integrar solo con una aprobación y conversaciones resueltas.
-9. Confirmar cierre del issue, mover a Done y eliminar la rama temporal.
+7. Otro integrante realiza control interno; el revisor designado por Grupo 1 contrasta toda la matriz y recorre un CA de riesgo sin ayuda, registra hallazgos en 2.7 y PR. Grupo 2 revisa todas las HU de Grupo 3.
+8. Corregir y solicitar una nueva aprobación cuando corresponda. Integrar PR de HU solo con aprobación del revisor externo designado por Grupo 1 y conversaciones resueltas.
+9. Confirmar DoD, enlazar carpeta definitiva e issue/PR, mover a Done y eliminar la rama temporal.
 
 No se permiten cambios directos en main, pruebas ejecutadas ficticias ni publicación de datos personales, secretos o material académico original sin permiso.
 
