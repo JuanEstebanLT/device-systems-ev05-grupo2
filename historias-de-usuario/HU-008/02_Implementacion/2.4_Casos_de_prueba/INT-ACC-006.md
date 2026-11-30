@@ -16,6 +16,6 @@
 | Prioridad | Alta |
 | Precondición | Punto de control PC-008 restaurado (inventario con 3 equipos: E00, E01, E02). Sesión vigente de U01. |
 | Datos de entrada | D-006 de [2.3 Datos](../2.3_Datos_de_prueba.md). Cada variante se ejecuta por separado desde PC-008. |
-| Resultado esperado | Se muestra Acceso denegado, no aparece el formulario de registro y el inventario sigue con los mismos 3 equipos. |
-| Postcondición | Inventario con 3 equipos. Sesión de U01 vigente. |
-| Evidencia requerida | Captura del mensaje y captura del inventario antes y después. Sin contraseñas visibles. |
+| Resultado esperado | Se muestra Acceso denegado y no aparece el formulario de registro. El inventario sigue con los mismos 3 equipos y cada uno conserva sus atributos: E00 portátil «QA-E00» disponible, E01 tableta «QA-E01» prestada (P01) y E02 monitor «QA-E02» disponible. |
+| Postcondición | Inventario igual a PC-008 (mismos equipos y mismos atributos). Sesión de U01 vigente. |
+| Evidencia requerida | Captura del mensaje y captura del inventario antes y después, con los atributos de cada equipo visibles. Sin contraseñas visibles. |

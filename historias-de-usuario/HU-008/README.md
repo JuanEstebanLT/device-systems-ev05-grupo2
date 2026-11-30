@@ -9,7 +9,7 @@
 | Proyecto | Device Systems · EV05 · Equipo 2 |
 | Historia | HU-008 Controlar el acceso a pantallas · RF-008 · Prioridad alta |
 | Módulo | Acceso y sesión |
-| Versión del banco | 0.1 (borrador para revisión) |
+| Versión del banco | 0.2 (borrador para revisión) |
 | Versión del producto | Por confirmar con el ambiente de QA (PA-01) |
 | Responsable de elaboración | Manuela Córdoba Robledo (@robledocordoba123-cmyk) |
 | Revisión interna | Diego Bermúdez (@diegobermudez098-can) · pendiente |
