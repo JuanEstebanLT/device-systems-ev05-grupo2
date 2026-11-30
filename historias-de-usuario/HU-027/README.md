@@ -9,7 +9,7 @@
 | Proyecto | Device Systems · EV05 · Equipo 2 |
 | Historia | HU-027 Conservar los filtros en la dirección · RF-027 · Prioridad alta |
 | Módulo | Préstamos y experiencia |
-| Versión del banco | 0.1 (borrador para revisión) |
+| Versión del banco | 0.2 (borrador para revisión) |
 | Versión del producto | Por confirmar con el ambiente de QA |
 | Responsable de elaboración | Manuela Córdoba Robledo (@robledocordoba123-cmyk) |
 | Revisión interna | Juan Esteban Lezcano (@JuanEstebanLT) · pendiente |
@@ -29,8 +29,8 @@
 | Reglas cubiertas | 21, 22 y 23 de la ficha |
 | Condiciones de calidad | RNF-002, RNF-004 y RNF-005 |
 | Escenarios / casos / scripts | 14 / 14 / 14 |
-| Variantes de datos | 19 |
-| Preguntas abiertas al PO | 5 (PA-01 a PA-05) |
+| Variantes de datos | 21 |
+| Preguntas abiertas al PO | 6 (PA-01 a PA-06) |
 | Casos ejecutados | 0 |
 
 ## Organización del directorio

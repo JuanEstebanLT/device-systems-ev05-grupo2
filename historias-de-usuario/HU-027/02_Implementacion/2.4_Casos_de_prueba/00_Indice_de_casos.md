@@ -17,8 +17,8 @@ El **caso** define *qué* se comprueba; el **script** define *cómo*. Cada caso 
 | 9 | [INT-FIL-009](INT-FIL-009.md) | Enlace filtrado del Panel abierto sin sesión | ESC-INT-FIL-009 | Alta | [SCR-INT-FIL-009](../2.5_Scripts_de_prueba/SCR-INT-FIL-009.md) |
 | 10 | [INT-FIL-010](INT-FIL-010.md) | Enlace filtrado del Panel abierto con un rol sin permiso | ESC-INT-FIL-010 | Alta | [SCR-INT-FIL-010](../2.5_Scripts_de_prueba/SCR-INT-FIL-010.md) |
 | 11 | [INT-FIL-011](INT-FIL-011.md) | Enlace filtrado de Usuarios abierto sin sesión | ESC-INT-FIL-011 | Alta | [SCR-INT-FIL-011](../2.5_Scripts_de_prueba/SCR-INT-FIL-011.md) |
-| 12 | [INT-FIL-012](INT-FIL-012.md) | Filtros y navegación sin cambios en los registros | ESC-INT-FIL-012 | Media | [SCR-INT-FIL-012](../2.5_Scripts_de_prueba/SCR-INT-FIL-012.md) |
+| 12 | [INT-FIL-012](INT-FIL-012.md) | Recarga, pestaña nueva y Atrás sin cambios en cuentas, equipos ni préstamos | ESC-INT-FIL-012 | Media | [SCR-INT-FIL-012](../2.5_Scripts_de_prueba/SCR-INT-FIL-012.md) |
 | 13 | [INT-FIL-013](INT-FIL-013.md) | Filtros identificables y operables con teclado | ESC-INT-FIL-013 | Media | [SCR-INT-FIL-013](../2.5_Scripts_de_prueba/SCR-INT-FIL-013.md) |
 | 14 | [INT-FIL-014](INT-FIL-014.md) | Filtros y recuperación de la consulta en computador y teléfono móvil | ESC-INT-FIL-014 | Media | [SCR-INT-FIL-014](../2.5_Scripts_de_prueba/SCR-INT-FIL-014.md) |
 
-Total: **14 casos** y **14 scripts**; **19 variantes de datos**. Borradores, sin ejecución.
+Total: **14 casos** y **14 scripts**; **21 variantes de datos**. Borradores, sin ejecución.
