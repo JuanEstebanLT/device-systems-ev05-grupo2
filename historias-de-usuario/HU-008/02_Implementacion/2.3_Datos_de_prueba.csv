@@ -1,2 +1,26 @@
-id_dato,caso,campo_1,campo_2,campo_3,campo_4,particion,resultado_esperado
-D-001,INT-ACC-001,,,,,,
+id_dato,caso,perfil,sesion_inicial,pantalla_destino,via_acceso,particion,resultado_esperado
+D-001,INT-ACC-001,Visitante,Sin sesión,Mis préstamos (HU-024),Dirección,Sin sesión · pantalla de persona autenticada,Solicitud de inicio de sesión; ningún préstamo visible.
+D-002,INT-ACC-002,Visitante,Sin sesión,Panel de préstamos (HU-019),Dirección,Sin sesión · pantalla de soporte,Solicitud de inicio de sesión (no Acceso denegado); ningún dato del panel.
+D-003,INT-ACC-003,Visitante que ingresa como U01,Sin sesión → U01,Mis préstamos (HU-024),Dirección + ingreso,Ingreso con rol permitido para el destino,Se abre Mis préstamos (no el Inicio) solo con P01.
+D-004A,INT-ACC-004,Visitante que ingresa como S01,Sin sesión → S01,Panel de préstamos (HU-019),Dirección + ingreso,Ingreso con rol permitido para el destino,Se abre el Panel de préstamos con P01.
+D-004B,INT-ACC-004,Visitante que ingresa como A01,Sin sesión → A01,Panel de préstamos (HU-019),Dirección + ingreso,Ingreso con rol permitido para el destino,Se abre el Panel de préstamos con P01.
+D-005,INT-ACC-005,U01 (usuario),Sesión vigente U01,Panel de préstamos (HU-019),Dirección,Sesión válida · rol insuficiente,Acceso denegado; ningún dato del panel; la sesión de U01 sigue vigente.
+D-006,INT-ACC-006,U01 (usuario),Sesión vigente U01,Registrar dispositivo (HU-015),Dirección,Sesión válida · rol insuficiente,Acceso denegado; sin formulario; inventario con 3 equipos.
+D-007A,INT-ACC-007,S01 (soporte),Sesión vigente S01,Registrar dispositivo (HU-015),Menú,Sesión válida · rol permitido,Se abre el formulario de registro.
+D-007B,INT-ACC-007,A01 (administrador),Sesión vigente A01,Registrar dispositivo (HU-015),Menú,Sesión válida · rol permitido,Se abre el formulario de registro.
+D-008,INT-ACC-008,U01 (usuario),Sesión vigente U01,Mis préstamos (HU-024),Menú,Sesión válida · rol permitido,Se abre Mis préstamos solo con P01.
+D-009A,INT-ACC-009,Visitante,Sin sesión,Editar dispositivo E00 (HU-016),Dirección,Sin sesión · pantalla de soporte,Solicitud de inicio de sesión; E00 sin cambios.
+D-009B,INT-ACC-009,U01 (usuario),Sesión vigente U01,Editar dispositivo E00 (HU-016),Dirección,Sesión válida · rol insuficiente,Acceso denegado; E00 sin cambios.
+D-009C,INT-ACC-009,U01 (usuario),Sesión vigente U01,Registrar devolución de P01 (HU-020),Dirección,Sesión válida · rol insuficiente,Acceso denegado; P01 sigue activo.
+D-010,INT-ACC-010,S01 (soporte),Sesión vigente S01,Panel de préstamos (HU-019),Menú y dirección,Sesión válida · rol permitido · dos vías,El panel se abre igual por las dos vías.
+D-011A,INT-ACC-011,Visitante que ingresa como U01,Sin sesión → U01,Panel de préstamos (HU-019),Dirección + ingreso,Ingreso con rol sin permiso para el destino,Acceso denegado; el panel no se abre; sesión de U01 vigente.
+D-011B,INT-ACC-011,Visitante que ingresa como U01,Sin sesión → U01,Editar dispositivo E00 (HU-016),Dirección + ingreso,Ingreso con rol sin permiso para el destino,Acceso denegado; E00 sin cambios; sesión de U01 vigente.
+D-012A,INT-ACC-012,Visitante,Sin sesión,Inventario (HU-014),Dirección,Pantalla pública,"Se muestra el inventario (E00, E01, E02) sin pedir ingreso."
+D-012B,INT-ACC-012,Visitante,Sin sesión,Historial del dispositivo E01 (HU-023),Dirección,Pantalla pública,Se muestra el historial de E01 con P01 sin pedir ingreso.
+D-013A,INT-ACC-013,U01 (usuario),Sesión vigente U01,Panel de préstamos (HU-019),Dirección,Pantalla existente restringida,Acceso denegado (no Página no encontrada).
+D-013B,INT-ACC-013,U01 (usuario),Sesión vigente U01,Dirección inexistente de control (PA-01),Dirección,Pantalla inexistente,Página no encontrada (HU-009).
+D-014,INT-ACC-014,U01 (usuario),Sesión vigente U01,Operación de registro de E03 en el servicio (PA-04),Solicitud al servicio,Sesión válida · rol insuficiente · operación,Operación rechazada por permiso; E03 no se crea.
+D-015A,INT-ACC-015,Visitante,Sin sesión,Mis préstamos (HU-024) · computador (PA-05),Dirección,Calidad · computador,Solicitud de ingreso legible e identificable; controles activables con teclado.
+D-015B,INT-ACC-015,U01 (usuario),Sesión vigente U01,Panel de préstamos (HU-019) · computador (PA-05),Dirección,Calidad · computador,Acceso denegado legible e identificable; controles activables con teclado.
+D-015C,INT-ACC-015,Visitante,Sin sesión,Mis préstamos (HU-024) · teléfono móvil (PA-05),Dirección,Calidad · móvil,Solicitud de ingreso legible sin desplazamiento horizontal.
+D-015D,INT-ACC-015,U01 (usuario),Sesión vigente U01,Panel de préstamos (HU-019) · teléfono móvil (PA-05),Dirección,Calidad · móvil,Acceso denegado legible sin desplazamiento horizontal.
