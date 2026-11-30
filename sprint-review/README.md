@@ -1,3 +1,13 @@
 # Sprint Review
 
-Preparar resumen por criterio: HU, criterio, riesgo, casos vinculados y cobertura de diseño. Seleccionar una HU relevante y mostrar un caso habitual y una excepción. Presentar una revisión real y registrar acuerdos con responsable y fecha. No presentar el resultado esperado como resultado observado.
+Preparar resumen por criterio: HU, criterio, riesgo, casos vinculados y cobertura de diseño. Seleccionar una HU relevante y mostrar un caso habitual y una excepción. Presentar una revisión real y registrar acuerdos con responsable y fecha. No presentar el resultado esperado como observado.
+
+## Consolidación de trazabilidad · Issue #11
+
+| Documento | Uso |
+|---|---|
+| [Matriz general](Matriz_general_de_trazabilidad.md) | 33 criterios oficiales y sus riesgos, casos, scripts, cobertura y revisión. |
+| [Matriz CSV](Matriz_general_de_trazabilidad.csv) | Datos filtrables (UTF-8 con BOM, separador punto y coma). |
+| [Resumen de cobertura](Resumen_de_cobertura.md) | Métricas provisionales, vacíos y seguimiento. |
+
+Corte 30/11/2026, v0.3: seis bancos publicados en PR, 33 CA asociados, 20 completos propuestos y 13 parciales; 94 casos/scripts, cero ejecutados. Las fuentes fijadas a SHA no son diseños integrados ni aprobados por Grupo 1. La preparación del recorrido, acta y retrospectiva corresponde al issue #12 y PR #18.
