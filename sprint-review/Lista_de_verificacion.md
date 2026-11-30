@@ -5,7 +5,7 @@
 ## Alcance y cobertura
 
 - [ ] Confirmar seis HU y 33 criterios con las fichas originales.
-- [ ] Revisar la [matriz general](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/17) y resumen v0.2 (4 bancos publicados al 28/11); incorporar HU-008/027 y correcciones de HU-025/029; conciliar totales y porcentajes por criterio.
+- [ ] Revisar la [matriz general](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/17) y resumen v0.3 (6 bancos publicados al 30/11); comprobar correcciones y revisiones pendientes; conciliar totales y porcentajes por criterio.
 - [ ] Distinguir diseño completo, parcial, sin cobertura y pendiente de verificar; no confundir con ejecución.
 - [ ] Registrar riesgos y vacíos, incluidos CA-HU-007-06, CA-HU-026-01 y CA-HU-026-05 si siguen abiertos.
 
@@ -21,8 +21,8 @@
 
 ## Revisión y evidencia
 
-- [ ] Mostrar el hallazgo real de regla 28 en PR #14 y el paso 4 corregido de SCR-INT-NAV-004. [Revisión 2.7](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/eded342e12c4439e85543ea13b2ca7353ec038f9/historias-de-usuario/HU-007/02_Implementacion/2.7_Revision_por_pares.md) · [PR #14](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/14) · [Caso INT-NAV-004](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/eded342e12c4439e85543ea13b2ca7353ec038f9/historias-de-usuario/HU-007/02_Implementacion/2.4_Casos_de_prueba/INT-NAV-004.md) · [Script corregido](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/eded342e12c4439e85543ea13b2ca7353ec038f9/historias-de-usuario/HU-007/02_Implementacion/2.5_Scripts_de_prueba/SCR-INT-NAV-004.md).
-- [ ] Confirmar revisión de v0.4; priorizar un cambio resuelto del Grupo 1 si existe.
+- [ ] Mostrar el hallazgo real de regla 28 en PR #14 y el paso 4 corregido de SCR-INT-NAV-004. [Revisión 2.7](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/4320634a05371c6a2df62b1ab137e5f53dde4d32/historias-de-usuario/HU-007/02_Implementacion/2.7_Revision_por_pares.md) · [PR #14](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/14) · [Caso INT-NAV-004](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/4320634a05371c6a2df62b1ab137e5f53dde4d32/historias-de-usuario/HU-007/02_Implementacion/2.4_Casos_de_prueba/INT-NAV-004.md) · [Script corregido](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/4320634a05371c6a2df62b1ab137e5f53dde4d32/historias-de-usuario/HU-007/02_Implementacion/2.5_Scripts_de_prueba/SCR-INT-NAV-004.md).
+- [ ] Comprobar aprobación interna de v0.5 en PR #14; priorizar un cambio resuelto del Grupo 1 si existe.
 - [ ] Verificar vínculos PR a issue, carpeta y matriz; revisores externos designados y revisiones salientes #21–23.
 - [ ] Verificar la revisión independiente de cada HU y el ajuste que corresponda; indicar expresamente las revisiones pendientes.
 - [ ] Confirmar que no se exponen secretos, información personal ni resultados simulados como observados.

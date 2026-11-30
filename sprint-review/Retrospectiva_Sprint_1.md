@@ -6,7 +6,7 @@
 
 | Aspecto | Evidencia | Pregunta para el equipo |
 |---|---|---|
-| Trazabilidad | HU-007 v0.4 incluye corrección de regla 28; confirmación pendiente. [PR #14](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/14) | ¿Cómo detectar restricciones omitidas antes de abrir PR? |
+| Trazabilidad | HU-007 v0.5 incluye corrección de regla 28 y aprobación interna del 30/11 en PR #14. [PR #14](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/14) | ¿Cómo detectar restricciones omitidas antes de abrir PR? |
 | Repetibilidad | HU-025 tiene observaciones sobre datos, oráculos y pasos genéricos. [PR #19](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/19#issuecomment-7246321444) | ¿Puede un par seguir el script sin preguntar al autor? |
 | Gestión | Project con 13 tareas; capacidad real y accesos Grupo 1/3 pendientes. [Tablero](https://github.com/users/JuanEstebanLT/projects/8) | ¿Cómo reducir bloqueos y coordinar revisión externa? |
 
