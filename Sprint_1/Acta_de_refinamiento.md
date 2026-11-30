@@ -15,9 +15,9 @@ Alcance de seis HU confirmado por guía p. 18 y asignaciones GitHub; seis PR de 
 | P-03 | 025/029 | ¿Datos de referencia, alcance de últimos préstamos y recurso de respuesta controlada? | Diego | Pendiente |
 | P-04 | 027 | ¿Parámetros de URL y comportamiento con filtros según listado? | Manuela | Pendiente |
 | P-05 | Equipo | ¿Cuentas del instructor y revisores Grupo 1, repo del Grupo 3, clasificación exacta de módulos? | Líder | Pendiente |
-| P-06 | Sprint | ¿Disponibilidad, esfuerzo y objetivo acordados? | Equipo | Pendiente |
+| P-06 | Sprint | ¿Disponibilidad, esfuerzo y objetivo acordados? | Equipo | Líder informa disponibilidad completa de Manuela y Diego el 30/11/2026; horas y acuerdo formal no documentados. |
 
 Fecha real de reunión, participantes, decisión y evidencia: completar únicamente cuando se realice. Aplicar DoR y capacidad antes de comprometer el Sprint. Registrar respuestas en esta acta, no convertir propuestas en requisitos.
 
 
-Ver [inventario consolidado de 25 PA y agenda de preguntas](Preguntas_al_Product_Owner.md). Mantener el registro de respuestas reales allí; capacidad y acuerdos de Sprint pendientes de confirmación.
+Ver [inventario consolidado de 25 PA y agenda de preguntas](Preguntas_al_Product_Owner.md). Mantener el registro de respuestas reales allí; disponibilidad operativa comunicada por el líder; cuantificación y acuerdos formales de Sprint pendientes de evidencia.

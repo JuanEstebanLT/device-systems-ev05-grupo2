@@ -3,7 +3,7 @@
 | Control de guía | Evidencia | Estado |
 |---|---|---|
 | Organización, asignaciones, DoR y DoD | PR #16 integrado; archivos 00_Organizacion | Preparados; confirmar acuerdos reales |
-| Planificación | Sprint_1 y 6 estimaciones (48,5 h iniciales) | Capacidad real y saldo pendientes |
+| Planificación | Sprint_1 y 6 estimaciones (48,5 h iniciales) | Disponibilidad operativa comunicada por líder para Manuela y Diego; horas netas y saldo no cuantificados |
 | Publicación individual | PR #14/15/19/20/24/25 | Seis de seis publicados; ningún banco integrado |
 | Trazabilidad general | [PR #17](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/17) | Integrado en main; 33 asociados, 20 completos propuestos, 13 parciales; actualizar SHA de Manuela en próximo corte |
 | Presentación | [PR #18](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/18) | Integrado en main como preparación; ensayo/eventos pendientes |

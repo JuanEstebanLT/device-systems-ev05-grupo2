@@ -14,12 +14,12 @@ Las estimaciones son iniciales orientativas del banco completo (no horas ya trab
 Fuente: guía EV05 p. 20; duración académica de 6 h no equivale a capacidad individual disponible.
 
 
-## Saldo por confirmar al 30/11/2026
+## Disponibilidad operativa al 30/11/2026
 
 | Integrante | Disponibilidad real hasta entrega (h) | Compromisos (h) | Reserva revisión externa / gestión (h) | Esfuerzo restante interno (h) | Decisión |
 |---|---|---|---|---|---|
 | Juan | Pendiente | Pendiente | Pendiente | Pendiente | No calcular sin datos |
-| Manuela | Pendiente | Pendiente | Pendiente | Pendiente | No calcular sin datos |
-| Diego | Pendiente | Pendiente | Pendiente | Pendiente | No calcular sin datos |
+| Manuela | Disponibilidad completa reportada por líder; horas no cuantificadas | No cuantificados | No cuantificada | No cuantificado | Continuar actividades |
+| Diego | Disponibilidad completa reportada por líder; horas no cuantificadas | No cuantificados | No cuantificada | No cuantificado | Continuar actividades |
 
-Los seis bancos están publicados; no extrapolar horas reales a partir de los 94 casos ni declarar un compromiso retroactivo. Registrar capacidad, saldo y decisión del equipo cuando los integrantes aporten cifras.
+El 30/11/2026 el líder informó que Manuela y Diego tienen toda la disponibilidad para completar sus actividades. Se mantiene el objetivo operativo de completar las seis HU y sus revisiones; la disponibilidad no se considera un bloqueo comunicado. El líder no reportó cantidades de horas por integrante ni reservas cuantificadas; por tanto no se calcula capacidad neta, no se iguala a las 48,5 h estimadas inicialmente ni se acredita una Sprint Planning retrospectiva. La comparación numérica de capacidad y esfuerzo exigida en guía EV05 p. 20 queda sin evidencia suficiente. Priorizar ajustes, revisiones, preparación y entrega, y reservar espacio para coordinación externa cuando se retome.
