@@ -1,10 +1,10 @@
 # Acta de refinamiento · Sprint 1
 
-Estado: registro preparatorio, no reunión acreditada. Fuente: GA-220501096-05, EV05, pp. 17–23; Historias de usuario de Device Systems. Corte 28/11/2026 (Colombia).
+Estado: registro preparatorio, no reunión acreditada. Fuente: GA-220501096-05, EV05, pp. 17–23; Historias de usuario de Device Systems. Corte 30/11/2026 (Colombia).
 
 ## Hechos verificables
 
-Alcance de seis HU confirmado por guía p. 18 y asignaciones GitHub; cuatro PR de autoría publicadas al corte (#14, #15, #19, #20); HU-008 y HU-027 pendientes de publicación. Grupo 1 revisa Grupo 2, Grupo 2 revisa Grupo 3. Fecha reportada por Manuela en PR #16: diseño 02/12/2026 23:59 y Review 03/12/2026 14:30; cotejar Classroom. PDF Review especifica 15 min; Manuela reporta 20 min en Classroom, confirmar.
+Alcance de seis HU confirmado por guía p. 18 y asignaciones GitHub; seis PR de autoría publicados (#14, #15, #19, #20, #24, #25). PR de organización #16 aprobado e integrado. Matriz #17 v0.3 y guion #18 v0.3 actualizados. Las revisiones internas y externas no han concluido. Grupo 1 revisa Grupo 2, Grupo 2 revisa Grupo 3. Fecha reportada por Manuela en PR #16: diseño 02/12/2026 23:59 y Review 03/12/2026 14:30; cotejar Classroom. PDF Review especifica 15 min; Manuela reporta 20 min en Classroom, confirmar.
 
 ## Preguntas al PO
 
@@ -18,3 +18,6 @@ Alcance de seis HU confirmado por guía p. 18 y asignaciones GitHub; cuatro PR d
 | P-06 | Sprint | ¿Disponibilidad, esfuerzo y objetivo acordados? | Equipo | Pendiente |
 
 Fecha real de reunión, participantes, decisión y evidencia: completar únicamente cuando se realice. Aplicar DoR y capacidad antes de comprometer el Sprint. Registrar respuestas en esta acta, no convertir propuestas en requisitos.
+
+
+Ver [inventario consolidado de 24 PA y agenda de preguntas](Preguntas_al_Product_Owner.md). Mantener el registro de respuestas reales allí; capacidad y acuerdos de Sprint pendientes de confirmación.

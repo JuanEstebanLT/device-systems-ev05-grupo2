@@ -5,10 +5,10 @@
 | HU | Issue | Autor | Prioridad | Iteración | Esfuerzo inicial estimado | Estado de publicación | Selección |
 |---|---|---|---|---|---:|---|---|
 | HU-007 | [#3](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/3) | @JuanEstebanLT | Alta | Sprint 1 candidato | [8 h](Estimacion_QA_HU-007.md) | PR #14 abierta | Por validar capacidad/DoR |
-| HU-008 | [#4](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/4) | @robledocordoba123-cmyk | Alta | Sprint 1 candidato | [8 h](Estimacion_QA_HU-008.md) | Pendiente | Por validar capacidad/DoR |
+| HU-008 | [#4](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/4) | @robledocordoba123-cmyk | Alta | Sprint 1 candidato | [8 h](Estimacion_QA_HU-008.md) | PR #24 abierta | Por validar capacidad/DoR |
 | HU-025 | [#7](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/7) | @diegobermudez098-can | Alta | Sprint 1 candidato | [10 h](Estimacion_QA_HU-025.md) | PR #19 abierta | Por validar capacidad/DoR |
 | HU-026 | [#5](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/5) | @JuanEstebanLT | Alta | Sprint 1 candidato | [7 h](Estimacion_QA_HU-026.md) | PR #15 abierta | Por validar capacidad/DoR |
-| HU-027 | [#6](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/6) | @robledocordoba123-cmyk | Alta | Sprint 1 candidato | [7.5 h](Estimacion_QA_HU-027.md) | Pendiente | Por validar capacidad/DoR |
+| HU-027 | [#6](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/6) | @robledocordoba123-cmyk | Alta | Sprint 1 candidato | [7.5 h](Estimacion_QA_HU-027.md) | PR #25 abierta | Por validar capacidad/DoR |
 | HU-029 | [#8](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/8) | @diegobermudez098-can | Alta | Sprint 1 candidato | [8 h](Estimacion_QA_HU-029.md) | PR #20 abierta | Por validar capacidad/DoR |
 
 Total estimado inicial 48.5 h. El tablero contiene las asignaciones del curso; el alcance comprometido no se acredita aún. Registrar esfuerzo restante y reservar revisión externa. Cada HU comprende análisis, diseño, revisión y ajuste; issue principal y tareas vinculadas según reparto. Revisión entrante: Grupo 1; saliente: Grupo 3 (asignación propuesta en matriz). Daily: avance hacia objetivo, bloqueo, responsable y siguiente acción.
@@ -29,3 +29,8 @@ Total estimado inicial 48.5 h. El tablero contiene las asignaciones del curso; e
 | [#23](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/23) | Diego | Grupo 3: HU-022/024 | Pendiente |
 
 Esfuerzo transversal y revisión saliente por estimar, sin sumar horas ficticias. Los 13 issues están en el Project; no constituyen compromiso de Sprint aprobado.
+
+
+## Seguimiento 30/11/2026
+
+Seis HU publicadas; estado recomendado del Project para #4 y #6: En revision (grafía exacta del campo). #11: En revision por PR #17 listo para revisión; #12 continúa En curso por borrador/ensayo pendiente. #1: PR #16 integrado, pero issue abierto por seguimiento de estructura y accesos, no marcar Hecho. #10 y #21–23 pendientes. Comprobar el tablero real antes de modificar; este registro no acredita actualización remota. Capacidad y alcance formal sin confirmar.

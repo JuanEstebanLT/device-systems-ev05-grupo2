@@ -7,10 +7,12 @@ Antes de seleccionar una HU: ficha oficial accesible; actor, reglas y CA compren
 | HU | Ficha y CA | Dependencia/duda | Decisión de Ready |
 |---|---|---|---|
 | HU-007 | Disponible | CA-06: rutas y contrato (PA-01/02) | Pendiente de validación conjunta y capacidad |
-| HU-008 | Disponible | Contrato/rutas y destino a delimitar por autora | Pendiente de validación conjunta y capacidad |
-| HU-025 | Disponible | Validar cifras, fechas, alcance de últimos préstamos y oráculos | Pendiente de validación conjunta y capacidad |
+| HU-008 | Disponible | PA-01 a PA-05 delimitadas: rutas, rechazo del servicio, retorno y ambiente; CA-05 y RNF-002 parciales | Pendiente de validación conjunta y capacidad |
+| HU-025 | Disponible | PA-01 a PA-03: préstamos en curso, últimos préstamos, fallo parcial; 4 CA parciales | Pendiente de validación conjunta y capacidad |
 | HU-026 | Disponible | CA-01/05: contrato e información incompleta | Pendiente de validación conjunta y capacidad |
-| HU-027 | Disponible | Parámetros URL y datos a delimitar por autora | Pendiente de validación conjunta y capacidad |
-| HU-029 | Disponible | Validar oráculos de error y reintento | Pendiente de validación conjunta y capacidad |
+| HU-027 | Disponible | PA-01 a PA-05 delimitadas; formato de dirección no supuesto; alcance de filtros y ambiente; regla 23 en ajuste | Pendiente de validación conjunta y capacidad |
+| HU-029 | Disponible | PA-01 a PA-04: listado, consulta vigente, identificador, concurrencia; 5 CA parciales | Pendiente de validación conjunta y capacidad |
 
 Fuente: guía EV05 p. 20. La DoR complementa el marco Scrum; no sustituye los CA.
+
+Corte 30/11: seis bancos publicados; las dudas se documentan en [Preguntas al PO](../Sprint_1/Preguntas_al_Product_Owner.md). La publicación no acredita selección formal ni capacidad real.

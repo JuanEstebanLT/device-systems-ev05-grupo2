@@ -75,3 +75,18 @@ No publicar materiales originales del instructor sin autorización ni datos o cr
 ## Transición de estructura
 
 Conservar las rutas actuales mientras hay PR de HU abiertos. Plan de migración: carpetas de origen según guía, con `Proceso_Pruebas_HU-NNN_Nombre`, tras coordinar las ramas y validar los enlaces. No duplicar bancos ni moverlos unilateralmente. Ver [matriz](00_Organizacion/Matriz_asignacion_HU.md) y [plan de migración](00_Organizacion/Plan_de_migracion_HU.md).
+
+## Seguimiento documental · 30/11/2026
+
+Las seis HU tienen bancos publicados en PR abiertos. El índice anterior conserva las rutas de `main` durante la transición; para consultar el diseño actual, utilizar esta tabla de PR y matrices, no la plantilla de main.
+
+| HU | PR de autoría | Matriz individual al corte | Estado interno |
+|---|---|---|---|
+| HU-007 | [#14](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/14) | [2.2](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/4320634a05371c6a2df62b1ab137e5f53dde4d32/historias-de-usuario/HU-007/02_Implementacion/2.2_Matriz_de_trazabilidad.md) | Aprobada internamente por Manuela v0.5 |
+| HU-008 | [#24](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/24) | [2.2](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/706b681eaf1783f1152a2c20867d60c24ee779cf/historias-de-usuario/HU-008/02_Implementacion/2.2_Matriz_de_trazabilidad.md) | Revisión de Diego pendiente |
+| HU-025 | [#19](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/19) | [2.2](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/03ae8d4da6bdaad049004f0a426bd369f82c53be/historias-de-usuario/HU-025/02_Implementacion/2.2_Matriz_de_trazabilidad.md) | Ajuste puntual solicitado |
+| HU-026 | [#15](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/15) | [2.2](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/27338dade17cc0198bb60ecd3bfd365cd0bdb61e/historias-de-usuario/HU-026/02_Implementacion/2.2_Matriz_de_trazabilidad.md) | Confirmación de Diego v0.4 pendiente |
+| HU-027 | [#25](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/25) | [2.2](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/210493a38945a10db092311ea0fb4942ca663cbb/historias-de-usuario/HU-027/02_Implementacion/2.2_Matriz_de_trazabilidad.md) | Ajuste puntual solicitado |
+| HU-029 | [#20](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/20) | [2.2](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/87f98e54eb0b3a78102e98c9bb1c99aaba22e6a6/historias-de-usuario/HU-029/02_Implementacion/2.2_Matriz_de_trazabilidad.md) | Aprobación interna condicionada a corrección CSV; ajuste solicitado |
+
+Matriz general v0.3 en [PR #17](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/17): 33 CA asociados, 20 completos propuestos y 13 parciales, 94 casos y 94 scripts, cero ejecutados. [Sprint Review #18](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/18) sincronizado. Las cifras reflejan matrices de autoría, no aprobación final. [Preguntas al PO](Sprint_1/Preguntas_al_Product_Owner.md) consolidadas. PR #16 integrado; capacidad real, migración de bancos y revisión externa pendientes. No dar HU por hechas antes de cumplir DoD.
