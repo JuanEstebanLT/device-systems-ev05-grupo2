@@ -5,11 +5,11 @@
 | Organización, asignaciones, DoR y DoD | PR #16 integrado; archivos 00_Organizacion | Preparados; confirmar acuerdos reales |
 | Planificación | Sprint_1 y 6 estimaciones (48,5 h iniciales) | Capacidad real y saldo pendientes |
 | Publicación individual | PR #14/15/19/20/24/25 | Seis de seis publicados; ningún banco integrado |
-| Trazabilidad general | [PR #17](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/17) | 33 asociados, 20 completos propuestos, 13 parciales |
-| Presentación | [PR #18](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/18) | Guion v0.3 y retrospectiva preparada; ensayo/eventos pendientes |
-| Revisión interna | #14 Manuela aprobó v0.5; #15 confirmación pendiente; #19/20/25 ajustes; #24 Diego revisa | En curso |
-| Preguntas técnicas | [24 PA consolidadas](../Sprint_1/Preguntas_al_Product_Owner.md) | Respuestas pendientes |
-| Dashboard | [Project #8](https://github.com/users/JuanEstebanLT/projects/8) | Verificar estados reales; no marcar Hecho por publicación |
+| Trazabilidad general | [PR #17](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/17) | Integrado en main; 33 asociados, 20 completos propuestos, 13 parciales; actualizar SHA de Manuela en próximo corte |
+| Presentación | [PR #18](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/18) | Integrado en main como preparación; ensayo/eventos pendientes |
+| Revisión interna | #14 Manuela aprobó v0.5; #15 confirmación pendiente; #19/20 ajustes; #25 aprobado internamente; #24 Diego revisa | En curso |
+| Preguntas técnicas | [25 PA consolidadas](../Sprint_1/Preguntas_al_Product_Owner.md) | Respuestas pendientes |
+| Dashboard | [Project #8](https://github.com/users/JuanEstebanLT/projects/8) | Verificado por líder: 4 pendientes, 1 en curso, 8 en revisión, 0 hechos; no marcar Hecho por publicación |
 | Estructura final por módulo | [Plan](Plan_de_migracion_HU.md) | Migración coordinada pendiente |
 | Revisión entre grupos | Grupo 1 aprueba nuestras 6 HU; Grupo 2 revisa 6 del Grupo 3 | Coordinación en pausa por decisión del líder; requisito obligatorio |
 | Entrega | Repo, Project, índice, PR de autoría y al menos una revisión por aprendiz | Pendiente integración y accesos |

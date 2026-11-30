@@ -33,4 +33,4 @@ Esfuerzo transversal y revisión saliente por estimar, sin sumar horas ficticias
 
 ## Seguimiento 30/11/2026
 
-Seis HU publicadas; estado recomendado del Project para #4 y #6: En revision (grafía exacta del campo). #11: En revision por PR #17 listo para revisión; #12 continúa En curso por borrador/ensayo pendiente. #1: PR #16 integrado, pero issue abierto por seguimiento de estructura y accesos, no marcar Hecho. #10 y #21–23 pendientes. Comprobar el tablero real antes de modificar; este registro no acredita actualización remota. Capacidad y alcance formal sin confirmar.
+Seis HU publicadas; Project verificado por líder: #4, #6 y #11 en En revision; #12 En curso. PR #17 y #18 integrados como preparación documental; #11 sigue abierto por sincronización del corte y #12 por ensayo/sesión/acuerdos reales. #1: PR #16 integrado, pero issue abierto por seguimiento de estructura y accesos, no marcar Hecho. #10 y #21–23 pendientes. El líder verificó los 13 issues: 4 Pendiente, 0 Listo, 1 En curso, 8 En revision, 0 Hecho. Capacidad y alcance formal sin confirmar.

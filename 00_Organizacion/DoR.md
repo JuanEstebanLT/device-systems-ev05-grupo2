@@ -10,7 +10,7 @@ Antes de seleccionar una HU: ficha oficial accesible; actor, reglas y CA compren
 | HU-008 | Disponible | PA-01 a PA-05 delimitadas: rutas, rechazo del servicio, retorno y ambiente; CA-05 y RNF-002 parciales | Pendiente de validación conjunta y capacidad |
 | HU-025 | Disponible | PA-01 a PA-03: préstamos en curso, últimos préstamos, fallo parcial; 4 CA parciales | Pendiente de validación conjunta y capacidad |
 | HU-026 | Disponible | CA-01/05: contrato e información incompleta | Pendiente de validación conjunta y capacidad |
-| HU-027 | Disponible | PA-01 a PA-05 delimitadas; formato de dirección no supuesto; alcance de filtros y ambiente; regla 23 en ajuste | Pendiente de validación conjunta y capacidad |
+| HU-027 | Disponible | PA-01 a PA-06 delimitadas; formato no supuesto; regla 23 ajustada y aprobada internamente; atributos no visibles pendientes de lectura autorizada | Pendiente de validación conjunta y capacidad |
 | HU-029 | Disponible | PA-01 a PA-04: listado, consulta vigente, identificador, concurrencia; 5 CA parciales | Pendiente de validación conjunta y capacidad |
 
 Fuente: guía EV05 p. 20. La DoR complementa el marco Scrum; no sustituye los CA.
