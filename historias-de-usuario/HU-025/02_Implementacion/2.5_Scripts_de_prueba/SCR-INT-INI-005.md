@@ -4,7 +4,7 @@
 
 Estado del artefacto: Borrador para revisión · Ejecución: No ejecutado
 
-Precondición: ambiente QA autorizado y build registrada; F-INI-BASE restaurado; cuenta Administrador ficticia. PA-02 debe resolverse antes de calificar la completitud/cantidad de «últimos préstamos».
+Precondición: ambiente QA autorizado y build registrada; F-INI-BASE restaurado; cuenta Administrador ficticia. CA-HU-025-03 exige que el resumen de últimos préstamos aparezca para Administración; PA-02 limita solo cantidad, orden y composición esperada.
 
 | Paso | Acción / verificación | Resultado esperado |
 |---:|---|---|
@@ -13,7 +13,7 @@ Precondición: ambiente QA autorizado y build registrada; F-INI-BASE restaurado;
 | 3 | Abrir Inicio desde la navegación del Administrador. | Inicio carga con el perfil actual. |
 | 4 | Verificar inventario por tipo en Inicio. | Portátil total 3/disponible 1; tableta total 2/disponible 1. |
 | 5 | Contrastar resumen de activos/vencidos con los registros. | Referencia: 2 activos (L-001, L-003), 1 vencido/no devuelto (L-002); L-004 devuelto no cuenta como vigente. |
-| 6 | Si existe bloque de últimos préstamos, anotar IDs/orden/fecha que muestra. | Referencia por fecha: L-003, L-001, L-004, L-002; cantidad y criterio de inclusión pendientes de PA-02. |
+| 6 | Verificar que el bloque de últimos préstamos aparece para Administración; anotar IDs/orden/fecha que muestra. | La presencia es obligatoria; referencia por fecha: L-003, L-001, L-004, L-002. Solo cantidad, orden y composición esperada quedan pendientes de PA-02. |
 | 7 | Comprobar que no aparezcan IDs de fixture distintos ni cambien los registros tras la consulta. | Vista contrastada; E-001..E-005 y L-001..L-004 sin cambios. |
 
 No se ha ejecutado. Registrar evidencia real en 3.2 solo tras una corrida autorizada.

@@ -3,7 +3,9 @@
 [Índice](../2.4_Casos_de_prueba/00_Indice_de_casos.md) · [Caso](../2.4_Casos_de_prueba/INT-INI-025.md) · [Matriz](../2.2_Matriz_de_trazabilidad.md) · [Dato D-025](../2.3_Datos_de_prueba.md#datos-por-caso)
 
 Estado del artefacto: Borrador para revisión · Ejecución: No ejecutado
-Caso INT-INI-025 · HU-025/RF-025
+Caso complementario INT-INI-025 · HU-025 · RNF-003/CC-006
+
+Justificación: comprueba persistencia después del reinicio de QA como condición complementaria de calidad; el reinicio no es un paso funcional exigido por los CA de HU-025.
 
 Precondición: ambiente QA no productivo, build autorizada; no usar datos reales. D-025; F-INI-BASE restaurado; coordinar reinicio en ambiente QA y ventana autorizada, con snapshot previo.
 

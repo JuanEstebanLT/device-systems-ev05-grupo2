@@ -7,8 +7,9 @@ Estado del artefacto: Borrador para revisión por pares · Ejecución: No ejecut
 | Elemento | Contenido |
 |---|---|
 | Identificador y nombre | INT-INI-025 · Resúmenes después de reiniciar servicio |
-| Requerimiento/criterio | HU-025 / RF-025 · CA-HU-025-04; RNF-003 / CC-004 |
-| Escenario | ESC-INT-INI-025 · Resúmenes después de reiniciar servicio · Calidad |
+| Requerimiento/criterio | HU-025 / RF-025 · RNF-003 / CC-004, CC-006 (prueba complementaria) |
+| Escenario | ESC-INT-INI-025 · Resúmenes después de reiniciar servicio · Calidad complementaria |
+| Justificación | Prueba complementaria de calidad, no flujo funcional explícito de HU-025: verifica persistencia e integridad tras reiniciar el servicio conforme a RNF-003/CC-006; no se cuenta como cobertura funcional de CA-04. |
 | Riesgo | R-04: Cifras incoherentes o cambios no autorizados |
 | Tipo/técnica | No funcional · Caja negra · partición de equivalencia/transición/tabla de decisión según 1.3 |
 | Prioridad | Alta |
