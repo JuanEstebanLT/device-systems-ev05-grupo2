@@ -5,15 +5,16 @@
 Estado del artefacto: Borrador para revisión · Ejecución: No ejecutado
 Caso INT-LIS-011 · HU-029/RF-029 · R-04
 
-Precondición: ambiente no productivo, build/listado y perfil autorizados registrados en 2.6; datos ficticios de 2.3. No usar producción ni asumir URL, payload, códigos o mensajes no acordados.
+Precondición: ambiente no productivo, build/listado y perfil autorizados registrados en 2.6; datos ficticios de 2.3. Propuesta: Inventario HU-014 con perfil Soporte, pendiente PA-01 y confirmación de permisos. Instrumento de control y observación de solicitudes pendiente de definir y autorizar en 2.6; detener si no está disponible. No usar producción ni asumir URL, payload, códigos o mensajes no acordados.
 
 | N.º | Acción / verificación | Resultado esperado |
 |---:|---|---|
-| 1 | Confirme ambiente, build, listado, permisos y fixture D-011 antes de preparar la corrida. | Si falta una definición necesaria, detener; ninguna prueba se ejecuta en producción. |
-| 2 | En D-011 fije y registre el contador inicial N en la herramienta de ensayo autorizada para observar solicitudes; mantenga constante la consulta. | La condición inicial corresponde a D-011; registre el estado de partida sin alterar datos ajenos al ensayo. |
-| 3 | Abra el listado, registre N y pulse Reintentar una sola vez después del error. | Se realiza únicamente la transición prevista para INT-LIS-011. |
-| 4 | Observe con el mismo mecanismo autorizado el contador y los parámetros funcionales visibles de la consulta, sin suponer URL/payload. | El contador de ensayo pasa de N a N+1 y corresponde a una nueva solicitud para la consulta vigente; no es una métrica de producto. |
-| 5 | Compare con la respuesta/fixture y punto de control aplicables; anote evidencia anonimizada solo durante una futura corrida autorizada. | No se declara resultado real antes de ejecutar. |
-| 6 | Registre en 3.2 resultado, paso divergente, evidencia e incidencia observada; actualice 4.1 si aparece defecto. | Hasta la corrida, estado No ejecutado e incidencia no evaluable. |
+| 1 | Confirmar ambiente, build, listado, perfil e instrumento autorizado. Preparar dos respuestas consecutivas para la misma consulta: error controlado y éxito con REG-101. | Configuración registrada con ambas respuestas; si falta autorización o mecanismo, detener sin ejecutar. |
+| 2 | Abrir el listado para provocar la primera respuesta de error. No pulsar Reintentar todavía. | Aviso de error y botón Reintentar visibles; no se presenta vacío exitoso ni resultado simulado. |
+| 3 | Después del error y antes del clic, leer y registrar una sola vez N en el instrumento autorizado; anotar los parámetros funcionales vigentes de la consulta (filtros, búsqueda, orden o página si aplican). | N y los valores efectivos quedan registrados como línea base; no se fija una métrica de producto ni se inventan campos. |
+| 4 | Pulsar Reintentar exactamente una vez; observar el contador y comparar los parámetros de la nueva solicitud con los registrados. | Contador N+1, exactamente una solicitud adicional y parámetros idénticos a los anotados antes del clic. |
+| 5 | Permitir la segunda respuesta controlada exitosa y verificar el listado. | Se muestra REG-101 devuelto por la segunda respuesta; desaparece el aviso de error anterior y no se muestra vacío ni registros ajenos. |
+| 6 | En una futura corrida autorizada, registrar en 3.2 los valores observados, evidencia anonimizada, paso divergente e incidencia si corresponde; actualizar 4.1 si hay defecto. | Hasta entonces No ejecutado; no hay evidencia ni resultado real. |
+
 
 No ejecutado; no hay evidencia empírica.
