@@ -2,13 +2,13 @@
 
 **Estado:** preparación del evento interno posterior a la Sprint Review; no se ha celebrado ni registrado acuerdo. Fuente: GA-220501096-05, EV05, p. 22, fase 6.
 
-## Insumos verificables al 28/11/2026
+## Insumos verificables al 02/12/2026
 
 | Aspecto | Evidencia | Pregunta para el equipo |
 |---|---|---|
-| Trazabilidad | HU-007 v0.5 incluye corrección de regla 28 y aprobación interna del 30/11 en PR #14. [PR #14](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/14) | ¿Cómo detectar restricciones omitidas antes de abrir PR? |
+| Trazabilidad | HU-007 v0.6 incluye correcciones de ruta, oráculo y restauración; aprobación externa de Emmanuel Villa 02/12 en PR #14. [PR #14](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/14) | ¿Cómo detectar restricciones omitidas antes de abrir PR? |
 | Repetibilidad | HU-025 tiene observaciones sobre datos, oráculos y pasos genéricos. [PR #19](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/19#issuecomment-7246321444) | ¿Puede un par seguir el script sin preguntar al autor? |
-| Gestión | Project con 13 tareas; capacidad real y accesos Grupo 1/3 pendientes. [Tablero](https://github.com/users/JuanEstebanLT/projects/8) | ¿Cómo reducir bloqueos y coordinar revisión externa? |
+| Gestión | Project con 13 tareas; capacidad numérica sin confirmar; revisión externa en curso; Grupo 3 sin solicitudes/enlaces. [Tablero](https://github.com/users/JuanEstebanLT/projects/8) | ¿Cómo reducir bloqueos y coordinar revisión externa? |
 
 ## Dinámica propuesta
 
