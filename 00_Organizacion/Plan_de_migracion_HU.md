@@ -75,3 +75,7 @@ No ejecutar el bloque antes del cumplimiento de la condición inicial. El grep i
 | Total | | 300 |
 
 Se verificó que todos los archivos modificados por esos seis PR se sitúan dentro de su carpeta HU correspondiente. Ninguno modifica documentos generales en esos cambios. Los PR #17 y #18 se integraron como documentación preparatoria; no desbloquean la migración física de las HU.
+
+
+## Corte operativo 02/12/2026
+PR #26/#27 de documentación integrados. HU-007 y HU-008 tienen aprobación externa de su diseño; conservar sus commits aprobados. Las demás siguen en revisión/ajuste. A petición del líder, mantener los seis merges de HU pendientes y ejecutar el movimiento por módulo una vez integrados; no duplicar bancos. La comprobación de 21 archivos base por HU y 94 pares caso/script es estructural y no acredita ejecución. Ver [seguimiento](Seguimiento_EV05.md).

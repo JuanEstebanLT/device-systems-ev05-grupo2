@@ -16,3 +16,6 @@ Antes de seleccionar una HU: ficha oficial accesible; actor, reglas y CA compren
 Fuente: guía EV05 p. 20. La DoR complementa el marco Scrum; no sustituye los CA.
 
 Corte 30/11: seis bancos publicados; las dudas se documentan en [Preguntas al PO](../Sprint_1/Preguntas_al_Product_Owner.md). El líder informa disponibilidad completa de Manuela y Diego; no se conocen horas cuantificadas. La publicación no acredita selección formal ni capacidad neta.
+
+
+**Seguimiento 02/12:** las seis HU están publicadas; el líder prioriza completar el alcance asignado. Preguntas técnicas delimitadas en [inventario](../Sprint_1/Preguntas_al_Product_Owner.md); disponibilidad operativa comunicada el 30/11, sin capacidad neta ni acta de Sprint Planning verificables. No se da por cumplida retroactivamente la DoR formal.
