@@ -11,7 +11,7 @@
 | Responsable del acta | Propuesta: Diego Bermúdez; confirmar |
 | Alcance | Permisos, navegación y estados de interfaz |
 | HU y criterios presentados | Pendiente de registrar |
-| Versión de la matriz y cobertura | Pendiente de verificar al momento de la sesión |
+| Versión de la matriz y cobertura | Pendiente de verificar al momento de la sesión (corte preparatorio v0.4, no resultado de sesión) |
 
 ## Observaciones y acuerdos
 

@@ -5,7 +5,7 @@
 ## Alcance y cobertura
 
 - [ ] Confirmar seis HU y 33 criterios con las fichas originales.
-- [ ] Revisar la [matriz general](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/17) y resumen v0.3 (6 bancos publicados al 30/11); comprobar correcciones y revisiones pendientes; conciliar totales y porcentajes por criterio.
+- [ ] Revisar la [matriz general](Matriz_general_de_trazabilidad.md) y resumen v0.4 (6 bancos publicados al 30/11); comprobar correcciones y revisiones pendientes; conciliar totales y porcentajes por criterio.
 - [ ] Distinguir diseño completo, parcial, sin cobertura y pendiente de verificar; no confundir con ejecución.
 - [ ] Registrar riesgos y vacíos, incluidos CA-HU-007-06, CA-HU-026-01 y CA-HU-026-05 si siguen abiertos.
 
