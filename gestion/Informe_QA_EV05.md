@@ -1,6 +1,6 @@
 # Informe transversal de calidad documental · EV05 · Equipo 2
 
-Cierre de diseño y migración. Apoyo a issue #10; informe preliminar revisado por Manuela en [PR #28](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/28). El nuevo corte y la migración requieren revisión interna. No es informe de ejecución.
+Cierre de diseño y migración. Apoyo a issue #10; informe preliminar revisado por Manuela en [PR #28](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/28). El nuevo corte y la migración fueron revisados y aprobados por Manuela en [PR #29](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/29), integrado en main. No es informe de ejecución.
 
 | HU | Archivos base | Casos | Scripts | Registros CSV | CA completos propuestos | CA parciales |
 |---|---:|---:|---:|---:|---:|---:|
@@ -34,7 +34,7 @@ HU-007/008: oráculos, sesión y registros comparados; HU-025: vencimiento manua
 
 - [x] Seis bancos integrados, aprobaciones externas verificadas.
 - [x] Inventario y migración preparados, CSV validados.
-- [ ] Revisión del PR de cierre, navegación final en main e issues/Project.
+- [x] PR #29 integrado; enlaces de cierre de HU actualizados y Project sincronizado (9 de 13 issues cerrados).
 - [ ] Grupo 3: pendiente de solicitudes/enlaces; comunicar al instructor si persiste.
 - [ ] Ensayo, Review, retrospectiva y acuerdos reales.
 
