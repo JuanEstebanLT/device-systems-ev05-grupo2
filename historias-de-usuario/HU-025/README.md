@@ -2,21 +2,21 @@
 
 **Empieza aquí:** [Flujo metodológico](00_Flujo_metodologico.md) · [Nomenclatura](00_Nomenclatura.md)
 
-> Copia de trabajo de la plantilla del instructor. Completar y contrastar con los criterios originales. No se han diseñado ni ejecutado pruebas. La nomenclatura INT y sus funcionalidades son propuestas del equipo.
+> Copia de trabajo de la plantilla del instructor. Las fases 01 a 04 están desarrolladas como diseño documental; los ajustes del control interno están aplicados y la revisión independiente/PO sigue pendiente. No se ha ejecutado ninguna prueba. La nomenclatura INT y sus funcionalidades son propuestas del equipo.
 
 | Control del banco | Valor |
 |---|---|
 | Proyecto | Device Systems · EV05 · Equipo 2 |
 | Historia | HU-025 Mostrar el inicio según el perfil · RF-025 |
-| Versión del banco | 0.1 (borrador) |
-| Versión del producto | ___ |
+| Versión del banco | 1.0 (borrador completo, pendiente de revisión) |
+| Versión del producto | Pendiente de identificar antes de ejecución |
 | Responsable de elaboración | Diego Bermúdez (previsto) |
 | Responsable de revisión | Juan Esteban Lezcano Tejada (previsto; pendiente) |
-| Última actualización | __/__/____ |
-| Estado del artefacto | Borrador |
-| Estado de ejecución | No ejecutado |
+| Última actualización | 29/11/2026 |
+| Estado del artefacto | Borrador; correcciones internas aplicadas, confirmación por pares pendiente |
+| Estado de ejecución | No ejecutado (25 casos) |
 
-**Issue:** [#7](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/7) · **Criterios oficiales:** 5.
+**Issue:** [#7](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/7) · [PR #19](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/19) · [Matriz de trazabilidad](02_Implementacion/2.2_Matriz_de_trazabilidad.md) · **Criterios oficiales:** 5.
 
 ## Organización del directorio
 
@@ -51,12 +51,20 @@ HU-025/
 
 | Artefacto | Formato | Ejemplo con tu historia |
 |---|---|---|
-| Escenario | `ESC-INT-INI-NNN` | ___ |
-| Caso | `INT-INI-NNN` | ___ |
-| Script | `SCR-INT-INI-NNN` | ___ |
-| Dato | `D-NNN[A-D]` | ___ |
-| Incidencia | `INC-INT-INI-NNN` | ___ |
+| Escenario | `ESC-INT-INI-NNN` | `ESC-INT-INI-001` |
+| Caso | `INT-INI-NNN` | `INT-INI-001` |
+| Script | `SCR-INT-INI-NNN` | `SCR-INT-INI-001` |
+| Dato | `D-NNN[A-D]` | `D-017A` |
+| Incidencia | `INC-INT-INI-NNN` | `INC-INT-INI-001` |
 
 ## Estado de los artefactos
 
 Borrador → Revisado (tras 2.7) → Aprobado (aceptado por el PO) → Obsoleto (si la historia cambia).
+
+
+## Cobertura y pendientes del diseño
+
+- 5/5 criterios tienen casos asociados; la propuesta completa es 1/5 y 4/5 siguen parciales por PA-01 a PA-03. Ver [matriz](02_Implementacion/2.2_Matriz_de_trazabilidad.md) e [informe](04_Evaluacion/4.2_Informe_de_resultados.md).
+- 25 casos, 25 scripts; 0 ejecutados. No hay evidencia ni defectos observados por ejecución.
+- Fixture con categorías oficiales de HU-015 p. 32 y datos simbólicos ficticios; no contiene series/credenciales reales.
+- Estado de correcciones del control interno: [2.7 Revisión por pares](02_Implementacion/2.7_Revision_por_pares.md).
