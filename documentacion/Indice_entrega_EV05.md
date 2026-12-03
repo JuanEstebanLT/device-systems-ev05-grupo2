@@ -46,8 +46,8 @@
 - [x] PR de documentación #28 integrado.
 - [x] Migración por módulo de 316 archivos y validación de los seis CSV.
 - [x] [PR #29](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/29) aprobado e integrado en main; enlaces de las seis HU actualizados en los issues.
-- [x] Issues y Project sincronizados: 9 de 13 cerrados, #12 en curso, #21–23 pendientes.
+- [x] Issues y Project sincronizados: 12 de 13 cerrados; solo #12 (Sprint Review) en curso.
 - [ ] Comprobar acceso del instructor.
-- [ ] Grupo 3: revisión aplazada por decisión del líder; informar al instructor, sin exoneración asumida.
+- [x] Grupo 3: Revisión saliente al Grupo 3 completada el 03/12/2026: seis PR aprobados (#7 y #11 por Juan Esteban, #10 y #12 por Manuela, #8 y #9 por Diego) e integrados por el Grupo 3; issues #21–23 cerrados.
 - [ ] Ensayo, Sprint Review y retrospectiva con acuerdos reales.
 - [ ] Registrar respuestas PO y capacidad cuantitativa si existen evidencias.

@@ -12,4 +12,4 @@ Corte 02/12/2026, 22:21 COT · v0.6 · #11.
 | HU-029 | 5 | 0 | 5 | 17/17 | 17 | [2.2](../03_Prestamos_y_experiencia/Proceso_Pruebas_HU-029_Informar_el_estado_de_los_listados/02_Implementacion/2.2_Matriz_de_trazabilidad.md) | @emanuelcastanoespinoza-creator: aprobada, integrada |
 | Total | 33 | 20 | 13 | 94/94 | 138 | | 6/6 |
 
-Asociación documental 100 %, cobertura completa propuesta 60,61 %, parcial 39,39 %. Cero ejecuciones. PA y oráculos abiertos se conservan; HU-026: PA-02 y SCR-INT-SER-010 requieren precisión después de respuesta del PO. Grupo 3 pendiente de solicitudes. [Índice](../documentacion/Indice_entrega_EV05.md) · [Matriz](Matriz_general_de_trazabilidad.md).
+Asociación documental 100 %, cobertura completa propuesta 60,61 %, parcial 39,39 %. Cero ejecuciones. PA y oráculos abiertos se conservan; HU-026: PA-02 y SCR-INT-SER-010 requieren precisión después de respuesta del PO. Revisión al Grupo 3 completada el 03/12/2026 (seis PR aprobados). [Índice](../documentacion/Indice_entrega_EV05.md) · [Matriz](Matriz_general_de_trazabilidad.md).
