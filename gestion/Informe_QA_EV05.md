@@ -1,6 +1,6 @@
 # Informe transversal de calidad documental · EV05 · Equipo 2
 
-Corte 02/12/2026. Control de apoyo a #10 (responsable Manuela); preparado por líder con asistencia, pendiente de validación de la responsable. Fuente GA-220501096-05 EV05 pp. 19–22. No es informe de ejecución.
+Corte de integración 02/12/2026, 22:21 COT. Control de apoyo a #10 (responsable Manuela); preparado por líder con asistencia, revisado como parte del PR #28 por Manuela; verificar el nuevo corte. Fuente GA-220501096-05 EV05 pp. 19–22. No es informe de ejecución.
 
 | HU | Archivos base | Casos | Scripts | Registros CSV | CA completos propuestos | CA parciales |
 |---|---:|---:|---:|---:|---:|---:|
@@ -16,30 +16,18 @@ Control estructural del corte: archivos base disponibles, correspondencia por id
 
 | HU | PR | Banco vigente al corte | Revisor externo registrado | Estado |
 |---|---|---|---|---|
-| HU-007 | [#14](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/14) | [78c4831](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/tree/78c483179d6b4d581f980f7baff43079dd91d816/historias-de-usuario/HU-007) | @EmmanuelVilla12 | Aprobada externamente (v0.6); merge pendiente |
-| HU-008 | [#24](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/24) | [46df7cd](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/tree/46df7cd2ba85fffc2d59e20dd05896d18e597880/historias-de-usuario/HU-008) | @EmmanuelVilla12 | Aprobada externamente (v0.4); merge pendiente |
-| HU-025 | [#19](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/19) | [52c88ae](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/tree/52c88ae22238881009da451299be623fea419bdf/historias-de-usuario/HU-025) | @EmmanuelVilla12 | Cambios externos solicitados; Diego corrige |
-| HU-026 | [#15](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/15) | [27338da](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/tree/27338dade17cc0198bb60ecd3bfd365cd0bdb61e/historias-de-usuario/HU-026) | Grupo 1: por confirmar | Aprobada internamente v0.4; revisión externa pendiente |
-| HU-027 | [#25](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/25) | [759feaf](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/tree/759feaf31efe88b52cb5b954810bcc3929cd1360/historias-de-usuario/HU-027) | Grupo 1: por confirmar | Aprobada internamente v0.2; revisión externa pendiente |
-| HU-029 | [#20](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/20) | [c95725b](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/tree/c95725be5452060bf6f4ee37bf3ccb7265ddc2f6/historias-de-usuario/HU-029) | @emanuelcastanoespinoza-creator | Cambios externos solicitados; Diego corrige |
 
-## Hallazgos transversales y acciones
 
-| Hallazgo | Evidencia | Tratamiento |
-|---|---|---|
-| Oráculos observables y registro de ruta | #14, SCR-INT-NAV-009 | Corregido y aprobado por Emmanuel Villa |
-| Integridad de datos antes/después y sesión | #24, SCR-INT-ACC-011 | Corregido y aprobado por Emmanuel Villa |
-| Coherencia del fixture y separación de pruebas complementarias | #19 | Ajuste pendiente por autor; HU-021 exige marcado manual de vencimiento |
-| Reintento reproducible y contador observado | #20 | Ajuste pendiente por autor; revisión de Emanuel Castaño |
-| Versiones y enlaces de documentación común | #26/#27 | Integrados; corte actualizado en esta rama |
 
-## Lista de cierre
+## Cierre de revisión externa
 
-- [x] Inventario estructural de bancos y CSV.
-- [x] Matrices y estados de diseño identificados.
-- [ ] Confirmar revisiones externas de las cuatro HU restantes y cambios de Diego.
-- [ ] Validación final de Manuela (#10) y cierre de 2.7 con referencias reales.
-- [ ] Integrar bancos aprobados y verificar enlaces finales/Project.
-- [ ] Grupo 3: revisar si llegan solicitudes y enlaces; si no, comunicar al instructor la falta de acceso/solicitud. No marcar realizado.
+| HU | PR | Revisor externo | SHA aprobado | Merge | Banco integrado |
+|---|---|---|---|---|---|
+| HU-007 | [#14](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/14) | @EmmanuelVilla12 | [78c4831](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/78c483179d6b4d581f980f7baff43079dd91d816) | [d086831](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/d08683128ad65aae420f61372f54ba56d8f859eb) | [Carpeta](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/tree/main/historias-de-usuario/HU-007) |
+| HU-008 | [#24](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/24) | @EmmanuelVilla12 | [46df7cd](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/46df7cd2ba85fffc2d59e20dd05896d18e597880) | [ed03d8d](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/ed03d8ddd160d5e395c7e3412cf029a8b36d832e) | [Carpeta](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/tree/main/historias-de-usuario/HU-008) |
+| HU-025 | [#19](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/19) | @EmmanuelVilla12 | [aa209d9](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/aa209d99b5d4966d8fbe00c357888e155493c026) | [c88986b](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/c88986bba1cb02f9cb0958fe0c8596be27cde105) | [Carpeta](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/tree/main/historias-de-usuario/HU-025) |
+| HU-026 | [#15](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/15) | @jhoncardona-dev | [27338da](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/27338dade17cc0198bb60ecd3bfd365cd0bdb61e) | [446f810](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/446f81050decc0a96c2dd446f7a1c9bbdfc48cb9) | [Carpeta](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/tree/main/historias-de-usuario/HU-026) |
+| HU-027 | [#25](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/25) | @esneiderj159-ai | [759feaf](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/759feaf31efe88b52cb5b954810bcc3929cd1360) | [82cf1f2](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/82cf1f2a15f4c552be6740ded8f253d545f18a08) | [Carpeta](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/tree/main/historias-de-usuario/HU-027) |
+| HU-029 | [#20](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/20) | @emanuelcastanoespinoza-creator | [3c2f8d9](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/3c2f8d958c83a1716aeedf168e4c3121d3d6cdf1) | [5e806b7](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/5e806b71cec7572af15c86a25d81b2c1a9d55347) | [Carpeta](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/tree/main/historias-de-usuario/HU-029) |
 
-Ver [índice](../documentacion/Indice_entrega_EV05.md) y [matriz general](../sprint-review/Matriz_general_de_trazabilidad.md).
+Las seis revisiones y merges son verificables. Los conteos del corte estructural previo se conservan; la validación de inventario posterior a la migración se registrará en esta rama. HU-026 mantiene comentario no bloqueante PA-02. Grupo 3 pendiente de solicitud; comunicar al instructor si persiste.

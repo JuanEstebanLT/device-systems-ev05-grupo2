@@ -21,3 +21,10 @@ Fecha real de reunión, participantes, decisión y evidencia: completar únicame
 
 
 Ver [inventario consolidado de 25 PA y agenda de preguntas](Preguntas_al_Product_Owner.md). Mantener el registro de respuestas reales allí; disponibilidad operativa comunicada por el líder; cuantificación y acuerdos formales de Sprint pendientes de evidencia.
+
+
+## Actualización documental 02/12, 22:21 COT
+
+Corte 02/12/2026, 22:21 COT: las seis HU tienen aprobación externa y fueron integradas en main. 33 CA asociados, 20 completos propuestos y 13 parciales; 94 casos, 94 scripts y 138 registros CSV en el corte estructural anterior. No se acredita ejecución, aceptación del producto ni respuesta del PO. Grupo 3: sin solicitudes/enlaces según líder; mantener #21–23 pendientes y comunicar al instructor si persiste. Entrega 03/12/2026 según líder; hora por verificar.
+
+Registro de hechos verificables en GitHub, no acta de reunión realizada. El comentario de Jhon sobre SCR-INT-SER-010 mantiene PA-02 abierta; no se presume respuesta del PO.
