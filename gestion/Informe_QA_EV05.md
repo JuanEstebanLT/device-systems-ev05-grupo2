@@ -34,8 +34,11 @@ HU-007/008: oráculos, sesión y registros comparados; HU-025: vencimiento manua
 
 - [x] Seis bancos integrados, aprobaciones externas verificadas.
 - [x] Inventario y migración preparados, CSV validados.
-- [x] PR #29 integrado; enlaces de cierre de HU actualizados y Project sincronizado (9 de 13 issues cerrados).
+- [x] PR #29 integrado; enlaces de cierre de HU actualizados y Project sincronizado (13 de 13 issues cerrados al cierre del 03/12).
 - [x] Grupo 3: Revisión saliente al Grupo 3 completada el 03/12/2026: seis PR aprobados (#7 y #11 por Juan Esteban, #10 y #12 por Manuela, #8 y #9 por Diego) e integrados por el Grupo 3; issues #21–23 cerrados.
-- [ ] Ensayo, Review, retrospectiva y acuerdos reales.
+- [x] Sprint Review, acta y retrospectiva MEJ-01 integradas en PR #32.
+- [ ] Ensayo colectivo y acceso efectivo del instructor no acreditados por separado.
 
 [Índice](../documentacion/Indice_entrega_EV05.md) · [Matriz](../sprint-review/Matriz_general_de_trazabilidad.md) · [Registro de migración](../00_Organizacion/Plan_de_migracion_HU.md).
+
+Cierre al 03/12/2026: 13/13 issues cerrados como completados y Project #8 en Hecho (captura del líder). Sprint Review realizada con valoración favorable sin observaciones; entrega final en Classroom confirmada por el líder. [PR #32](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/32) aprobado por Manuela e integrado en main ([a9d1645](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/a9d16452350b13ec5d04c4b047317486c7d7db92)). No se acredita ejecución de pruebas, respuesta a las preguntas abiertas, acceso efectivo desde la cuenta del instructor ni calificación.
