@@ -43,7 +43,7 @@ Preguntar qué situación frecuente falta, qué consecuencias tendría un acceso
 
 ### Juan Esteban · diapositiva 11 · 13–15
 
-Confirmar únicamente acuerdos registrados durante la sesión: HU/CA, observación, decisión, responsable y fecha. Actualizar backlog y diseño afectados según acuerdos. La retrospectiva será un evento interno separado. Grupo 3 permanece pendiente por decisión de aplazarlo, sin asumir exoneración.
+Confirmar únicamente acuerdos registrados durante la sesión: HU/CA, observación, decisión, responsable y fecha. Actualizar backlog y diseño afectados según acuerdos. La retrospectiva será un evento interno separado. Informar que la revisión al Grupo 3 se completó el 03/12/2026: seis PR aprobados.
 
 ### Diapositiva 12 · consulta
 

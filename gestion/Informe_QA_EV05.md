@@ -35,7 +35,7 @@ HU-007/008: oráculos, sesión y registros comparados; HU-025: vencimiento manua
 - [x] Seis bancos integrados, aprobaciones externas verificadas.
 - [x] Inventario y migración preparados, CSV validados.
 - [x] PR #29 integrado; enlaces de cierre de HU actualizados y Project sincronizado (9 de 13 issues cerrados).
-- [ ] Grupo 3: pendiente de solicitudes/enlaces; comunicar al instructor si persiste.
+- [x] Grupo 3: Revisión saliente al Grupo 3 completada el 03/12/2026: seis PR aprobados (#7 y #11 por Juan Esteban, #10 y #12 por Manuela, #8 y #9 por Diego) e integrados por el Grupo 3; issues #21–23 cerrados.
 - [ ] Ensayo, Review, retrospectiva y acuerdos reales.
 
 [Índice](../documentacion/Indice_entrega_EV05.md) · [Matriz](../sprint-review/Matriz_general_de_trazabilidad.md) · [Registro de migración](../00_Organizacion/Plan_de_migracion_HU.md).

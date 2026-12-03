@@ -12,7 +12,7 @@ Proyecto Device Systems; grupo 2, Permisos, navegación y estados de interfaz. P
 
 [Repositorio](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2) · [Project](https://github.com/users/JuanEstebanLT/projects/8) · [Asignación](Matriz_asignacion_HU.md).
 
-Grupo 1 revisa nuestras seis HU; nuestro equipo revisa las seis del Grupo 3. Revisores externos registrados: Emmanuel Villa (@EmmanuelVilla12), HU-007/008/025; Emanuel Castaño (@emanuelcastanoespinoza-creator), HU-029. Falta confirmar HU-026/027 y acceso del instructor al Project. Grupo 3 sin solicitudes/enlaces recibidos según el líder; no se registra revisión saliente. No publicar identificaciones, Excel, credenciales ni datos reales. La visibilidad pública no sustituye comprobar los permisos requeridos de consulta y comentario.
+Grupo 1 revisa nuestras seis HU; nuestro equipo revisa las seis del Grupo 3. Revisores externos registrados: Emmanuel Villa (@EmmanuelVilla12), HU-007/008/025; Emanuel Castaño (@emanuelcastanoespinoza-creator), HU-029. Falta confirmar HU-026/027 y acceso del instructor al Project. Revisión saliente al Grupo 3 completada el 03/12/2026: seis PR aprobados (#7 y #11 por Juan Esteban, #10 y #12 por Manuela, #8 y #9 por Diego) e integrados por el Grupo 3; issues #21–23 cerrados. No publicar identificaciones, Excel, credenciales ni datos reales. La visibilidad pública no sustituye comprobar los permisos requeridos de consulta y comentario.
 
 
 ## Cierre de revisores externos
@@ -26,4 +26,4 @@ Grupo 1 revisa nuestras seis HU; nuestro equipo revisa las seis del Grupo 3. Rev
 | HU-027 | [#25](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/25) | @esneiderj159-ai | [759feaf](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/759feaf31efe88b52cb5b954810bcc3929cd1360) | [82cf1f2](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/82cf1f2a15f4c552be6740ded8f253d545f18a08) | [Carpeta](../03_Prestamos_y_experiencia/Proceso_Pruebas_HU-027_Conservar_los_filtros_en_la_direccion) |
 | HU-029 | [#20](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/20) | @emanuelcastanoespinoza-creator | [3c2f8d9](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/3c2f8d958c83a1716aeedf168e4c3121d3d6cdf1) | [5e806b7](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/5e806b71cec7572af15c86a25d81b2c1a9d55347) | [Carpeta](../03_Prestamos_y_experiencia/Proceso_Pruebas_HU-029_Informar_el_estado_de_los_listados) |
 
-Grupo 3 sin solicitud confirmada. Acceso del instructor al Project pendiente de comprobación.
+Revisión al Grupo 3 completada el 03/12/2026 (issues #21–23 cerrados). Acceso del instructor al Project pendiente de comprobación.

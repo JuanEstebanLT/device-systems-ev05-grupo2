@@ -1,6 +1,6 @@
 # Seguimiento de cierre EV05 · Equipo 2
 
-Corte 02/12/2026, 22:21 COT: las seis HU tienen aprobación externa y fueron integradas en main. 33 CA asociados, 20 completos propuestos y 13 parciales; 94 casos, 94 scripts y 138 registros CSV en el corte estructural anterior. No se acredita ejecución, aceptación del producto ni respuesta del PO. Grupo 3: sin solicitudes/enlaces según líder; mantener #21–23 pendientes y comunicar al instructor si persiste. Entrega 03/12/2026 según líder; hora por verificar.
+Corte 02/12/2026, 22:21 COT: las seis HU tienen aprobación externa y fueron integradas en main. 33 CA asociados, 20 completos propuestos y 13 parciales; 94 casos, 94 scripts y 138 registros CSV en el corte estructural anterior. No se acredita ejecución, aceptación del producto ni respuesta del PO. Revisión saliente al Grupo 3 completada el 03/12/2026: seis PR aprobados (#7 y #11 por Juan Esteban, #10 y #12 por Manuela, #8 y #9 por Diego) e integrados por el Grupo 3; issues #21–23 cerrados. Entrega 03/12/2026 según líder; hora por verificar.
 
 | HU | PR | Revisor externo | SHA aprobado | Merge | Banco integrado |
 |---|---|---|---|---|---|
@@ -16,7 +16,7 @@ Corte 02/12/2026, 22:21 COT: las seis HU tienen aprobación externa y fueron int
 | Organización, índice, planificación | PR #16, #17, #18, #26, #27, #28 integrados; corte final en preparación |
 | Bancos de pruebas | 6/6 integrados; diseño, no ejecución |
 | Grupo 1 | 6/6 aprobaciones externas, hallazgos resueltos; HU-026 PA-02 no bloqueante |
-| Grupo 3 | Esperando solicitudes y enlaces; comunicar impedimento si persiste |
+| Grupo 3 | Revisión completada el 03/12/2026: seis PR aprobados; #21–23 cerrados |
 | Migración | 316 archivos trasladados y seis CSV verificados en la rama de cierre; pendiente aprobación e integración |
 | Dashboard | Verificar Project #8, acceso del instructor y DoD antes de cambiar a Hecho |
 | Sprint Review y retrospectiva | Preparación documental disponible; sesión, acuerdos reales y ensayo pendientes |

@@ -37,4 +37,4 @@ Manuela sigue 002 y Diego 009 sin ayuda del autor. Cada uno explica qué dato de
 No marcar la lista de verificación como completada hasta realizar el ensayo. [Preparación individual de Juan](Sustentacion_individual_Juan.md).
 
 
-**Estado de integración:** Corte 02/12/2026, 22:21 COT: 6/6 HU aprobadas externamente e integradas; 33/33 criterios asociados, 20 completos propuestos y 13 parciales, 94 casos y scripts, 138 registros de datos, cero ejecuciones. Grupo 3 sin solicitudes/enlaces según el líder; registrar impedimento si persiste. Entrega 03/12/2026; confirmar hora de Classroom.
+**Estado de integración:** Corte 02/12/2026, 22:21 COT: 6/6 HU aprobadas externamente e integradas; 33/33 criterios asociados, 20 completos propuestos y 13 parciales, 94 casos y scripts, 138 registros de datos, cero ejecuciones. Revisión saliente al Grupo 3 completada el 03/12/2026: seis PR aprobados (#7 y #11 por Juan Esteban, #10 y #12 por Manuela, #8 y #9 por Diego) e integrados por el Grupo 3; issues #21–23 cerrados. Entrega 03/12/2026; confirmar hora de Classroom.

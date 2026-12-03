@@ -24,9 +24,9 @@ Total estimado inicial 48.5 h. El tablero contiene las asignaciones del curso; e
 | [#10](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/10) | Manuela | QA integral | Pendiente |
 | [#11](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/11) | Juan | Matriz general | En curso |
 | [#12](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/12) | Juan | Sprint Review y retrospectiva | En curso |
-| [#21](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/21) | Juan | Grupo 3: HU-010/011 | Pendiente |
-| [#22](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/22) | Manuela | Grupo 3: HU-012/013 | Pendiente |
-| [#23](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/23) | Diego | Grupo 3: HU-022/024 | Pendiente |
+| [#21](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/21) | Juan | Grupo 3: HU-010/011 | Hecho 03/12 |
+| [#22](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/22) | Manuela | Grupo 3: HU-012/013 | Hecho 03/12 |
+| [#23](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/23) | Diego | Grupo 3: HU-022/024 | Hecho 03/12 |
 
 Esfuerzo transversal y revisión saliente por estimar, sin sumar horas ficticias. Los 13 issues están en el Project; no constituyen compromiso de Sprint aprobado.
 
@@ -35,7 +35,7 @@ Esfuerzo transversal y revisión saliente por estimar, sin sumar horas ficticias
 
 ## Cierre de integración · 02/12/2026
 
-Corte 02/12/2026, 22:21 COT: las seis HU tienen aprobación externa y fueron integradas en main. 33 CA asociados, 20 completos propuestos y 13 parciales; 94 casos, 94 scripts y 138 registros CSV en el corte estructural anterior. No se acredita ejecución, aceptación del producto ni respuesta del PO. Grupo 3: sin solicitudes/enlaces según líder; mantener #21–23 pendientes y comunicar al instructor si persiste. Entrega 03/12/2026 según líder; hora por verificar.
+Corte 02/12/2026, 22:21 COT: las seis HU tienen aprobación externa y fueron integradas en main. 33 CA asociados, 20 completos propuestos y 13 parciales; 94 casos, 94 scripts y 138 registros CSV en el corte estructural anterior. No se acredita ejecución, aceptación del producto ni respuesta del PO. Revisión saliente al Grupo 3 completada el 03/12/2026: seis PR aprobados (#7 y #11 por Juan Esteban, #10 y #12 por Manuela, #8 y #9 por Diego) e integrados por el Grupo 3; issues #21–23 cerrados. Entrega 03/12/2026 según líder; hora por verificar.
 
 | HU | PR | Revisor externo | SHA aprobado | Merge | Banco integrado |
 |---|---|---|---|---|---|
@@ -46,4 +46,4 @@ Corte 02/12/2026, 22:21 COT: las seis HU tienen aprobación externa y fueron int
 | HU-027 | [#25](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/25) | @esneiderj159-ai | [759feaf](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/759feaf31efe88b52cb5b954810bcc3929cd1360) | [82cf1f2](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/82cf1f2a15f4c552be6740ded8f253d545f18a08) | [Carpeta](../03_Prestamos_y_experiencia/Proceso_Pruebas_HU-027_Conservar_los_filtros_en_la_direccion) |
 | HU-029 | [#20](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/20) | @emanuelcastanoespinoza-creator | [3c2f8d9](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/3c2f8d958c83a1716aeedf168e4c3121d3d6cdf1) | [5e806b7](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/5e806b71cec7572af15c86a25d81b2c1a9d55347) | [Carpeta](../03_Prestamos_y_experiencia/Proceso_Pruebas_HU-029_Informar_el_estado_de_los_listados) |
 
-#10, #11: validar cierre transversal y enlaces; #12: Sprint Review y retrospectiva reales pendientes; #21–23: bloqueo Grupo 3. Actualizar Project después de validar migración; no inventar tiempos.
+#10, #11: validar cierre transversal y enlaces; #12: Sprint Review y retrospectiva reales pendientes; #21–23: revisión al Grupo 3 hecha y cerrada el 03/12. Actualizar Project después de validar migración; no inventar tiempos.

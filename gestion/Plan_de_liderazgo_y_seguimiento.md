@@ -43,9 +43,9 @@ Asignaciones de HU confirmadas en GitHub; reparto de exposición pendiente de co
 
 | HU del Grupo 3 | Revisor propuesto Grupo 2 | Estado |
 |---|---|---|
-| HU-010, HU-011 | @JuanEstebanLT | Pendiente de acuerdo y acceso |
-| HU-012, HU-013 | @robledocordoba123-cmyk | Pendiente de acuerdo y acceso |
-| HU-022, HU-024 | @diegobermudez098-can | Pendiente de acuerdo y acceso |
+| HU-010, HU-011 | @JuanEstebanLT | Aprobado 03/12/2026 (PR #7 y #11) |
+| HU-012, HU-013 | @robledocordoba123-cmyk | Aprobado 03/12/2026 (PR #12 y #10) |
+| HU-022, HU-024 | @diegobermudez098-can | Aprobado 03/12/2026 (PR #8 y #9) |
 
 El Grupo 1 revisa nuestras seis HU y designa personas; el Grupo 2 revisa todas las HU de Grupo 3. [Capacidad](../Sprint_1/Capacidad_QA.md) y [Sprint Backlog](../Sprint_1/Sprint_Backlog_QA.md) pendientes de acuerdo real. [Mapa de riesgos](../00_Organizacion/Mapa_de_riesgos.md) prevalece para el seguimiento actualizado.
 
