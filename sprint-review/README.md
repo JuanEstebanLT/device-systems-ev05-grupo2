@@ -18,3 +18,6 @@ Corte 02/12/2026, 22:21 COT: 6/6 HU aprobadas externamente e integradas; 33/33 c
 
 - [Ensayo de equipo](Ensayo_Sprint_Review.md): cronograma, pestañas, recorrido sin ayuda y registro pendiente.
 - [Sustentación individual de Juan](Sustentacion_individual_Juan.md): casos, técnicas y preguntas de práctica.
+
+
+[Registro de migración](../00_Organizacion/Plan_de_migracion_HU.md): seis bancos organizados en módulos 01/03. La preparación del Sprint Review no constituye la sesión ni el registro de acuerdos reales.

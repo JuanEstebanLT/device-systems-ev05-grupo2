@@ -8,7 +8,7 @@ Mi responsabilidad fue coordinar el repositorio y el tablero, diseñar HU-007 y 
 
 ## HU-007 — Presentar navegación según permisos
 
-[Issue #3](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/3) · [PR #14](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/14) · [Matriz](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/78c483179d6b4d581f980f7baff43079dd91d816/historias-de-usuario/HU-007/02_Implementacion/2.2_Matriz_de_trazabilidad.md) · [Técnicas](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/78c483179d6b4d581f980f7baff43079dd91d816/historias-de-usuario/HU-007/01_Preparacion/1.3_Tipos_y_tecnicas_de_prueba.md).
+[Issue #3](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/3) · [PR #14](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/14) · [Matriz](../01_Acceso_y_sesion/Proceso_Pruebas_HU-007_Presentar_navegacion_segun_permisos/02_Implementacion/2.2_Matriz_de_trazabilidad.md) · [Técnicas](../01_Acceso_y_sesion/Proceso_Pruebas_HU-007_Presentar_navegacion_segun_permisos/01_Preparacion/1.3_Tipos_y_tecnicas_de_prueba.md).
 
 El objetivo es que cada perfil tenga las opciones de navegación que le corresponden, sin que ocultar una opción permita eludir autorización. Usé caja negra y tabla de decisión para sesión y rol, partición de equivalencia para perfiles, transición de estados para ingreso/cierre y valores límite 0 frente a 1 préstamo asociado para eliminación (HU-017). Un préstamo devuelto sigue siendo historial: no debe eliminarse el equipo.
 
@@ -24,13 +24,13 @@ El objetivo es que cada perfil tenga las opciones de navegación que le correspo
 
 13 casos/scripts, 31 variantes, 6/7 completos propuestos (85,7 %), 1 parcial. RNF-002 autorización, RNF-004 teclado, RNF-005 computador/móvil. Regla 28 es restricción adicional, no octavo CA.
 
-**Ejemplo oral:** en INT-NAV-009, una cuenta U01 intenta abrir la dirección de edición de E00. Espero Acceso denegado, ausencia de formulario y sesión vigente; comparo E00 mediante S01 o A01 en sesión separada con la instantánea previa. No afirmo una respuesta HTTP ni URL específica. [Script](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/78c483179d6b4d581f980f7baff43079dd91d816/historias-de-usuario/HU-007/02_Implementacion/2.5_Scripts_de_prueba/SCR-INT-NAV-009.md).
+**Ejemplo oral:** en INT-NAV-009, una cuenta U01 intenta abrir la dirección de edición de E00. Espero Acceso denegado, ausencia de formulario y sesión vigente; comparo E00 mediante S01 o A01 en sesión separada con la instantánea previa. No afirmo una respuesta HTTP ni URL específica. [Script](../01_Acceso_y_sesion/Proceso_Pruebas_HU-007_Presentar_navegacion_segun_permisos/02_Implementacion/2.5_Scripts_de_prueba/SCR-INT-NAV-009.md).
 
 **Cambio real:** Manuela identificó la omisión de regla 28. Incorporé su verificación en INT-NAV-004, script, datos y matriz; v0.5 aprobada internamente en PR #14, 30/11. El 02/12 Emmanuel Villa aprobó v0.6 tras concretar el rechazo observable de 009, añadir campo de dirección y restauración de E00. No se ha ejecutado ninguna prueba.
 
 ## HU-026 — Consultar información del servicio
 
-[Issue #5](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/5) · [PR #15](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/15) · [Matriz](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/27338dade17cc0198bb60ecd3bfd365cd0bdb61e/historias-de-usuario/HU-026/02_Implementacion/2.2_Matriz_de_trazabilidad.md) · [Datos](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/27338dade17cc0198bb60ecd3bfd365cd0bdb61e/historias-de-usuario/HU-026/02_Implementacion/2.3_Datos_de_prueba.md) · [Técnicas](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/27338dade17cc0198bb60ecd3bfd365cd0bdb61e/historias-de-usuario/HU-026/01_Preparacion/1.3_Tipos_y_tecnicas_de_prueba.md).
+[Issue #5](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/5) · [PR #15](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/15) · [Matriz](../03_Prestamos_y_experiencia/Proceso_Pruebas_HU-026_Consultar_informacion_del_servicio/02_Implementacion/2.2_Matriz_de_trazabilidad.md) · [Datos](../03_Prestamos_y_experiencia/Proceso_Pruebas_HU-026_Consultar_informacion_del_servicio/02_Implementacion/2.3_Datos_de_prueba.md) · [Técnicas](../03_Prestamos_y_experiencia/Proceso_Pruebas_HU-026_Consultar_informacion_del_servicio/01_Preparacion/1.3_Tipos_y_tecnicas_de_prueba.md).
 
 Diseñé la consulta pública del estado, versión, límites de uso e identificador de respuesta. La interfaz no debe exponer secretos ni inventar estado correcto ante fallo. Usé caja negra, partición de equivalencia (respuesta completa, fallo con respuesta, fallo sin respuesta y campos omitidos), transición de estados del bloque y tabla de decisión para sesión y respuesta. No diseñé pruebas de carga: esta HU informa límites, no prueba el agotamiento de cuotas.
 
@@ -44,13 +44,13 @@ Diseñé la consulta pública del estado, versión, límites de uso e identifica
 
 10 casos/scripts, 19 variantes, 3/5 completos propuestos (60 %), 2 parciales. RNF-001 confidencialidad, RNF-006 límites, RNF-008 trazabilidad de respuesta y RNF-005 adaptación. La consulta es de solo lectura.
 
-**Caso habitual INT-SER-001:** U01 y R-A, respuesta ficticia con disponible, versión 1.2.3-qa, ID QA-RESP-A, tiempo 42 ms de ejemplo. Expandir y comparar los cuatro campos visibles; los metadatos de versión y tiempo se contrastan en respuesta, no se exige visualizar el tiempo. [Script](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/27338dade17cc0198bb60ecd3bfd365cd0bdb61e/historias-de-usuario/HU-026/02_Implementacion/2.5_Scripts_de_prueba/SCR-INT-SER-001.md).
+**Caso habitual INT-SER-001:** U01 y R-A, respuesta ficticia con disponible, versión 1.2.3-qa, ID QA-RESP-A, tiempo 42 ms de ejemplo. Expandir y comparar los cuatro campos visibles; los metadatos de versión y tiempo se contrastan en respuesta, no se exige visualizar el tiempo. [Script](../03_Prestamos_y_experiencia/Proceso_Pruebas_HU-026_Consultar_informacion_del_servicio/02_Implementacion/2.5_Scripts_de_prueba/SCR-INT-SER-001.md).
 
-**Caso de excepción INT-SER-004:** respuesta R-E, ID QA-ERR-A, aviso de fallo sin éxito simulado ni marcador interno QA-ERR-DEMO. [Script](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/27338dade17cc0198bb60ecd3bfd365cd0bdb61e/historias-de-usuario/HU-026/02_Implementacion/2.5_Scripts_de_prueba/SCR-INT-SER-004.md). Los datos son ficticios, no respuestas observadas.
+**Caso de excepción INT-SER-004:** respuesta R-E, ID QA-ERR-A, aviso de fallo sin éxito simulado ni marcador interno QA-ERR-DEMO. [Script](../03_Prestamos_y_experiencia/Proceso_Pruebas_HU-026_Consultar_informacion_del_servicio/02_Implementacion/2.5_Scripts_de_prueba/SCR-INT-SER-004.md). Los datos son ficticios, no respuestas observadas.
 
 **Límites de uso de la ficha:** ingreso 5, registro 3, consulta de usuarios 30 y creación de préstamos 10 solicitudes por minuto. Comparar etiquetas, cantidades y unidades; no saturar el servicio.
 
-**Solo lectura:** INT-SER-009 compara instantáneas autorizadas del punto P0 (U01, EQ01, PR01) antes y después de expandir el bloque. [Script](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/27338dade17cc0198bb60ecd3bfd365cd0bdb61e/historias-de-usuario/HU-026/02_Implementacion/2.5_Scripts_de_prueba/SCR-INT-SER-009.md).
+**Solo lectura:** INT-SER-009 compara instantáneas autorizadas del punto P0 (U01, EQ01, PR01) antes y después de expandir el bloque. [Script](../03_Prestamos_y_experiencia/Proceso_Pruebas_HU-026_Consultar_informacion_del_servicio/02_Implementacion/2.5_Scripts_de_prueba/SCR-INT-SER-009.md).
 
 ## Preguntas de práctica y respuestas breves
 
