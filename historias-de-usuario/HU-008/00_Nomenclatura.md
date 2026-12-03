@@ -7,44 +7,44 @@ Cada código identifica un solo artefacto y permite seguir la cadena **historia 
 ## 1. Anatomía de un código de prueba
 
 ```text
-   SCR - MOD - FUN - 001
+   SCR - INT - ACC - 001
     │     │     │     └── Consecutivo: tres dígitos, empieza en 001
-    │     │     └──────── Funcionalidad (3–4 letras)
-    │     └────────────── Módulo (3 letras)
+    │     │     └──────── Funcionalidad: ACC = Controlar el acceso a pantallas
+    │     └────────────── Módulo: INT = Permisos, navegación y estados de interfaz (equipo 2)
     └──────────────────── Tipo de artefacto
 ```
 
 ## 2. Códigos de los requisitos (vienen de la especificación)
 
-| Prefijo | Significado | Formato |
-|---|---|---|
-| HU | Historia de usuario | `HU-NNN` |
-| RF | Requisito funcional | `RF-NNN` |
-| RN | Regla de negocio | `RN-NNN` |
-| RNF | Requisito no funcional | `RNF-NNN` |
-| CA | Criterio de aceptación | `CA-HU-NNN-NN` |
-| CC | Criterio de calidad verificable | `CC-NNN` |
+| Prefijo | Significado | Formato | En esta historia |
+|---|---|---|---|
+| HU | Historia de usuario | `HU-NNN` | HU-008 |
+| RF | Requisito funcional | `RF-NNN` | RF-008 |
+| RN | Regla de negocio | `RN-NNN` | La ficha dice que no tiene regla específica; se usan las reglas y restricciones 24–27 |
+| RNF | Requisito no funcional | `RNF-NNN` | RNF-002, RNF-004, RNF-005 |
+| CA | Criterio de aceptación | `CA-HU-NNN-NN` | CA-HU-008-01 a CA-HU-008-06 |
 
 ## 3. Códigos del banco de pruebas (los crea el equipo)
 
 | Prefijo | Artefacto | Formato | Regla |
 |---|---|---|---|
-| ESC | Escenario | `ESC-MOD-FUN-NNN` | Un escenario por condición que cambia el resultado |
-| *(sin prefijo)* | Caso de prueba | `MOD-FUN-NNN` | Al menos un caso por escenario |
-| SCR | Script | `SCR-MOD-FUN-NNN` | Un script por caso, mismo consecutivo |
-| D | Dato de prueba | `D-NNN` o `D-NNNX` | `NNN` = caso; la letra distingue envíos |
+| ESC | Escenario | `ESC-INT-ACC-NNN` | Un escenario por condición que cambia el resultado |
+| *(sin prefijo)* | Caso de prueba | `INT-ACC-NNN` | Un caso por escenario |
+| SCR | Script | `SCR-INT-ACC-NNN` | Un script por caso, mismo consecutivo |
+| D | Dato de prueba | `D-NNN` o `D-NNNX` | `NNN` = caso; la letra distingue variantes |
 | PA | Pregunta abierta al PO | `PA-NN` | Se resuelve en el refinamiento |
+| PC | Punto de control de datos | `PC-008` | Estado inicial que se restaura antes de cada caso |
 | C | Corrida de ejecución | `C-NNN` | Cada ejecución o reprueba es una corrida nueva |
-| INC | Incidencia | `INC-MOD-FUN-NNN` | Consecutivo propio |
+| INC | Incidencia | `INC-INT-ACC-NNN` | Consecutivo propio |
 
-## 4. Códigos de esta historia (completar)
+## 4. Códigos de esta historia
 
 | Elemento | Valor |
 |---|---|
-| Módulo (`MOD`) | INT — Permisos, navegación y estados de interfaz (propuesto) |
-| Funcionalidad (`FUN`) | ACC — Controlar el acceso a pantallas (propuesto) |
+| Módulo (`MOD`) | INT — Permisos, navegación y estados de interfaz |
+| Funcionalidad (`FUN`) | ACC — Controlar el acceso a pantallas |
 | Prefijo resultante | `INT-ACC` |
-| ¿Se verificó que la combinación no existe? | ☐ Sí |
+| ¿Se verificó que la combinación no existe? | ☑ Sí. En el repositorio los otros prefijos son INT-NAV, INT-INI, INT-SER, INT-FIL e INT-LIS. En el ejemplo del instructor `ACC` aparece como módulo (ACC-REG), no como funcionalidad. Como el código completo es distinto (`INT-ACC`), no hay choque. |
 
 ## 5. Estados
 
@@ -54,18 +54,18 @@ Cada código identifica un solo artefacto y permite seguir la cadena **historia 
 
 ## 6. Clasificación de escenarios
 
-| Tipo | Significado |
+| Tipo | Significado en HU-008 |
 |---|---|
-| Básico (*happy path*) | Recorrido principal con datos válidos |
-| Alterno | Variante válida del recorrido |
-| Excepción (*error path*) | El sistema debe rechazar o informar un error |
-| Calidad | Verifica una condición no funcional |
+| Básico (*happy path*) | La persona tiene sesión y rol permitido, y la pantalla se abre (CA-04) |
+| Alterno | Variante válida: retorno al destino después del ingreso, otra vía de acceso o consulta pública |
+| Excepción (*error path*) | El sistema debe pedir ingreso o informar Acceso denegado |
+| Calidad | Verifica RNF-004 y RNF-005 sobre los mensajes |
 
 ## 7. Nombres de archivos
 
 | Patrón | Ejemplo |
 |---|---|
-| `<código>.md` por caso o script | `MOD-FUN-001.md`, `SCR-MOD-FUN-001.md` |
+| `<código>.md` por caso o script | `INT-ACC-001.md`, `SCR-INT-ACC-001.md` |
 | Evidencia | `C-<corrida>_<caso>_paso<N>.png` |
 
 ## 8. Reglas de estabilidad

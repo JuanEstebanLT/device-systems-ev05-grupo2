@@ -1,22 +1,36 @@
-# Plantilla del proceso de pruebas · HU-008 Controlar el acceso a pantallas
+# Proceso de pruebas · HU-008 Controlar el acceso a pantallas
 
-**Empieza aquí:** [Flujo metodológico](00_Flujo_metodologico.md) · [Nomenclatura](00_Nomenclatura.md)
+**Empieza aquí:** [Flujo metodológico](00_Flujo_metodologico.md) · [Nomenclatura](00_Nomenclatura.md) · [Matriz de trazabilidad](02_Implementacion/2.2_Matriz_de_trazabilidad.md)
 
-> Copia de trabajo de la plantilla del instructor. Completar y contrastar con los criterios originales. No se han diseñado ni ejecutado pruebas. La nomenclatura INT y sus funcionalidades son propuestas del equipo.
+> Diseño de pruebas de la EV05. Los casos y scripts están listos para revisión; **no se ha ejecutado ninguna prueba**.
 
 | Control del banco | Valor |
 |---|---|
 | Proyecto | Device Systems · EV05 · Equipo 2 |
-| Historia | HU-008 Controlar el acceso a pantallas · RF-008 |
-| Versión del banco | 0.1 (borrador) |
-| Versión del producto | ___ |
-| Responsable de elaboración | Manuela Córdoba Robledo (previsto) |
-| Responsable de revisión | Diego Bermúdez (previsto; pendiente) |
-| Última actualización | __/__/____ |
+| Historia | HU-008 Controlar el acceso a pantallas · RF-008 · Prioridad alta |
+| Módulo | Acceso y sesión |
+| Versión del banco | 0.4 (borrador para revisión) |
+| Versión del producto | Por confirmar con el ambiente de QA (PA-01) |
+| Responsable de elaboración | Manuela Córdoba Robledo (@robledocordoba123-cmyk) |
+| Revisión interna | Diego Bermúdez (@diegobermudez098-can) · pendiente |
+| Revisión externa | Persona designada por el Grupo 1 · pendiente |
+| Última actualización | 30/11/2026 |
 | Estado del artefacto | Borrador |
 | Estado de ejecución | No ejecutado |
 
-**Issue:** [#4](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/4) · **Criterios oficiales:** 6.
+**Issue:** [#4](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/4) · **Fuente:** ficha HU-008, pp. 16–17 del documento *Historias de Usuario Device Systems* · **Criterios oficiales:** 6.
+
+## Resumen del diseño
+
+| Medida | Valor |
+|---|---|
+| Criterios de aceptación | 6 (5 con diseño completo propuesto, 1 parcial: CA-05) |
+| Reglas cubiertas | 24, 25, 26 y 27 de la ficha |
+| Condiciones de calidad | RNF-002 (parcial), RNF-004 y RNF-005 |
+| Escenarios / casos / scripts | 15 / 15 / 15 |
+| Variantes de datos | 25 |
+| Preguntas abiertas al PO | 5 (PA-01 a PA-05) |
+| Casos ejecutados | 0 |
 
 ## Organización del directorio
 
@@ -25,38 +39,22 @@ HU-008/
 ├── README.md
 ├── 00_Flujo_metodologico.md
 ├── 00_Nomenclatura.md
-├── 01_Preparacion/
-│   ├── 1.1_Analisis_de_la_HU.md
-│   ├── 1.2_Criterios_de_aceptacion.md
-│   ├── 1.3_Tipos_y_tecnicas_de_prueba.md
-│   └── 1.4_Escenarios_de_prueba.md
-├── 02_Implementacion/
-│   ├── 2.1_Plan_de_pruebas.md
-│   ├── 2.2_Matriz_de_trazabilidad.md
-│   ├── 2.3_Datos_de_prueba.md  (+ .csv)
-│   ├── 2.4_Casos_de_prueba/      00_Indice_de_casos.md · _Plantilla_Caso.md
-│   ├── 2.5_Scripts_de_prueba/    _Plantilla_Script.md
-│   ├── 2.6_Ambiente_de_pruebas.md
-│   └── 2.7_Revision_por_pares.md
-├── 03_Ejecucion/
-│   ├── 3.1_Preparacion_de_la_ejecucion.md
-│   └── 3.2_Registro_de_ejecucion.md
-└── 04_Evaluacion/
-    ├── 4.1_Gestion_de_incidencias.md
-    ├── 4.2_Informe_de_resultados.md
-    └── 4.3_Plan_de_mejora_continua.md
+├── 01_Preparacion/          1.1 análisis · 1.2 criterios · 1.3 técnicas · 1.4 escenarios
+├── 02_Implementacion/       2.1 plan · 2.2 matriz · 2.3 datos (.md y .csv) · 2.4 casos · 2.5 scripts · 2.6 ambiente · 2.7 revisión
+├── 03_Ejecucion/            3.1 preparación · 3.2 registro (sin corridas)
+└── 04_Evaluacion/           4.1 incidencias · 4.2 informe · 4.3 mejora
 ```
 
 ## Convención de identificadores
 
-| Artefacto | Formato | Ejemplo con tu historia |
+| Artefacto | Formato | Ejemplo en esta historia |
 |---|---|---|
-| Escenario | `ESC-INT-ACC-NNN` | ___ |
-| Caso | `INT-ACC-NNN` | ___ |
-| Script | `SCR-INT-ACC-NNN` | ___ |
-| Dato | `D-NNN[A-D]` | ___ |
-| Incidencia | `INC-INT-ACC-NNN` | ___ |
+| Escenario | `ESC-INT-ACC-NNN` | ESC-INT-ACC-005 · Acceso denegado a una persona usuaria en el Panel de préstamos |
+| Caso | `INT-ACC-NNN` | [INT-ACC-005](02_Implementacion/2.4_Casos_de_prueba/INT-ACC-005.md) |
+| Script | `SCR-INT-ACC-NNN` | [SCR-INT-ACC-005](02_Implementacion/2.5_Scripts_de_prueba/SCR-INT-ACC-005.md) |
+| Dato | `D-NNN[A-D]` | D-009B · U01 abre por dirección Editar dispositivo E00 |
+| Incidencia | `INC-INT-ACC-NNN` | Ninguna: no hay ejecución |
 
 ## Estado de los artefactos
 
-Borrador → Revisado (tras 2.7) → Aprobado (aceptado por el PO) → Obsoleto (si la historia cambia).
+Borrador → Revisado (tras 2.7 y la revisión del Grupo 1) → Aprobado (aceptado por el PO) → Obsoleto (si la historia cambia).
