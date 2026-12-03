@@ -30,7 +30,7 @@ No se reportaron solicitudes de modificación de criterios, backlog, matriz ni c
 
 ## Retrospectiva (evento interno separado)
 
-Pendiente de confirmación del equipo. Registrar la mejora real acordada, responsable y momento de verificación en [Retrospectiva](Retrospectiva_Sprint_1.md).
+Retrospectiva remitida por el equipo el 03/12/2026 e incorporada al PR #32: [Retrospectiva](Retrospectiva_Sprint_1.md). MEJ-01: recorrido de escritorio independiente del script de mayor riesgo antes de solicitar revisión externa, con resultado observable y corrección si procede. Manuela Córdoba coordina; cada autor aplica. Verificación en el siguiente diseño, antes de solicitar revisión externa de cada HU; evidencia en registro 2.7 enlazado al PR. Confirmación del equipo mediante aprobación del PR de cierre.
 
 ## Confirmación de cierre
 
@@ -39,6 +39,6 @@ Pendiente de confirmación del equipo. Registrar la mejora real acordada, respon
 - [x] Entrega de la presentación final en Classroom confirmada por el líder el 03/12/2026 (sin hora exacta ni comprobante aportado).
 - [x] Incorporar presentación final de 14 diapositivas al PR #32; coincidencia de contenido verificada.
 - [ ] Revisar e integrar PR #32.
-- [ ] Registrar retrospectiva interna y su acuerdo real.
+- [x] Incorporar retrospectiva del equipo y MEJ-01 al PR #32; confirmación del equipo mediante revisión del PR.
 
 [Issue #12](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/12) · [Índice](../documentacion/Indice_entrega_EV05.md) · [Recorrido](Recorrido_de_casos.md).
