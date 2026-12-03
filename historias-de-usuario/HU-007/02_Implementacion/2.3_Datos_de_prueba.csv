@@ -1,2 +1,32 @@
-id_dato,caso,campo_1,campo_2,campo_3,campo_4,particion,resultado_esperado
-D-001,INT-NAV-001,,,,,,
+id_dato,caso,perfil,objetivo,condicion_controlada,particion,resultado_esperado
+D-001,INT-NAV-001,visitante,Menú,Sin sesión,Básico,"Inventario, historial público de equipos, Registro e Iniciar sesión disponibles; ninguna función protegida ofrecida como autorizada."
+D-002,INT-NAV-002,usuario,Menú,Cuenta U01,Básico,"Cuenta, consultas, solicitud de préstamo propio y Mis préstamos disponibles; sin gestión de equipos, panel detallado ni devoluciones."
+D-003,INT-NAV-003,soporte,Menú y acciones de equipo,Cuenta S01; equipo E00,Básico,"Registro y edición de equipos, gestión de préstamos, panel y devoluciones accesibles; Eliminar dispositivo no se muestra."
+D-004,INT-NAV-004,administrador,Menú y acciones de equipo,Cuenta A01; equipo E00,Básico,Funciones de soporte y Eliminar dispositivo disponibles; sin nuevas pantallas web administrativas de gestión de usuarios (regla 28).
+D-005,INT-NAV-005,administrador,Eliminar dispositivo,Equipo E00; 0 préstamos,Básico,Se elimina solo tras confirmar; deja de aparecer en inventario.
+D-006A,INT-NAV-006,administrador,Eliminar dispositivo,Equipo E01; 1 préstamo activo,Excepción,Eliminación rechazada; se informa restricción; E01 y su préstamo activo permanecen.
+D-006B,INT-NAV-006,administrador,Eliminar dispositivo,Equipo E02; 1 préstamo vencido,Excepción,Eliminación rechazada; se informa restricción; E02 y su préstamo vencido permanecen.
+D-006C,INT-NAV-006,administrador,Eliminar dispositivo,Equipo E03; 1 préstamo devuelto,Excepción,Eliminación rechazada; se informa restricción; E03 y su préstamo devuelto permanecen.
+D-007A,INT-NAV-007,usuario,Registro,Cuenta U01,Alterno,Redirige a Inicio sin presentar formulario de Registro.
+D-007B,INT-NAV-007,soporte,Registro,Cuenta S01,Alterno,Redirige a Inicio sin presentar formulario de Registro.
+D-007C,INT-NAV-007,administrador,Registro,Cuenta A01,Alterno,Redirige a Inicio sin presentar formulario de Registro.
+D-008A,INT-NAV-008,usuario,Iniciar sesión,Cuenta U01,Alterno,Redirige a Inicio sin presentar formulario de Iniciar sesión.
+D-008B,INT-NAV-008,soporte,Iniciar sesión,Cuenta S01,Alterno,Redirige a Inicio sin presentar formulario de Iniciar sesión.
+D-008C,INT-NAV-008,administrador,Iniciar sesión,Cuenta A01,Alterno,Redirige a Inicio sin presentar formulario de Iniciar sesión.
+D-009,INT-NAV-009,usuario,Gestión de equipos,Cuenta U01; dirección real de edición E00,Excepción,Acceso denegado; no se muestra pantalla de gestión ni se modifica el equipo.
+D-010A,INT-NAV-010,usuario,Cerrar sesión,Cuenta U01,Alterno,Menú visitante; no se conserva acceso a funciones protegidas.
+D-010B,INT-NAV-010,soporte,Cerrar sesión,Cuenta S01,Alterno,Menú visitante; no se conserva acceso a funciones protegidas.
+D-010C,INT-NAV-010,administrador,Cerrar sesión,Cuenta A01,Alterno,Menú visitante; no se conserva acceso a funciones protegidas.
+D-011A,INT-NAV-011,visitante,Menú con teclado,Perfil visitante; sin ratón,Calidad,"Controles permitidos identificables, alcanzables y activables con teclado."
+D-011B,INT-NAV-011,usuario,Menú con teclado,Perfil usuario; sin ratón,Calidad,"Controles permitidos identificables, alcanzables y activables con teclado."
+D-011C,INT-NAV-011,soporte,Menú con teclado,Perfil soporte; sin ratón,Calidad,"Controles permitidos identificables, alcanzables y activables con teclado."
+D-011D,INT-NAV-011,administrador,Menú con teclado,Perfil administrador; sin ratón,Calidad,"Controles permitidos identificables, alcanzables y activables con teclado."
+D-012A,INT-NAV-012,visitante,Menú adaptable,1366×768 CSS px (propuesta PA-03); perfil visitante,Calidad,"Opciones permitidas localizables, legibles y utilizables; no se pierden por diseño."
+D-012B,INT-NAV-012,visitante,Menú adaptable,390×844 CSS px (propuesta PA-03); perfil visitante,Calidad,"Opciones permitidas localizables, legibles y utilizables; no se pierden por diseño."
+D-012C,INT-NAV-012,usuario,Menú adaptable,1366×768 CSS px (propuesta PA-03); perfil usuario,Calidad,"Opciones permitidas localizables, legibles y utilizables; no se pierden por diseño."
+D-012D,INT-NAV-012,usuario,Menú adaptable,390×844 CSS px (propuesta PA-03); perfil usuario,Calidad,"Opciones permitidas localizables, legibles y utilizables; no se pierden por diseño."
+D-012E,INT-NAV-012,soporte,Menú adaptable,1366×768 CSS px (propuesta PA-03); perfil soporte,Calidad,"Opciones permitidas localizables, legibles y utilizables; no se pierden por diseño."
+D-012F,INT-NAV-012,soporte,Menú adaptable,390×844 CSS px (propuesta PA-03); perfil soporte,Calidad,"Opciones permitidas localizables, legibles y utilizables; no se pierden por diseño."
+D-012G,INT-NAV-012,administrador,Menú adaptable,1366×768 CSS px (propuesta PA-03); perfil administrador,Calidad,"Opciones permitidas localizables, legibles y utilizables; no se pierden por diseño."
+D-012H,INT-NAV-012,administrador,Menú adaptable,390×844 CSS px (propuesta PA-03); perfil administrador,Calidad,"Opciones permitidas localizables, legibles y utilizables; no se pierden por diseño."
+D-013,INT-NAV-013,soporte,Operación de eliminación del servicio,Cuenta S01; equipo E00 sin préstamos,Excepción,Solicitud rechazada por rol; E00 y sus registros permanecen.
