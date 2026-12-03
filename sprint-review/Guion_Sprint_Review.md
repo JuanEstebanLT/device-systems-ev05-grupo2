@@ -1,6 +1,6 @@
 # Guion de Sprint Review · EV05 · Equipo 2
 
-**Versión:** 0.5 · 02/12/2026 · Propuesta para ensayo y revisión del equipo.
+**Versión:** 0.6 · 02/12/2026 · Propuesta para ensayo y revisión del equipo.
 **Duración base:** 15 minutos, según PDF del instructor (p. 2: 2 + 6 + 5 + 2). Manuela reportó 20 minutos por equipo en Classroom y entrega de Review el 03/12/2026 a las 14:30 (PR #16 y #18); falta cotejo directo. Extensión opcional solo si se confirma.
 **Alcance:** diseño de pruebas; no demostración de ejecución ni aprobación del producto.
 
@@ -17,7 +17,7 @@
 
 **Juan Esteban:** Buenas tardes. Somos el equipo 2, Permisos, navegación y estados de interfaz de Device Systems. Nuestro alcance asignado comprende HU-007, HU-008, HU-025, HU-026, HU-027 y HU-029, con 33 criterios de aceptación. Hoy revisaremos si nuestros escenarios representan las necesidades de la operación. Presentamos diseño de pruebas, no resultados de ejecución.
 
-Abrir el tablero (Tablero Scrum, Product Backlog, Sprint 1 y Revisión cruzada) y el resumen de cobertura. Al corte 02/12/2026, la matriz v0.5 registra 20/33 completos propuestos (60,61 %) y 13/33 parciales (39,39 %), con 33/33 asociados, 94 casos, 94 scripts, 138 registros CSV y cero corridas. HU-007 v0.6 y HU-008 v0.4 tienen aprobación externa de Emmanuel Villa; HU-025 y HU-029 están en ajuste externo, HU-026 y HU-027 esperan revisión. Ningún banco integrado al corte. Actualizar el estado al cierre, sin confundir diseño con ejecución. [Resumen vigente](Resumen_de_cobertura.md) · [Matriz general vigente](Matriz_general_de_trazabilidad.md) · [PR #17](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/17).
+Abrir el tablero (Tablero Scrum, Product Backlog, Sprint 1 y Revisión cruzada) y el resumen de cobertura. Corte 02/12/2026, 22:21 COT: 6/6 HU aprobadas externamente e integradas; 33/33 criterios asociados, 20 completos propuestos y 13 parciales, 94 casos y scripts, 138 registros de datos, cero ejecuciones. Grupo 3 sin solicitudes/enlaces según el líder; registrar impedimento si persiste. Entrega 03/12/2026; confirmar hora de Classroom. La matriz v0.6 distingue cobertura y revisión externa. [Resumen vigente](Resumen_de_cobertura.md) · [Matriz general vigente](Matriz_general_de_trazabilidad.md) · [PR #17](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/17).
 
 Elegimos HU-007 por el impacto de los permisos: la navegación facilita acceso legítimo pero no sustituye autorización.
 

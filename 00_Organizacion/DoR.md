@@ -19,3 +19,6 @@ Corte 30/11: seis bancos publicados; las dudas se documentan en [Preguntas al PO
 
 
 **Seguimiento 02/12:** las seis HU están publicadas; el líder prioriza completar el alcance asignado. Preguntas técnicas delimitadas en [inventario](../Sprint_1/Preguntas_al_Product_Owner.md); disponibilidad operativa comunicada el 30/11, sin capacidad neta ni acta de Sprint Planning verificables. No se da por cumplida retroactivamente la DoR formal.
+
+
+**Cierre 02/12/2026:** seis HU aprobadas externamente e integradas. Las PA y la capacidad cuantitativa se conservan abiertas; aprobación de diseño no equivale a DoR retroactiva ni a ejecución.

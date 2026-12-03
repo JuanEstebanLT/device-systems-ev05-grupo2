@@ -4,7 +4,7 @@ Material de estudio y práctica oral, no acta de evaluación. Fuentes: fichas HU
 
 ## Apertura sugerida (45 segundos)
 
-Mi responsabilidad fue coordinar el repositorio y el tablero, diseñar HU-007 y HU-026, consolidar la matriz general y preparar la Sprint Review. Mis dos PR de autoría son [#14](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/14) y [#15](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/15). Diseñé 23 casos y 23 scripts, con 50 variantes ficticias. De mis 12 CA, 9 tienen recorrido completo propuesto y 3 parcial: 75 % de cobertura completa propuesta y 100 % de asociación documental. No se han ejecutado pruebas. Mi revisión interna de HU-027 está en [PR #25](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/25#pullrequestreview-6118610501), y dejé cambios solicitados en [PR #19](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/19). HU-007 v0.6 tiene aprobación externa de Emmanuel Villa; HU-026 aún requiere revisión externa.
+Mi responsabilidad fue coordinar el repositorio y el tablero, diseñar HU-007 y HU-026, consolidar la matriz general y preparar la Sprint Review. Mis dos PR de autoría son [#14](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/14) y [#15](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/15). Diseñé 23 casos y 23 scripts, con 50 variantes ficticias. De mis 12 CA, 9 tienen recorrido completo propuesto y 3 parcial: 75 % de cobertura completa propuesta y 100 % de asociación documental. No se han ejecutado pruebas. Mi revisión interna de HU-027 está en [PR #25](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/25#pullrequestreview-6118610501), y dejé cambios solicitados en [PR #19](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/19). HU-007 v0.6 tiene aprobación externa de Emmanuel Villa; HU-026 v0.4 aprobada por Jhon Cardona con comentario no bloqueante PA-02. Ambas integradas.
 
 ## HU-007 — Presentar navegación según permisos
 
@@ -76,3 +76,6 @@ Diseñé la consulta pública del estado, versión, límites de uso e identifica
 ## Cierre personal
 
 Mostrar las PR, la revisión realizada y un enlace completo de CA a resultado esperado. No memorizar respuestas como si fueran resultados ejecutados; explicar riesgo, dato, acción y oráculo. Si el instructor pregunta por una PA, indicar que está pendiente y qué artefactos cambiarían al resolverla.
+
+
+**Corte final:** HU-026 PA-02 no bloqueante: precisar SCR-INT-SER-010 tras respuesta del PO; CA-01 y CA-05 siguen parciales. [PR #15](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/15).

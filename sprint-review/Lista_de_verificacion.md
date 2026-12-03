@@ -5,7 +5,7 @@
 ## Alcance y cobertura
 
 - [ ] Confirmar seis HU y 33 criterios con las fichas originales.
-- [ ] Revisar la [matriz general](Matriz_general_de_trazabilidad.md) y resumen v0.5 (6 bancos publicados al 02/12); comprobar correcciones y revisiones pendientes; conciliar totales y porcentajes por criterio.
+- [ ] Revisar la [matriz general](Matriz_general_de_trazabilidad.md) y resumen v0.6 (6 bancos integrados al 02/12); comprobar correcciones y revisiones pendientes; conciliar totales y porcentajes por criterio.
 - [ ] Distinguir diseño completo, parcial, sin cobertura y pendiente de verificar; no confundir con ejecución.
 - [ ] Registrar riesgos y vacíos, incluidos CA-HU-007-06, CA-HU-026-01 y CA-HU-026-05 si siguen abiertos.
 
@@ -44,3 +44,6 @@
 | — | — | — | — | — | — |
 
 Fuente: guía del instructor *Sprint Review Cliente: Diseño de Pruebas*; [issue #12](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/12). La comprobación documental inicial no equivale a un ensayo realizado.
+
+
+Control documental de cierre: seis aprobaciones externas y merges confirmados. El ensayo, las respuestas al cliente y el acceso del instructor aún requieren comprobación real.

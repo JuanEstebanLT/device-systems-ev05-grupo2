@@ -1,7 +1,7 @@
 # Recorrido guiado · HU-007
 
 **Estado:** propuesta de presentación, sin ejecución.
-**Referencia de trabajo:** [PR #14](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/14), versión documental 0.6 (aprobada externamente por Emmanuel Villa el 02/12; merge pendiente). La HU se elige por el riesgo de acceso excesivo y pérdida de funciones permitidas.
+**Referencia de trabajo:** [PR #14](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/14), versión documental 0.6 (aprobada externamente por Emmanuel Villa el 02/12; integrada). La HU se elige por el riesgo de acceso excesivo y pérdida de funciones permitidas.
 
 ## Cadena de navegación
 
@@ -28,7 +28,7 @@ Los enlaces de diseño apuntan al commit corregido del PR #14. Actualizar al com
 | 3 | Inspeccionar opciones de gestión. | No se ofrecen gestión de equipos, panel detallado ni devoluciones. |
 | 4 | Seleccionar Mis préstamos. | Se abre la función autorizada. |
 
-Postcondición: sesión de usuario permanece vigente. Evidencia futura: captura del menú y pantalla Mis préstamos. Estado: no ejecutado; criterio con diseño completo propuesto, pendiente de revisión.
+Postcondición: sesión de usuario permanece vigente. Evidencia futura: captura del menú y pantalla Mis préstamos. Estado: no ejecutado; criterio con diseño completo propuesto, aprobado como diseño; no ejecutado.
 
 ## Excepción · INT-NAV-009
 

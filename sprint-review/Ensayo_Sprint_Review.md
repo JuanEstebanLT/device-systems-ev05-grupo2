@@ -35,3 +35,6 @@ Manuela sigue 002 y Diego 009 sin ayuda del autor. Cada uno explica qué dato de
 | Pendiente | Equipo | Criterio al azar | Por comprobar | Por comprobar | Pendiente |
 
 No marcar la lista de verificación como completada hasta realizar el ensayo. [Preparación individual de Juan](Sustentacion_individual_Juan.md).
+
+
+**Estado de integración:** Corte 02/12/2026, 22:21 COT: 6/6 HU aprobadas externamente e integradas; 33/33 criterios asociados, 20 completos propuestos y 13 parciales, 94 casos y scripts, 138 registros de datos, cero ejecuciones. Grupo 3 sin solicitudes/enlaces según el líder; registrar impedimento si persiste. Entrega 03/12/2026; confirmar hora de Classroom.

@@ -79,3 +79,8 @@ Se verificó que todos los archivos modificados por esos seis PR se sitúan dent
 
 ## Corte operativo 02/12/2026
 PR #26/#27 de documentación integrados. HU-007 y HU-008 tienen aprobación externa de su diseño; conservar sus commits aprobados. Las demás siguen en revisión/ajuste. A petición del líder, mantener los seis merges de HU pendientes y ejecutar el movimiento por módulo una vez integrados; no duplicar bancos. La comprobación de 21 archivos base por HU y 94 pares caso/script es estructural y no acredita ejecución. Ver [seguimiento](Seguimiento_EV05.md).
+
+
+## Autorización de cierre · 02/12/2026, 22:21 COT
+
+Los seis PR de autoría están integrados con aprobación de Grupo 1. El líder solicitó proceder con la organización final. Aplicar la convención propuesta de módulos 01 y 03 en la rama `chore/migrar-bancos-ev05`; verificar igualdad de inventario, enlaces y datos antes de solicitar revisión. No modificar criterios, oráculos ni estados de ejecución. La validación del instructor sobre los nombres de módulos permanece pendiente.

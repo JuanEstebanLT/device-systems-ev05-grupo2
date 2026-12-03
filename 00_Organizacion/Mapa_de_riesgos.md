@@ -19,3 +19,6 @@ Evaluación cualitativa propuesta: impacto y probabilidad B=1, M=2, A=3; priorid
 | RG-04 | Migración rompe enlaces o PR | Todas | A | M | Alta | Migración coordinada, conservar autoría, validar enlaces | Líder |
 
 Revisar en Daily y antes de cierre. No se han observado defectos del producto.
+
+
+**Corte final 02/12:** RG de revisión entrante mitigado: seis aprobaciones externas y merges. Permanece riesgo por revisión saliente (Grupo 3 sin solicitud/enlace), acceso del instructor y PA abiertas; registrar impedimento y no marcar revisión realizada. Migración y verificación de enlaces en cierre.
