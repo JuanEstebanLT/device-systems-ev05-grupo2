@@ -12,4 +12,4 @@ Fuente: ficha pp. 54–55, 5 CA; [issue #5](https://github.com/JuanEstebanLT/dev
 | Ajustes y trazabilidad | 1 h | Atender hallazgos y mantener enlaces |
 | Total inicial | 7 h | No incluye tiempo de revisión saliente ni eventos Scrum |
 
-Incertidumbre: CA-01/05: contrato e información incompleta. Estado al 02/12/2026: PR #15 publicado, aprobado internamente; revisión externa pendiente. Esfuerzo real invertido y restante: por confirmar con autor. Confirmación de capacidad y DoR: pendiente. La estimación retrospectivamente preparada no se presenta como acuerdo previo.
+Incertidumbre: CA-01/05: contrato e información incompleta. Estado al 02/12/2026: PR #15 aprobado externamente por Jhon Cardona e integrado en main. Esfuerzo real invertido y restante: por confirmar con autor. Confirmación de capacidad y DoR: pendiente. La estimación retrospectivamente preparada no se presenta como acuerdo previo.

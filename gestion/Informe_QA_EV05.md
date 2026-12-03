@@ -1,45 +1,41 @@
 # Informe transversal de calidad documental · EV05 · Equipo 2
 
-Corte 02/12/2026. Control de apoyo a #10 (responsable Manuela); preparado por líder con asistencia, pendiente de validación de la responsable. Fuente GA-220501096-05 EV05 pp. 19–22. No es informe de ejecución.
+Cierre de diseño y migración. Apoyo a issue #10; informe preliminar revisado por Manuela en [PR #28](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/28). El nuevo corte y la migración requieren revisión interna. No es informe de ejecución.
 
 | HU | Archivos base | Casos | Scripts | Registros CSV | CA completos propuestos | CA parciales |
 |---|---:|---:|---:|---:|---:|---:|
-| 007 | 21/21 | 13 | 13 | 31 | 6 | 1 |
-| 008 | 21/21 | 15 | 15 | 25 | 5 | 1 |
-| 025 | 21/21 | 25 | 25 | 25 | 1 | 4 |
-| 026 | 21/21 | 10 | 10 | 19 | 3 | 2 |
-| 027 | 21/21 | 14 | 14 | 21 | 5 | 0 |
-| 029 | 21/21 | 17 | 17 | 17 | 0 | 5 |
-| Total | 126/126 | 94 | 94 | 138 | 20 | 13 |
+| 007 | 21 | 13 | 13 | 31 | 6 | 1 |
+| 008 | 21 | 15 | 15 | 25 | 5 | 1 |
+| 025 | 21 | 25 | 25 | 25 | 1 | 4 |
+| 026 | 21 | 10 | 10 | 19 | 3 | 2 |
+| 027 | 21 | 14 | 14 | 21 | 5 | 0 |
+| 029 | 21 | 17 | 17 | 17 | 0 | 5 |
+| Total | 126 | 94 | 94 | 138 | 20 | 13 |
 
-Control estructural del corte: archivos base disponibles, correspondencia por identificador caso/script, 138 filas CSV con número de columnas correcto, matrices con 33 CA asociados, informes 4.2 sin resultados de ejecución. No equivale a inspección exhaustiva de todos los pasos ni identidad semántica de todos los CSV. Los 13 parciales conservan preguntas abiertas; no afirmar 100% de cobertura completa.
+## Evidencia del control
 
-| HU | PR | Banco vigente al corte | Revisor externo registrado | Estado |
-|---|---|---|---|---|
-| HU-007 | [#14](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/14) | [78c4831](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/tree/78c483179d6b4d581f980f7baff43079dd91d816/historias-de-usuario/HU-007) | @EmmanuelVilla12 | Aprobada externamente (v0.6); merge pendiente |
-| HU-008 | [#24](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/24) | [46df7cd](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/tree/46df7cd2ba85fffc2d59e20dd05896d18e597880/historias-de-usuario/HU-008) | @EmmanuelVilla12 | Aprobada externamente (v0.4); merge pendiente |
-| HU-025 | [#19](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/19) | [52c88ae](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/tree/52c88ae22238881009da451299be623fea419bdf/historias-de-usuario/HU-025) | @EmmanuelVilla12 | Cambios externos solicitados; Diego corrige |
-| HU-026 | [#15](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/15) | [27338da](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/tree/27338dade17cc0198bb60ecd3bfd365cd0bdb61e/historias-de-usuario/HU-026) | Grupo 1: por confirmar | Aprobada internamente v0.4; revisión externa pendiente |
-| HU-027 | [#25](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/25) | [759feaf](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/tree/759feaf31efe88b52cb5b954810bcc3929cd1360/historias-de-usuario/HU-027) | Grupo 1: por confirmar | Aprobada internamente v0.2; revisión externa pendiente |
-| HU-029 | [#20](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/20) | [c95725b](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/tree/c95725be5452060bf6f4ee37bf3ccb7265ddc2f6/historias-de-usuario/HU-029) | @emanuelcastanoespinoza-creator | Cambios externos solicitados; Diego corrige |
+- 316 archivos trasladados (126 base, 188 casos/scripts, dos anexos de contrato). Todos reutilizan los blobs previos; [commit de migración](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/27fdc62f0470b02abcbc0540490e9f341a22765e).
+- Verificación posterior al movimiento: seis CSV con SHA idéntico y 138 registros estructuralmente válidos, anchos 7/8/6/7/8/6 respectivamente.
+- 33/33 CA asociados; 60,61 % completos propuestos, 39,39 % parciales. Matriz general 33 filas y 19 columnas. No equivale a inspección exhaustiva de cada paso ni a ejecución.
+- 6/6 revisiones externas aprobadas, PR de autoría integrados; evidencias en 2.7, SHA y PR.
 
-## Hallazgos transversales y acciones
+| HU | Revisor externo | PR aprobado | Banco migrado |
+|---|---|---|---|
+| HU-007 | @EmmanuelVilla12 | [#14](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/14) | [Carpeta](../01_Acceso_y_sesion/Proceso_Pruebas_HU-007_Presentar_navegacion_segun_permisos/) |
+| HU-008 | @EmmanuelVilla12 | [#24](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/24) | [Carpeta](../01_Acceso_y_sesion/Proceso_Pruebas_HU-008_Controlar_el_acceso_a_pantallas/) |
+| HU-025 | @EmmanuelVilla12 | [#19](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/19) | [Carpeta](../03_Prestamos_y_experiencia/Proceso_Pruebas_HU-025_Mostrar_el_inicio_segun_el_perfil/) |
+| HU-026 | @jhoncardona-dev | [#15](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/15) | [Carpeta](../03_Prestamos_y_experiencia/Proceso_Pruebas_HU-026_Consultar_informacion_del_servicio/) |
+| HU-027 | @esneiderj159-ai | [#25](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/25) | [Carpeta](../03_Prestamos_y_experiencia/Proceso_Pruebas_HU-027_Conservar_los_filtros_en_la_direccion/) |
+| HU-029 | @emanuelcastanoespinoza-creator | [#20](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/20) | [Carpeta](../03_Prestamos_y_experiencia/Proceso_Pruebas_HU-029_Informar_el_estado_de_los_listados/) |
 
-| Hallazgo | Evidencia | Tratamiento |
-|---|---|---|
-| Oráculos observables y registro de ruta | #14, SCR-INT-NAV-009 | Corregido y aprobado por Emmanuel Villa |
-| Integridad de datos antes/después y sesión | #24, SCR-INT-ACC-011 | Corregido y aprobado por Emmanuel Villa |
-| Coherencia del fixture y separación de pruebas complementarias | #19 | Ajuste pendiente por autor; HU-021 exige marcado manual de vencimiento |
-| Reintento reproducible y contador observado | #20 | Ajuste pendiente por autor; revisión de Emanuel Castaño |
-| Versiones y enlaces de documentación común | #26/#27 | Integrados; corte actualizado en esta rama |
+## Hallazgos y seguimiento
 
-## Lista de cierre
+HU-007/008: oráculos, sesión y registros comparados; HU-025: vencimiento manual, prueba complementaria y fixture; HU-027: comentarios sobre líneas eliminadas resueltos; HU-029: reintento reproducible y parámetros; HU-026: observación no bloqueante de PA-02 sobre campo omitido. Las aprobaciones validan diseño, no ejecución ni aceptación del producto. Mantener preguntas y ambiente pendientes.
 
-- [x] Inventario estructural de bancos y CSV.
-- [x] Matrices y estados de diseño identificados.
-- [ ] Confirmar revisiones externas de las cuatro HU restantes y cambios de Diego.
-- [ ] Validación final de Manuela (#10) y cierre de 2.7 con referencias reales.
-- [ ] Integrar bancos aprobados y verificar enlaces finales/Project.
-- [ ] Grupo 3: revisar si llegan solicitudes y enlaces; si no, comunicar al instructor la falta de acceso/solicitud. No marcar realizado.
+- [x] Seis bancos integrados, aprobaciones externas verificadas.
+- [x] Inventario y migración preparados, CSV validados.
+- [ ] Revisión del PR de cierre, navegación final en main e issues/Project.
+- [ ] Grupo 3: pendiente de solicitudes/enlaces; comunicar al instructor si persiste.
+- [ ] Ensayo, Review, retrospectiva y acuerdos reales.
 
-Ver [índice](../documentacion/Indice_entrega_EV05.md) y [matriz general](../sprint-review/Matriz_general_de_trazabilidad.md).
+[Índice](../documentacion/Indice_entrega_EV05.md) · [Matriz](../sprint-review/Matriz_general_de_trazabilidad.md) · [Registro de migración](../00_Organizacion/Plan_de_migracion_HU.md).
