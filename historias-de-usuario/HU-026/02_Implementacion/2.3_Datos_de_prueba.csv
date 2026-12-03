@@ -1,2 +1,20 @@
-id_dato,caso,campo_1,campo_2,campo_3,campo_4,particion,resultado_esperado
-D-001,INT-SER-001,,,,,,
+﻿Dato,Caso,Perfil,Respuesta / condición,Pantalla,Partición,Resultado esperado
+D-001,INT-SER-001,U01,R-A,Computador,Respuesta completa,Estado disponible; versión 1.2.3-qa; cuatro límites L0; ID QA-RESP-A. En respuesta: versión y tiempo 42 ms (unidad de ejemplo).
+D-002,INT-SER-002,Visitante,R-A,Computador,Sin sesión,Bloque expandible; información pública completa sin autenticación.
+D-003A,INT-SER-003,Visitante,R-A + marcador interno QA-PASS-DEMO,Computador,Contraseña ficticia interna,Marcador ausente de respuesta pública y bloque.
+D-003B,INT-SER-003,U01,R-A + marcador interno QA-CONFIG-DEMO,Computador,Configuración ficticia interna,Marcador ausente de respuesta pública y bloque.
+D-004,INT-SER-004,U01,R-E,Computador,Fallo con respuesta,Aviso comprensible; ID QA-ERR-A; sin estado correcto inventado ni marcador interno QA-ERR-DEMO; metadatos de respuesta verificables.
+D-005A,INT-SER-005,Visitante,Sin respuesta,Computador,Fallo inicial,Se informa fallo; sin estado correcto ni ID inventado.
+D-005B,INT-SER-005,U01,R-A seguido de ausencia de respuesta,Computador,Fallo tras éxito,Se informa fallo actual; no presenta estado anterior como actual correcto; no inventa ID.
+D-006A,INT-SER-006,U01,R-A / ingreso 5 por minuto,Computador,Límite oficial,Ingreso: 5 solicitudes/minuto.
+D-006B,INT-SER-006,U01,R-A / registro 3 por minuto,Computador,Límite oficial,Registro: 3 solicitudes/minuto.
+D-006C,INT-SER-006,U01,R-A / usuarios 30 por minuto,Computador,Límite oficial,Consulta de usuarios: 30 solicitudes/minuto.
+D-006D,INT-SER-006,U01,R-A / préstamos 10 por minuto,Computador,Límite oficial,Creación de préstamos: 10 solicitudes/minuto.
+D-007,INT-SER-007,U01,"R-A y R-B, en ese orden",Computador,Dos respuestas distintas,"Primera consulta QA-RESP-A, segunda QA-RESP-B; versión y tiempo de cada respuesta verificables; sin mezcla de identificadores."
+D-008A,INT-SER-008,Visitante,R-A,1366×768 CSS px,Computador propuesto,Bloque expandible y cuatro datos legibles sin pérdida.
+D-008B,INT-SER-008,Visitante,R-A,390×844 CSS px,Móvil propuesto,Bloque expandible y cuatro datos legibles sin pérdida.
+D-009,INT-SER-009,U01,R-A / P0,Computador,Consulta de solo lectura,"Registros U01, EQ01 y PR01 conservan los valores de P0; no se confunden logs de diagnóstico con datos de negocio."
+D-010A,INT-SER-010,U01,R-A sin estado,Computador,Campo omitido,No inventa estado correcto ni anuncia información completa.
+D-010B,INT-SER-010,U01,R-A sin versión,Computador,Campo omitido,No inventa versión ni anuncia información completa.
+D-010C,INT-SER-010,U01,R-A sin límites,Computador,Campo omitido,No inventa límites ni anuncia información completa.
+D-010D,INT-SER-010,U01,R-A sin identificador,Computador,Campo omitido,No inventa identificador ni anuncia información completa.
