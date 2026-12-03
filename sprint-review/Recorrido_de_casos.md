@@ -7,7 +7,7 @@
 
 [Tablero #8](https://github.com/users/JuanEstebanLT/projects/8) → [issue #3](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/3) → [ficha HU-007](../01_Acceso_y_sesion/Proceso_Pruebas_HU-007_Presentar_navegacion_segun_permisos/README.md) → [criterios](../01_Acceso_y_sesion/Proceso_Pruebas_HU-007_Presentar_navegacion_segun_permisos/01_Preparacion/1.2_Criterios_de_aceptacion.md) → [matriz](../01_Acceso_y_sesion/Proceso_Pruebas_HU-007_Presentar_navegacion_segun_permisos/02_Implementacion/2.2_Matriz_de_trazabilidad.md) → caso → script → resultado esperado.
 
-Los enlaces de diseño apuntan al commit corregido del PR #14. Actualizar al commit definitivo si hay cambios posteriores; no confundir la versión corregida con una aprobada. La matriz general provisional está en [PR #17](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/17).
+Los enlaces relativos apuntan a los bancos migrados en main tras [PR #29](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/29); la versión v0.6 de HU-007 fue aprobada externamente. Consultar [matriz general vigente](Matriz_general_de_trazabilidad.md).
 
 ## Caso habitual · INT-NAV-002
 
