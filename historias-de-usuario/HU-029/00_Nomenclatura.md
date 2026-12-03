@@ -44,7 +44,7 @@ Cada código identifica un solo artefacto y permite seguir la cadena **historia 
 | Módulo (`MOD`) | INT — Permisos, navegación y estados de interfaz (propuesto) |
 | Funcionalidad (`FUN`) | LIS — Informar el estado de los listados (propuesto) |
 | Prefijo resultante | `INT-LIS` |
-| ¿Se verificó que la combinación no existe? | ☐ Sí |
+| Verificación | INT-LIS asignado en guía individual; compatibilidad del módulo pendiente de confirmar. |
 
 ## 5. Estados
 
