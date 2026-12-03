@@ -11,7 +11,7 @@ Banco de diseño de pruebas basado en HU-007, RF-007 y RN-007. No corresponde a 
 | Responsable de elaboración | Juan Esteban Lezcano Tejada |
 | Revisor previsto | Manuela Córdoba Robledo |
 | Última actualización documental | 02/12/2026 |
-| Estado del artefacto | Borrador; v0.5 aprobada internamente; v0.6 con ajustes comunicados para revisión cruzada, confirmaciones pendientes |
+| Estado del artefacto | Diseño aprobado por Grupo 1 e integrado en main; ejecución pendiente |
 | Estado de ejecución | No ejecutado |
 | Issue | [#3](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/3) |
 
@@ -64,3 +64,11 @@ Caso habitual: [INT-NAV-002](02_Implementacion/2.4_Casos_de_prueba/INT-NAV-002.m
 Borrador → Revisado (tras 2.7) → Aprobado (aceptación del PO) → Obsoleto (si cambia la historia).
 
 Fuentes de trabajo: *Historias de usuario de Device Systems*, pp. 14–15, 16–17 y 36–37; *Cómo presentar al cliente el diseño de pruebas*, guía de Sprint Review; plantilla del instructor adaptada al grupo.
+
+## Cierre documental · 02/12/2026 (Colombia)
+
+- Revisión interna registrada: Manuela, v0.5, 30/11; aprobación histórica, reemplazada por el commit con ajuste externo.
+- Revisión externa del Grupo 1: Emmanuel Villa Valencia (@EmmanuelVilla12), 02/12/2026 17:38 COT, **APROBADA**, sobre [`78c4831`](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/78c483179d6b4d581f980f7baff43079dd91d816). Ver [conversación y aprobación del PR #14](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/14).
+- Hallazgos y confirmación: Rechazo observable, dirección registrada y restauración de E00 confirmados. 6/7 completos propuestos; 1 parcial.
+- Integración: [merge `d086831`](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/d08683128ad65aae420f61372f54ba56d8f859eb) en `main`. Las secciones anteriores conservan el historial del diseño y de las observaciones; este cierre actualiza sus estados.
+- Alcance: aprobación del diseño documental, no aceptación del producto. Ninguna prueba ejecutada; PA y condiciones de ambiente siguen abiertas según los artefactos del banco.

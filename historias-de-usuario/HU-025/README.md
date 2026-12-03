@@ -11,9 +11,9 @@
 | Versión del banco | 1.0 (borrador completo, pendiente de revisión) |
 | Versión del producto | Pendiente de identificar antes de ejecución |
 | Responsable de elaboración | Diego Bermúdez (previsto) |
-| Responsable de revisión | Juan Esteban Lezcano Tejada (previsto; pendiente) |
+| Responsable de revisión | Juan y Manuela confirmaron el ajuste CSV 52c88ae; aprobaciones históricas antes del cambio externo. |
 | Última actualización | 29/11/2026 |
-| Estado del artefacto | Borrador; correcciones internas aplicadas, confirmación por pares pendiente |
+| Estado del artefacto | Diseño aprobado por Grupo 1 e integrado en main; ejecución pendiente |
 | Estado de ejecución | No ejecutado (25 casos) |
 
 **Issue:** [#7](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/7) · [PR #19](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/19) · [Matriz de trazabilidad](02_Implementacion/2.2_Matriz_de_trazabilidad.md) · **Criterios oficiales:** 5.
@@ -68,3 +68,11 @@ Borrador → Revisado (tras 2.7) → Aprobado (aceptado por el PO) → Obsoleto 
 - 25 casos, 25 scripts; 0 ejecutados. No hay evidencia ni defectos observados por ejecución.
 - Fixture con categorías oficiales de HU-015 p. 32 y datos simbólicos ficticios; no contiene series/credenciales reales.
 - Estado de correcciones del control interno: [2.7 Revisión por pares](02_Implementacion/2.7_Revision_por_pares.md).
+
+## Cierre documental · 02/12/2026 (Colombia)
+
+- Revisión interna registrada: Juan y Manuela confirmaron el ajuste CSV 52c88ae; aprobaciones históricas antes del cambio externo.
+- Revisión externa del Grupo 1: Emmanuel Villa Valencia (@EmmanuelVilla12), 02/12/2026 21:56 COT, **APROBADA**, sobre [`aa209d9`](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/aa209d99b5d4966d8fbe00c357888e155493c026). Ver [conversación y aprobación del PR #19](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/19).
+- Hallazgos y confirmación: Vencimiento manual L-003, INT-INI-025 complementario, L-004 del Usuario A e instantáneas de 015 confirmados. 1/5 completos propuestos; 4 parciales.
+- Integración: [merge `c88986b`](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/c88986bba1cb02f9cb0958fe0c8596be27cde105) en `main`. Las secciones anteriores conservan el historial del diseño y de las observaciones; este cierre actualiza sus estados.
+- Alcance: aprobación del diseño documental, no aceptación del producto. Ninguna prueba ejecutada; PA y condiciones de ambiente siguen abiertas según los artefactos del banco.

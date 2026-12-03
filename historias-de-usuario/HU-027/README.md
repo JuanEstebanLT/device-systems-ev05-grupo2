@@ -12,10 +12,10 @@
 | Versión del banco | 0.2 (borrador para revisión) |
 | Versión del producto | Por confirmar con el ambiente de QA |
 | Responsable de elaboración | Manuela Córdoba Robledo (@robledocordoba123-cmyk) |
-| Revisión interna | Juan Esteban Lezcano (@JuanEstebanLT) · pendiente |
-| Revisión externa | Persona designada por el Grupo 1 · pendiente |
+| Revisión interna | Juan aprobó v0.2, 30/11, control asistido. |
+| Revisión externa | Esneider (@esneiderj159-ai) · aprobada |
 | Última actualización | 30/11/2026 |
-| Estado del artefacto | Borrador |
+| Estado del artefacto | Diseño aprobado por Grupo 1 e integrado en main; ejecución pendiente |
 | Estado de ejecución | No ejecutado |
 
 **Issue:** [#6](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/6) · **Fuente:** ficha HU-027, pp. 56–57 del documento *Historias de Usuario Device Systems* · **Criterios oficiales:** 5.
@@ -59,3 +59,11 @@ HU-027/
 ## Estado de los artefactos
 
 Borrador → Revisado (tras 2.7 y la revisión del Grupo 1) → Aprobado (aceptado por el PO) → Obsoleto (si la historia cambia).
+
+## Cierre documental · 02/12/2026 (Colombia)
+
+- Revisión interna registrada: Juan aprobó v0.2, 30/11, control asistido.
+- Revisión externa del Grupo 1: Esneider (@esneiderj159-ai), 02/12/2026 20:38 COT, **APROBADA**, sobre [`759feaf`](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/759feaf31efe88b52cb5b954810bcc3929cd1360). Ver [conversación y aprobación del PR #25](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/25).
+- Hallazgos y confirmación: Observaciones sobre plantilla correspondían a líneas eliminadas; ambas conversaciones resueltas sin cambiar banco. 5/5 completos propuestos.
+- Integración: [merge `82cf1f2`](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/82cf1f2a15f4c552be6740ded8f253d545f18a08) en `main`. Las secciones anteriores conservan el historial del diseño y de las observaciones; este cierre actualiza sus estados.
+- Alcance: aprobación del diseño documental, no aceptación del producto. Ninguna prueba ejecutada; PA y condiciones de ambiente siguen abiertas según los artefactos del banco.

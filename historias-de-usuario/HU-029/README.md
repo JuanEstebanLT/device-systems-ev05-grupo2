@@ -11,9 +11,9 @@
 | Versión del banco | 1.0 (diseño parcial; pendiente revisión) |
 | Versión del producto | Pendiente de identificar antes de ejecución |
 | Responsable de elaboración | Diego Bermúdez (previsto) |
-| Responsable de revisión | Manuela Córdoba Robledo (previsto; pendiente) |
+| Responsable de revisión | Manuela aprobó 3c2f8d9, 02/12 20:43 COT. |
 | Última actualización | 28/11/2026 |
-| Estado del artefacto | Borrador |
+| Estado del artefacto | Diseño aprobado por Grupo 1 e integrado en main; ejecución pendiente |
 | Estado de ejecución | 17 casos No ejecutado; cobertura parcial sujeta a PA-01..PA-04 |
 
 **Issue:** [#8](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/8) · **Criterios oficiales:** 5.
@@ -60,3 +60,11 @@ HU-029/
 ## Estado de los artefactos
 
 Borrador → Revisado (tras 2.7) → Aprobado (aceptado por el PO) → Obsoleto (si la historia cambia).
+
+## Cierre documental · 02/12/2026 (Colombia)
+
+- Revisión interna registrada: Manuela aprobó 3c2f8d9, 02/12 20:43 COT.
+- Revisión externa del Grupo 1: Emanuel Castaño Espinosa (@emanuelcastanoespinoza-creator), 02/12/2026 22:06 COT, **APROBADA**, sobre [`3c2f8d9`](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/3c2f8d958c83a1716aeedf168e4c3121d3d6cdf1). Ver [conversación y aprobación del PR #20](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/20).
+- Hallazgos y confirmación: Error inicial, contador observado una vez, parámetros y respuesta REG-101 confirmados; instrumento pendiente. 0/5 completos propuestos, 5 parciales.
+- Integración: [merge `5e806b7`](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/5e806b71cec7572af15c86a25d81b2c1a9d55347) en `main`. Las secciones anteriores conservan el historial del diseño y de las observaciones; este cierre actualiza sus estados.
+- Alcance: aprobación del diseño documental, no aceptación del producto. Ninguna prueba ejecutada; PA y condiciones de ambiente siguen abiertas según los artefactos del banco.

@@ -11,7 +11,7 @@ Banco de diseño de pruebas basado en HU-026 y RF-026. No corresponde a resultad
 | Responsable de elaboración | Juan Esteban Lezcano Tejada |
 | Revisor previsto | Diego Bermúdez |
 | Última actualización documental | 28/11/2026 |
-| Estado del artefacto | Aprobación interna histórica sobre f7e5107; v0.4 pendiente de confirmación interna y revisión cruzada |
+| Estado del artefacto | Diseño aprobado por Grupo 1 e integrado en main; ejecución pendiente |
 | Estado de ejecución | No ejecutado |
 | Issue | [#5](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/5) |
 
@@ -64,3 +64,11 @@ Caso habitual: [INT-SER-001](02_Implementacion/2.4_Casos_de_prueba/INT-SER-001.m
 Borrador → Revisado (tras 2.7) → Aprobado (aceptación del PO) → Obsoleto (si cambia la historia).
 
 Fuentes de trabajo: *Historias de usuario de Device Systems*, pp. 54–55 y 58–59; guía de Sprint Review del diseño de pruebas; plantilla del instructor adaptada al equipo.
+
+## Cierre documental · 02/12/2026 (Colombia)
+
+- Revisión interna registrada: Diego aprobó v0.4, 01/12.
+- Revisión externa del Grupo 1: Jhon Cardona (@jhoncardona-dev), 02/12/2026 22:17 COT, **APROBADA**, sobre [`27338da`](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/27338dade17cc0198bb60ecd3bfd365cd0bdb61e). Ver [conversación y aprobación del PR #15](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/15).
+- Hallazgos y confirmación: Aprobación documental; CA-01/05 parciales. Observación no bloqueante: PA-02, precisar salida observable por campo omitido en INT-SER-010/SCR-INT-SER-010 cuando PO responda. 3/5 completos propuestos.
+- Integración: [merge `446f810`](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/446f81050decc0a96c2dd446f7a1c9bbdfc48cb9) en `main`. Las secciones anteriores conservan el historial del diseño y de las observaciones; este cierre actualiza sus estados.
+- Alcance: aprobación del diseño documental, no aceptación del producto. Ninguna prueba ejecutada; PA y condiciones de ambiente siguen abiertas según los artefactos del banco.

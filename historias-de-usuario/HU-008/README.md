@@ -12,10 +12,10 @@
 | Versión del banco | 0.4 (borrador para revisión) |
 | Versión del producto | Por confirmar con el ambiente de QA (PA-01) |
 | Responsable de elaboración | Manuela Córdoba Robledo (@robledocordoba123-cmyk) |
-| Revisión interna | Diego Bermúdez (@diegobermudez098-can) · pendiente |
-| Revisión externa | Persona designada por el Grupo 1 · pendiente |
+| Revisión interna | Diego v0.3, 01/12; aprobación histórica, reemplazada por el commit con ajuste externo. |
+| Revisión externa | Emmanuel Villa Valencia (@EmmanuelVilla12) · aprobada |
 | Última actualización | 30/11/2026 |
-| Estado del artefacto | Borrador |
+| Estado del artefacto | Diseño aprobado por Grupo 1 e integrado en main; ejecución pendiente |
 | Estado de ejecución | No ejecutado |
 
 **Issue:** [#4](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/4) · **Fuente:** ficha HU-008, pp. 16–17 del documento *Historias de Usuario Device Systems* · **Criterios oficiales:** 6.
@@ -58,3 +58,11 @@ HU-008/
 ## Estado de los artefactos
 
 Borrador → Revisado (tras 2.7 y la revisión del Grupo 1) → Aprobado (aceptado por el PO) → Obsoleto (si la historia cambia).
+
+## Cierre documental · 02/12/2026 (Colombia)
+
+- Revisión interna registrada: Diego v0.3, 01/12; aprobación histórica, reemplazada por el commit con ajuste externo.
+- Revisión externa del Grupo 1: Emmanuel Villa Valencia (@EmmanuelVilla12), 02/12/2026 17:28 COT, **APROBADA**, sobre [`46df7cd`](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/46df7cd2ba85fffc2d59e20dd05896d18e597880). Ver [conversación y aprobación del PR #24](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/24).
+- Hallazgos y confirmación: Comparación autorizada E00/P01 antes y después, sesión U01 observable, D-011A/B alineados. 5/6 completos propuestos; 1 parcial.
+- Integración: [merge `ed03d8d`](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/ed03d8ddd160d5e395c7e3412cf029a8b36d832e) en `main`. Las secciones anteriores conservan el historial del diseño y de las observaciones; este cierre actualiza sus estados.
+- Alcance: aprobación del diseño documental, no aceptación del producto. Ninguna prueba ejecutada; PA y condiciones de ambiente siguen abiertas según los artefactos del banco.
