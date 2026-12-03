@@ -36,6 +36,10 @@
 - Manuela: autora [#24](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/24), [#25](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/25); revisora [#14](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/14), [#19](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/19), [#20](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/20), [#28](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/28).
 - Diego: autor [#19](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/19), [#20](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/20); revisor [#15](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/15), [#24](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/24).
 
+## Material de sustentación
+
+[Presentación PowerPoint](../sprint-review/EV05_Equipo2_Sprint_Review.pptx) · [Guion Word](../sprint-review/EV05_Equipo2_Guion_Sprint_Review.docx) · [Distribución por diapositiva](../sprint-review/Distribucion_presentacion_EV05.md). Material preparado para revisión; no acredita una sesión realizada.
+
 ## Cierre de entrega
 
 - [x] Seis bancos y aprobaciones externas integrados.
