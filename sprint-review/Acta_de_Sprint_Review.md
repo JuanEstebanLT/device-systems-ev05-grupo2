@@ -10,7 +10,7 @@
 | Equipo | Juan Esteban Lezcano Tejada, Manuela Córdoba Robledo y Diego Bermúdez; asistencia individual no verificada por separado |
 | Registro | Reporte del líder |
 | Alcance | Diseño de pruebas de permisos, navegación y estados de interfaz |
-| Material presentado | EV05_Equipo2_Sprint_Review_v4(1).pptx, 14 diapositivas; copia final pendiente de incorporación al repositorio |
+| Material presentado | [EV05_Equipo2_Sprint_Review.pptx](EV05_Equipo2_Sprint_Review.pptx), 14 diapositivas; copia final incorporada al PR #32 y cotejada con el archivo entregado por el líder |
 | Diseño presentado | HU-007, HU-008, HU-025, HU-026, HU-027, HU-029; recorrido técnico de HU-007 (CA-02 y CA-06) |
 | Cobertura de diseño | 33 CA asociados, 20 completos propuestos y 13 parciales; 94 casos, 94 scripts y 138 registros ficticios. Cero ejecuciones. |
 | Gestión | 12/13 issues cerrados al momento de la presentación; 6/6 revisiones externas emitidas al Grupo 3. |
@@ -37,7 +37,8 @@ Pendiente de confirmación del equipo. Registrar la mejora real acordada, respon
 - [x] Sprint Review realizada, según reporte del líder.
 - [x] Retroalimentación del instructor registrada según el reporte del líder.
 - [x] Entrega de la presentación final en Classroom confirmada por el líder el 03/12/2026 (sin hora exacta ni comprobante aportado).
-- [ ] Incorporar presentación final de 14 diapositivas al repositorio y revisar el PR.
+- [x] Incorporar presentación final de 14 diapositivas al PR #32; coincidencia de contenido verificada.
+- [ ] Revisar e integrar PR #32.
 - [ ] Registrar retrospectiva interna y su acuerdo real.
 
 [Issue #12](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/12) · [Índice](../documentacion/Indice_entrega_EV05.md) · [Recorrido](Recorrido_de_casos.md).
