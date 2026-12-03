@@ -12,4 +12,4 @@ Fuente: ficha pp. 56–57, 5 CA; [issue #6](https://github.com/JuanEstebanLT/dev
 | Ajustes y trazabilidad | 1 h | Atender hallazgos y mantener enlaces |
 | Total inicial | 7.5 h | No incluye tiempo de revisión saliente ni eventos Scrum |
 
-Incertidumbre: Parámetros URL y datos a delimitar por autora. Estado al 02/12/2026: PR #25 publicado, aprobado internamente; revisión externa pendiente. Esfuerzo real invertido y restante: por confirmar con autor. Confirmación de capacidad y DoR: pendiente. La estimación retrospectivamente preparada no se presenta como acuerdo previo.
+Incertidumbre: Parámetros URL y datos a delimitar por autora. Estado al 02/12/2026: PR #25 aprobado externamente por Esneider e integrado en main. Esfuerzo real invertido y restante: por confirmar con autor. Confirmación de capacidad y DoR: pendiente. La estimación retrospectivamente preparada no se presenta como acuerdo previo.

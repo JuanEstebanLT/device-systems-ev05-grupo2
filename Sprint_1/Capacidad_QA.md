@@ -26,3 +26,6 @@ El 30/11/2026 el líder informó que Manuela y Diego tienen toda la disponibilid
 
 
 **02/12/2026:** el líder confirma entrega el 03/12. Se prioriza completar ajustes, revisión y consolidación; no se dispone de horas netas cuantificadas. Grupo 3 sin solicitudes/enlaces recibidos; mantener pendiente y comunicar impedimento si persiste.
+
+
+**Cierre documental:** 48,5 h estimadas inicialmente, no horas reales. Las seis HU se aprobaron e integraron; la capacidad cuantitativa no está acreditada. No se inventa tiempo invertido ni reservas de Sprint. Mantener el impedimento del Grupo 3 según último reporte del líder.
