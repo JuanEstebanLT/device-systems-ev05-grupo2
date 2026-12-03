@@ -22,7 +22,7 @@ El líder informó que el instructor manifestó que la presentación estaba bien
 | ID | HU / criterio | Observación del instructor | Clasificación | Decisión / seguimiento | Responsable | Fecha acordada | Evidencia |
 |---|---|---|---|---|---|---|---|
 | SR-A01 | Diseño presentado | Valoración favorable; sin observaciones reportadas | Retroalimentación general | No se solicitan cambios al diseño durante la sesión, según reporte del líder | — | — | [Issue #12](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/12) |
-| SR-A02 | Entregable | Subir las diapositivas utilizadas a la actividad Sprint Review | Entrega documental | Adjuntar versión final de 14 diapositivas y confirmar entrega | Líder (responsable de entrega) | No informada en la sesión | Classroom: comprobante pendiente |
+| SR-A02 | Entregable | Subir las diapositivas utilizadas a la actividad Sprint Review | Entrega documental | Adjuntar versión final de 14 diapositivas y confirmar entrega | Líder (responsable de entrega) | No informada en la sesión | Classroom: entrega confirmada por el líder el 03/12/2026; comprobante no aportado |
 
 ## Seguimiento de cambios
 
@@ -36,7 +36,7 @@ Pendiente de confirmación del equipo. Registrar la mejora real acordada, respon
 
 - [x] Sprint Review realizada, según reporte del líder.
 - [x] Retroalimentación del instructor registrada según el reporte del líder.
-- [ ] Confirmar entrega de la presentación final en Classroom.
+- [x] Entrega de la presentación final en Classroom confirmada por el líder el 03/12/2026 (sin hora exacta ni comprobante aportado).
 - [ ] Incorporar presentación final de 14 diapositivas al repositorio y revisar el PR.
 - [ ] Registrar retrospectiva interna y su acuerdo real.
 
