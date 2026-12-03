@@ -1,6 +1,8 @@
 # Lista de verificación previa a la Sprint Review
 
-**Estado:** pendiente de ensayo y validación conjunta. No marcar actividades sin evidencia.
+**Estado:** lista histórica de preparación. Las casillas sin marcar no certifican actividades no verificadas.
+
+Cierre al 03/12/2026: 13/13 issues cerrados como completados y Project #8 en Hecho (captura del líder). Sprint Review realizada con valoración favorable sin observaciones; entrega final en Classroom confirmada por el líder. [PR #32](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/32) aprobado por Manuela e integrado en main ([a9d1645](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/a9d16452350b13ec5d04c4b047317486c7d7db92)). No se acredita ejecución de pruebas, respuesta a las preguntas abiertas, acceso efectivo desde la cuenta del instructor ni calificación.
 
 ## Alcance y cobertura
 
@@ -46,7 +48,7 @@
 Fuente: guía del instructor *Sprint Review Cliente: Diseño de Pruebas*; [issue #12](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/12). La comprobación documental inicial no equivale a un ensayo realizado.
 
 
-Control documental de cierre: seis aprobaciones externas y merges confirmados. El ensayo, las respuestas al cliente y el acceso del instructor aún requieren comprobación real.
+Control documental de cierre: seis aprobaciones externas y merges confirmados. El acta y la retrospectiva fueron integradas en PR #32; el ensayo colectivo y el acceso efectivo del instructor siguen sin acreditación independiente.
 
 
-- [x] Confirmación estructural: 316 archivos migrados, seis CSV sin cambio de SHA, 138 registros válidos. Pendiente revisión del PR de cierre y validación del acceso del instructor.
+- [x] Confirmación estructural: 316 archivos migrados, seis CSV sin cambio de SHA, 138 registros válidos. PR #32 aprobado e integrado; acceso efectivo del instructor pendiente de comprobación.
