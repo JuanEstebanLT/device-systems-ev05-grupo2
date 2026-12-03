@@ -25,5 +25,6 @@ Corte 02/12/2026, 22:21 COT: 6/6 HU aprobadas externamente e integradas; 33/33 c
 ## Material de sustentación · issue #12
 
 - [Distribución por diapositiva y guion de apoyo](Distribucion_presentacion_EV05.md), duración base 15 minutos.
-- Archivos editables previstos: `Presentacion_EV05_Equipo2.pptx` y `Guion_Exposicion_EV05_Equipo2.docx`; incorporar al PR antes de aprobar el material. No se enlazan hasta que estén publicados.
+- [Presentación PowerPoint](EV05_Equipo2_Sprint_Review.pptx): 12 diapositivas con notas del expositor.
+- [Guion de exposición Word](EV05_Equipo2_Guion_Sprint_Review.docx): reparto y texto por integrante. Ambos archivos están incorporados al PR #30; su revisión formal sigue pendiente.
 - PR #29 integrado; tablero sincronizado con nueve issues cerrados. El #12 permanece en curso; #21–23 aplazados sin exoneración del instructor. No registrar ensayo, acta ni retrospectiva como realizados hasta contar con evidencia real.
