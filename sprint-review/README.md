@@ -21,3 +21,9 @@ Corte 02/12/2026, 22:21 COT: 6/6 HU aprobadas externamente e integradas; 33/33 c
 
 
 [Registro de migración](../00_Organizacion/Plan_de_migracion_HU.md): seis bancos organizados en módulos 01/03. La preparación del Sprint Review no constituye la sesión ni el registro de acuerdos reales.
+
+## Material de sustentación · issue #12
+
+- [Distribución por diapositiva y guion de apoyo](Distribucion_presentacion_EV05.md), duración base 15 minutos.
+- Archivos editables previstos: `Presentacion_EV05_Equipo2.pptx` y `Guion_Exposicion_EV05_Equipo2.docx`; incorporar al PR antes de aprobar el material. No se enlazan hasta que estén publicados.
+- PR #29 integrado; tablero sincronizado con nueve issues cerrados. El #12 permanece en curso; #21–23 aplazados sin exoneración del instructor. No registrar ensayo, acta ni retrospectiva como realizados hasta contar con evidencia real.
