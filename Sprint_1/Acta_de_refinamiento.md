@@ -1,10 +1,10 @@
 # Acta de refinamiento · Sprint 1
 
-Estado: registro preparatorio, no reunión acreditada. Fuente: GA-220501096-05, EV05, pp. 17–23; Historias de usuario de Device Systems. Corte 30/11/2026 (Colombia).
+Estado: registro preparatorio, no reunión acreditada. Fuente: GA-220501096-05, EV05, pp. 17–23; Historias de usuario de Device Systems. Corte 02/12/2026 (Colombia).
 
 ## Hechos verificables
 
-Alcance de seis HU confirmado por guía p. 18 y asignaciones GitHub; seis PR de autoría publicados (#14, #15, #19, #20, #24, #25). PR de organización #16 aprobado e integrado. Matriz #17 v0.3 y guion #18 v0.3 aprobados internamente e integrados como documentación preparatoria. HU-027 v0.2 aprobada internamente; revisión externa pendiente. Las revisiones internas y externas no han concluido. Grupo 1 revisa Grupo 2, Grupo 2 revisa Grupo 3. Fecha reportada por Manuela en PR #16: diseño 02/12/2026 23:59 y Review 03/12/2026 14:30; cotejar Classroom. PDF Review especifica 15 min; Manuela reporta 20 min en Classroom, confirmar.
+Alcance de seis HU confirmado por guía p. 18 y asignaciones GitHub; seis PR de autoría publicados (#14, #15, #19, #20, #24, #25). PR #16, #17, #18, #26 y #27 integrados. Seis bancos publicados, 33 CA asociados, 94 casos/scripts. HU-007 y HU-008 aprobadas externamente; demás en revisión/ajuste. Grupo 1 revisa Grupo 2 y Grupo 2 revisa Grupo 3; este último no ha remitido solicitudes/enlaces según líder. Entrega 03/12/2026 según actualización comunicada por líder el 02/12; hora y agenda de Review por verificar. PDF Review indica 15 min; confirmar extensión en Classroom.
 
 ## Preguntas al PO
 

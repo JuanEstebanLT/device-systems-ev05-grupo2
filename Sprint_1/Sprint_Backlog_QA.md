@@ -31,6 +31,16 @@ Total estimado inicial 48.5 h. El tablero contiene las asignaciones del curso; e
 Esfuerzo transversal y revisión saliente por estimar, sin sumar horas ficticias. Los 13 issues están en el Project; no constituyen compromiso de Sprint aprobado.
 
 
-## Seguimiento 30/11/2026
 
-Seis HU publicadas; Project verificado por líder: #4, #6 y #11 en En revision; #12 En curso. PR #17 y #18 integrados como preparación documental; #11 sigue abierto por sincronización del corte y #12 por ensayo/sesión/acuerdos reales. #1: PR #16 integrado, pero issue abierto por seguimiento de estructura y accesos, no marcar Hecho. #10 y #21–23 pendientes. El líder verificó los 13 issues: 4 Pendiente, 0 Listo, 1 En curso, 8 En revision, 0 Hecho. El líder confirma disponibilidad completa de Manuela y Diego el 30/11; se continúa con las seis HU y sus revisiones. La cuantificación de capacidad y el compromiso formal siguen sin evidencia.
+## Seguimiento 02/12/2026
+
+| HU | PR | Banco vigente al corte | Revisor externo registrado | Estado |
+|---|---|---|---|---|
+| HU-007 | [#14](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/14) | [78c4831](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/tree/78c483179d6b4d581f980f7baff43079dd91d816/historias-de-usuario/HU-007) | @EmmanuelVilla12 | Aprobada externamente (v0.6); merge pendiente |
+| HU-008 | [#24](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/24) | [46df7cd](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/tree/46df7cd2ba85fffc2d59e20dd05896d18e597880/historias-de-usuario/HU-008) | @EmmanuelVilla12 | Aprobada externamente (v0.4); merge pendiente |
+| HU-025 | [#19](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/19) | [52c88ae](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/tree/52c88ae22238881009da451299be623fea419bdf/historias-de-usuario/HU-025) | @EmmanuelVilla12 | Cambios externos solicitados; Diego corrige |
+| HU-026 | [#15](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/15) | [27338da](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/tree/27338dade17cc0198bb60ecd3bfd365cd0bdb61e/historias-de-usuario/HU-026) | Grupo 1: por confirmar | Aprobada internamente v0.4; revisión externa pendiente |
+| HU-027 | [#25](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/25) | [759feaf](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/tree/759feaf31efe88b52cb5b954810bcc3929cd1360/historias-de-usuario/HU-027) | Grupo 1: por confirmar | Aprobada internamente v0.2; revisión externa pendiente |
+| HU-029 | [#20](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/20) | [c95725b](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/tree/c95725be5452060bf6f4ee37bf3ccb7265ddc2f6/historias-de-usuario/HU-029) | @emanuelcastanoespinoza-creator | Cambios externos solicitados; Diego corrige |
+
+#10: informe transversal preparado para validación de Manuela. #11: matriz e índice consolidados al corte; #12: ensayo y sesión pendientes. #21–23: bloqueo por solicitudes/enlaces no recibidos del Grupo 3; informar al instructor si persiste. #1: documentación integrada, estructura final y permisos pendientes. No afirmar estados actuales del Project sin verificación. Entrega 03/12 según líder; no se inventa capacidad ni acuerdos.

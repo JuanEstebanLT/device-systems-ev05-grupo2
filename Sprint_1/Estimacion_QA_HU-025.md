@@ -12,4 +12,4 @@ Fuente: ficha pp. 52–53, 5 CA; [issue #7](https://github.com/JuanEstebanLT/dev
 | Ajustes y trazabilidad | 1 h | Atender hallazgos y mantener enlaces |
 | Total inicial | 10 h | No incluye tiempo de revisión saliente ni eventos Scrum |
 
-Incertidumbre: Validar cifras, fechas, alcance de últimos préstamos y oráculos. Estado PR #19 publicado. Esfuerzo real invertido y restante: por confirmar con autor. Confirmación de capacidad y DoR: pendiente. La estimación retrospectivamente preparada no se presenta como acuerdo previo.
+Incertidumbre: Validar cifras, fechas, alcance de últimos préstamos y oráculos. Estado al 02/12/2026: PR #19 publicado; cambios externos solicitados. Esfuerzo real invertido y restante: por confirmar con autor. Confirmación de capacidad y DoR: pendiente. La estimación retrospectivamente preparada no se presenta como acuerdo previo.

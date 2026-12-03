@@ -4,7 +4,7 @@
 
 | Campo | Registro |
 |---|---|
-| Fecha y hora reales | Pendiente (03/12/2026, 14:30 como límite reportado en Classroom; cotejar) |
+| Fecha y hora reales | Pendiente (03/12/2026 según fecha de entrega comunicada por líder; confirmar hora de sesión y límite en Classroom) |
 | Lugar o medio | Pendiente |
 | Cliente / representante | Pendiente |
 | Integrantes asistentes | Pendiente de confirmar |

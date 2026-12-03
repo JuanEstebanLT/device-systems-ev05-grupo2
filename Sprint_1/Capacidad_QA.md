@@ -23,3 +23,6 @@ Fuente: guía EV05 p. 20; duración académica de 6 h no equivale a capacidad in
 | Diego | Disponibilidad completa reportada por líder; horas no cuantificadas | No cuantificados | No cuantificada | No cuantificado | Continuar actividades |
 
 El 30/11/2026 el líder informó que Manuela y Diego tienen toda la disponibilidad para completar sus actividades. Se mantiene el objetivo operativo de completar las seis HU y sus revisiones; la disponibilidad no se considera un bloqueo comunicado. El líder no reportó cantidades de horas por integrante ni reservas cuantificadas; por tanto no se calcula capacidad neta, no se iguala a las 48,5 h estimadas inicialmente ni se acredita una Sprint Planning retrospectiva. La comparación numérica de capacidad y esfuerzo exigida en guía EV05 p. 20 queda sin evidencia suficiente. Priorizar ajustes, revisiones, preparación y entrega, y reservar espacio para coordinación externa cuando se retome.
+
+
+**02/12/2026:** el líder confirma entrega el 03/12. Se prioriza completar ajustes, revisión y consolidación; no se dispone de horas netas cuantificadas. Grupo 3 sin solicitudes/enlaces recibidos; mantener pendiente y comunicar impedimento si persiste.

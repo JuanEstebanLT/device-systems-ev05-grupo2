@@ -1,14 +1,14 @@
 # Sustentación individual · Juan Esteban Lezcano Tejada · EV05
 
-Material de estudio y práctica oral, no acta de evaluación. Fuentes: fichas HU-007 pp. 14–15 y HU-026 pp. 54–55, artefactos de autoría fijados a SHA, guía EV05 pp. 20–23. Corte 30/11/2026. Actualizar estados antes de sustentar.
+Material de estudio y práctica oral, no acta de evaluación. Fuentes: fichas HU-007 pp. 14–15 y HU-026 pp. 54–55, artefactos de autoría fijados a SHA, guía EV05 pp. 20–23. Corte 02/12/2026. Actualizar estados antes de sustentar.
 
 ## Apertura sugerida (45 segundos)
 
-Mi responsabilidad fue coordinar el repositorio y el tablero, diseñar HU-007 y HU-026, consolidar la matriz general y preparar la Sprint Review. Mis dos PR de autoría son [#14](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/14) y [#15](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/15). Diseñé 23 casos y 23 scripts, con 50 variantes ficticias. De mis 12 CA, 9 tienen recorrido completo propuesto y 3 parcial: 75 % de cobertura completa propuesta y 100 % de asociación documental. No se han ejecutado pruebas. Mi revisión interna de HU-027 está en [PR #25](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/25#pullrequestreview-6118610501), y dejé cambios solicitados en [PR #19](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/19). Falta aprobación externa del Grupo 1.
+Mi responsabilidad fue coordinar el repositorio y el tablero, diseñar HU-007 y HU-026, consolidar la matriz general y preparar la Sprint Review. Mis dos PR de autoría son [#14](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/14) y [#15](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/15). Diseñé 23 casos y 23 scripts, con 50 variantes ficticias. De mis 12 CA, 9 tienen recorrido completo propuesto y 3 parcial: 75 % de cobertura completa propuesta y 100 % de asociación documental. No se han ejecutado pruebas. Mi revisión interna de HU-027 está en [PR #25](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/25#pullrequestreview-6118610501), y dejé cambios solicitados en [PR #19](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/19). HU-007 v0.6 tiene aprobación externa de Emmanuel Villa; HU-026 aún requiere revisión externa.
 
 ## HU-007 — Presentar navegación según permisos
 
-[Issue #3](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/3) · [PR #14](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/14) · [Matriz](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/4320634a05371c6a2df62b1ab137e5f53dde4d32/historias-de-usuario/HU-007/02_Implementacion/2.2_Matriz_de_trazabilidad.md) · [Técnicas](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/4320634a05371c6a2df62b1ab137e5f53dde4d32/historias-de-usuario/HU-007/01_Preparacion/1.3_Tipos_y_tecnicas_de_prueba.md).
+[Issue #3](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/issues/3) · [PR #14](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/14) · [Matriz](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/78c483179d6b4d581f980f7baff43079dd91d816/historias-de-usuario/HU-007/02_Implementacion/2.2_Matriz_de_trazabilidad.md) · [Técnicas](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/78c483179d6b4d581f980f7baff43079dd91d816/historias-de-usuario/HU-007/01_Preparacion/1.3_Tipos_y_tecnicas_de_prueba.md).
 
 El objetivo es que cada perfil tenga las opciones de navegación que le corresponden, sin que ocultar una opción permita eludir autorización. Usé caja negra y tabla de decisión para sesión y rol, partición de equivalencia para perfiles, transición de estados para ingreso/cierre y valores límite 0 frente a 1 préstamo asociado para eliminación (HU-017). Un préstamo devuelto sigue siendo historial: no debe eliminarse el equipo.
 
@@ -24,9 +24,9 @@ El objetivo es que cada perfil tenga las opciones de navegación que le correspo
 
 13 casos/scripts, 31 variantes, 6/7 completos propuestos (85,7 %), 1 parcial. RNF-002 autorización, RNF-004 teclado, RNF-005 computador/móvil. Regla 28 es restricción adicional, no octavo CA.
 
-**Ejemplo oral:** en INT-NAV-009, una cuenta U01 intenta abrir la dirección de edición de E00. Espero Acceso denegado, ausencia de formulario y sesión vigente; comparo E00 mediante S01 o A01 en sesión separada con la instantánea previa. No afirmo una respuesta HTTP ni URL específica. [Script](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/4320634a05371c6a2df62b1ab137e5f53dde4d32/historias-de-usuario/HU-007/02_Implementacion/2.5_Scripts_de_prueba/SCR-INT-NAV-009.md).
+**Ejemplo oral:** en INT-NAV-009, una cuenta U01 intenta abrir la dirección de edición de E00. Espero Acceso denegado, ausencia de formulario y sesión vigente; comparo E00 mediante S01 o A01 en sesión separada con la instantánea previa. No afirmo una respuesta HTTP ni URL específica. [Script](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/blob/78c483179d6b4d581f980f7baff43079dd91d816/historias-de-usuario/HU-007/02_Implementacion/2.5_Scripts_de_prueba/SCR-INT-NAV-009.md).
 
-**Cambio real:** Manuela identificó la omisión de regla 28. Incorporé su verificación en INT-NAV-004, script, datos y matriz; v0.5 aprobada internamente en PR #14, 30/11. No reemplaza la revisión externa.
+**Cambio real:** Manuela identificó la omisión de regla 28. Incorporé su verificación en INT-NAV-004, script, datos y matriz; v0.5 aprobada internamente en PR #14, 30/11. El 02/12 Emmanuel Villa aprobó v0.6 tras concretar el rechazo observable de 009, añadir campo de dirección y restauración de E00. No se ha ejecutado ninguna prueba.
 
 ## HU-026 — Consultar información del servicio
 

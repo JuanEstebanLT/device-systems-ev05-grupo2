@@ -10,7 +10,7 @@ Preparar resumen por criterio: HU, criterio, riesgo, casos vinculados y cobertur
 | [Matriz CSV](Matriz_general_de_trazabilidad.csv) | Datos filtrables (UTF-8 con BOM, separador punto y coma). |
 | [Resumen de cobertura](Resumen_de_cobertura.md) | Métricas provisionales, vacíos y seguimiento. |
 
-Corte 30/11/2026, v0.4: seis bancos publicados en PR, 33 CA asociados, 20 completos propuestos y 13 parciales; 94 casos/scripts, cero ejecutados. Las fuentes fijadas a SHA no son diseños integrados ni aprobados por Grupo 1. La preparación del recorrido, acta y retrospectiva corresponde al issue #12 y PR #18.
+Corte 02/12/2026, v0.5: seis bancos publicados, 33 CA asociados (20 completos propuestos y 13 parciales), 94 pares caso/script, 138 datos y cero ejecutados. HU-007 y HU-008 aprobadas externamente; cuatro HU pendientes de confirmación o ajuste. PR #18 y #27 integrados; actualizar al cierre.
 
 [Guion](Guion_Sprint_Review.md) · [Recorrido](Recorrido_de_casos.md) · [Acta](Acta_de_Sprint_Review.md) · [Retrospectiva](Retrospectiva_Sprint_1.md) · [Índice de entrega](../documentacion/Indice_entrega_EV05.md).
 

@@ -1,19 +1,25 @@
-# Seguimiento de cierre interno · EV05 · 30/11/2026
+# Seguimiento de cierre EV05 · 02/12/2026
 
-| Control de guía | Evidencia | Estado |
+Entrega 03/12/2026 según líder, comunicado 02/12; hora y agenda de Classroom por verificar. Fuente: GA-220501096-05, EV05 pp. 19–22.
+
+| HU | PR | Banco vigente al corte | Revisor externo registrado | Estado |
+|---|---|---|---|---|
+| HU-007 | [#14](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/14) | [78c4831](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/tree/78c483179d6b4d581f980f7baff43079dd91d816/historias-de-usuario/HU-007) | @EmmanuelVilla12 | Aprobada externamente (v0.6); merge pendiente |
+| HU-008 | [#24](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/24) | [46df7cd](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/tree/46df7cd2ba85fffc2d59e20dd05896d18e597880/historias-de-usuario/HU-008) | @EmmanuelVilla12 | Aprobada externamente (v0.4); merge pendiente |
+| HU-025 | [#19](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/19) | [52c88ae](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/tree/52c88ae22238881009da451299be623fea419bdf/historias-de-usuario/HU-025) | @EmmanuelVilla12 | Cambios externos solicitados; Diego corrige |
+| HU-026 | [#15](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/15) | [27338da](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/tree/27338dade17cc0198bb60ecd3bfd365cd0bdb61e/historias-de-usuario/HU-026) | Grupo 1: por confirmar | Aprobada internamente v0.4; revisión externa pendiente |
+| HU-027 | [#25](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/25) | [759feaf](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/tree/759feaf31efe88b52cb5b954810bcc3929cd1360/historias-de-usuario/HU-027) | Grupo 1: por confirmar | Aprobada internamente v0.2; revisión externa pendiente |
+| HU-029 | [#20](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/20) | [c95725b](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/tree/c95725be5452060bf6f4ee37bf3ccb7265ddc2f6/historias-de-usuario/HU-029) | @emanuelcastanoespinoza-creator | Cambios externos solicitados; Diego corrige |
+
+| Control | Evidencia | Estado |
 |---|---|---|
-| Organización, asignaciones, DoR y DoD | PR #16 integrado; archivos 00_Organizacion | Preparados; confirmar acuerdos reales |
-| Planificación | Sprint_1 y 6 estimaciones (48,5 h iniciales) | Disponibilidad operativa comunicada por líder para Manuela y Diego; horas netas y saldo no cuantificados |
-| Publicación individual | PR #14/15/19/20/24/25 | Seis de seis publicados; ningún banco integrado |
-| Trazabilidad general | [PR #17](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/17) | Integrado en main; 33 asociados, 20 completos propuestos, 13 parciales; actualizar SHA de Manuela en próximo corte |
-| Presentación | [PR #18](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/18) | Integrado en main como preparación; ensayo/eventos pendientes |
-| Revisión interna | #14 Manuela aprobó v0.5; #15 confirmación pendiente; #19/20 ajustes; #25 aprobado internamente; #24 Diego revisa | En curso |
-| Preguntas técnicas | [25 PA consolidadas](../Sprint_1/Preguntas_al_Product_Owner.md) | Respuestas pendientes |
-| Dashboard | [Project #8](https://github.com/users/JuanEstebanLT/projects/8) | Verificado por líder: 4 pendientes, 1 en curso, 8 en revisión, 0 hechos; no marcar Hecho por publicación |
-| Estructura final por módulo | [Plan](Plan_de_migracion_HU.md) | Migración coordinada pendiente |
-| Revisión entre grupos | Grupo 1 aprueba nuestras 6 HU; Grupo 2 revisa 6 del Grupo 3 | Coordinación en pausa por decisión del líder; requisito obligatorio |
-| Entrega | Repo, Project, índice, PR de autoría y al menos una revisión por aprendiz | Pendiente integración y accesos |
+| Organización y planificación | PR #16 y #26 integrados | Documentos preparados; capacidad cuantitativa y acuerdos reales no acreditados |
+| Bancos | 6 x 21 archivos base; 94 pares caso/script; 138 registros CSV estructuralmente válidos | Publicados; no integrados al corte |
+| Matriz e índice | #17 y #27 integrados; actualización de corte en esta rama | 33/33 asociados, 20 completos propuestos, 13 parciales; no ejecutados |
+| Calidad | [Informe transversal](../gestion/Informe_QA_EV05.md) | Corte documental; falta confirmación final de responsable #10 |
+| Grupo 3 | #21–23 | Bloqueado por ausencia de solicitudes/enlaces, según líder; comunicar impedimento al instructor si persiste. No equivale a exoneración |
+| Project | [Project #8](https://github.com/users/JuanEstebanLT/projects/8) | Última comprobación directa del líder 30/11: 4 pendientes, 1 en curso, 8 en revisión, 0 hechos; actualizar/verificar al cierre |
+| Migración | [Plan](Plan_de_migracion_HU.md) | Tras integrar bancos aprobados; enlaces definitivos pendientes |
+| Sprint Review | #18 y #27 integrados; guion, ensayo, acta y retrospectiva | Preparación disponible; sesiones/acuerdos reales pendientes |
 
-Fuente: GA-220501096-05, EV05 pp. 17–23. Fechas reportadas por Manuela en Classroom: 02/12 23:59 y 03/12 14:30, no cotejadas directamente. Los 15 minutos del PDF de Review se mantienen con extensión opcional. No se acredita ejecución ni retrospectiva real.
-
-**Pendientes de seguimiento del líder:** revisar correcciones sin modificar ramas de autoría; actualizar matriz y guion tras cada cambio; verificar enlace de PR y estados del Project; coordinar migración, capacidad y revisiones. Si se subdividen actividades de análisis, diseño y revisión dentro de una HU, la guía p. 20 requiere issues de tarea enlazadas y asignadas en el Project. No duplicar tareas sin acordar reparto.
+El cierre operativo se concentra en revisiones, integración y sincronización. No inventar horas, respuestas del PO, ejecuciones, acuerdos ni revisión saliente. Comprobar acceso del instructor y confirmar nomenclatura de módulos. [Índice](../documentacion/Indice_entrega_EV05.md).
