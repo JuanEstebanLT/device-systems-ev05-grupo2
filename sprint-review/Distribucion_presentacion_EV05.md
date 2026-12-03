@@ -55,6 +55,6 @@ Referencias: GA-220501096-05, EV05 pp. 19–22; Sprint Review Cliente: Diseño d
 
 ## Pendiente antes de aprobar el material
 
-- Incorporar los archivos editables PowerPoint y Word a esta rama y verificar apertura y enlaces.
+- Archivos incorporados: [PowerPoint](EV05_Equipo2_Sprint_Review.pptx) y [Word](EV05_Equipo2_Guion_Sprint_Review.docx). Estructura interna comprobada; verificar apertura y concordancia durante la revisión formal.
 - Ensayo real, verificación de permisos del instructor y duración de Classroom.
 - Mantener #12 abierto hasta Review, acuerdos y retrospectiva reales.
