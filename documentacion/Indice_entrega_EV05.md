@@ -1,6 +1,6 @@
 # Índice de entrega EV05 · Device Systems · Equipo 2
 
-**Corte:** 02/12/2026. **Entrega:** 03/12/2026 según líder; hora por confirmar. Fuente: GA-220501096-05, EV05 pp. 19–22. Cierre de revisión cruzada e integración de HU; estructura definitiva preparada en la rama de cierre, sin resultados de ejecución.
+**Corte:** 02/12/2026. **Entrega:** 03/12/2026 según líder; hora por confirmar. Fuente: GA-220501096-05, EV05 pp. 19–22. Cierre de revisión cruzada e integración de HU; estructura definitiva integrada en main, sin resultados de ejecución.
 
 [Repositorio](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2) · [README](../README.md) · [Project #8](https://github.com/users/JuanEstebanLT/projects/8) · [Organización](../00_Organizacion/) · [Sprint 1](../Sprint_1/) · [Informe QA](../gestion/Informe_QA_EV05.md) · [Matriz general](../sprint-review/Matriz_general_de_trazabilidad.md) · [CSV](../sprint-review/Matriz_general_de_trazabilidad.csv) · [Resumen](../sprint-review/Resumen_de_cobertura.md) · [Guion](../sprint-review/Guion_Sprint_Review.md) · [Recorrido](../sprint-review/Recorrido_de_casos.md) · [Acta](../sprint-review/Acta_de_Sprint_Review.md) · [Retrospectiva](../sprint-review/Retrospectiva_Sprint_1.md).
 
@@ -41,8 +41,9 @@
 - [x] Seis bancos y aprobaciones externas integrados.
 - [x] PR de documentación #28 integrado.
 - [x] Migración por módulo de 316 archivos y validación de los seis CSV.
-- [ ] Revisión e integración del PR de cierre; validar enlaces definitivos desde main.
-- [ ] Actualizar issues y Project, comprobar acceso instructor.
-- [ ] Grupo 3: esperar solicitudes; informar impedimento si persiste, sin exoneración asumida.
+- [x] [PR #29](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/29) aprobado e integrado en main; enlaces de las seis HU actualizados en los issues.
+- [x] Issues y Project sincronizados: 9 de 13 cerrados, #12 en curso, #21–23 pendientes.
+- [ ] Comprobar acceso del instructor.
+- [ ] Grupo 3: revisión aplazada por decisión del líder; informar al instructor, sin exoneración asumida.
 - [ ] Ensayo, Sprint Review y retrospectiva con acuerdos reales.
 - [ ] Registrar respuestas PO y capacidad cuantitativa si existen evidencias.
