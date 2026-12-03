@@ -2,6 +2,12 @@
 
 Diseño y gestión de pruebas de software — SENA.
 
+## Estado definitivo
+
+Cierre al 03/12/2026: 13/13 issues cerrados como completados y Project #8 en Hecho (captura del líder). Sprint Review realizada con valoración favorable sin observaciones; entrega final en Classroom confirmada por el líder. [PR #32](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/32) aprobado por Manuela e integrado en main ([a9d1645](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/a9d16452350b13ec5d04c4b047317486c7d7db92)). No se acredita ejecución de pruebas, respuesta a las preguntas abiertas, acceso efectivo desde la cuenta del instructor ni calificación.
+
+[Presentación final](sprint-review/EV05_Equipo2_Sprint_Review.pptx) · [Acta](sprint-review/Acta_de_Sprint_Review.md) · [Retrospectiva](sprint-review/Retrospectiva_Sprint_1.md).
+
 ## Objetivo y alcance
 
 Diseñar pruebas trazables a las historias de usuario de Device Systems, documentar escenarios, datos, casos y scripts, revisar los artefactos entre pares y presentar el diseño al cliente. La entrega corresponde al diseño de pruebas; no implica resultados de ejecución observados.
@@ -81,7 +87,7 @@ Las seis HU están organizadas por módulo de origen en carpetas `Proceso_Prueba
 
 ## Cierre de revisiones externas · 02/12/2026
 
-Corte 02/12/2026, 22:21 COT: las seis HU tienen aprobación externa y fueron integradas en main. 33 CA asociados, 20 completos propuestos y 13 parciales; 94 casos, 94 scripts y 138 registros CSV en el corte estructural anterior. No se acredita ejecución, aceptación del producto ni respuesta del PO. Grupo 3: sin solicitudes/enlaces según líder; mantener #21–23 pendientes y comunicar al instructor si persiste. Entrega 03/12/2026 según líder; hora por verificar.
+Corte 02/12/2026, 22:21 COT: las seis HU tienen aprobación externa y fueron integradas en main. 33 CA asociados, 20 completos propuestos y 13 parciales; 94 casos, 94 scripts y 138 registros CSV en el corte estructural anterior. No se acredita ejecución, aceptación del producto ni respuesta del PO. Este párrafo corresponde al corte histórico del 02/12. Las seis revisiones al Grupo 3 se completaron el 03/12; issues #21–23 cerrados.
 
 | HU | PR | Revisor externo | SHA aprobado | Merge | Banco integrado |
 |---|---|---|---|---|---|
@@ -92,4 +98,4 @@ Corte 02/12/2026, 22:21 COT: las seis HU tienen aprobación externa y fueron int
 | HU-027 | [#25](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/25) | @esneiderj159-ai | [759feaf](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/759feaf31efe88b52cb5b954810bcc3929cd1360) | [82cf1f2](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/82cf1f2a15f4c552be6740ded8f253d545f18a08) | [Carpeta](03_Prestamos_y_experiencia/Proceso_Pruebas_HU-027_Conservar_los_filtros_en_la_direccion) |
 | HU-029 | [#20](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/20) | @emanuelcastanoespinoza-creator | [3c2f8d9](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/3c2f8d958c83a1716aeedf168e4c3121d3d6cdf1) | [5e806b7](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/5e806b71cec7572af15c86a25d81b2c1a9d55347) | [Carpeta](03_Prestamos_y_experiencia/Proceso_Pruebas_HU-029_Informar_el_estado_de_los_listados) |
 
-[Índice de entrega](documentacion/Indice_entrega_EV05.md) · [Matriz general](sprint-review/Matriz_general_de_trazabilidad.md) · [Informe QA](gestion/Informe_QA_EV05.md) · [Sprint Review](sprint-review/README.md). Migración de 316 archivos aprobada en [PR #29](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/29) e integrada en [main](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/df90261335e68d0f18623da065ee2c333203160d). Project #8 sincronizado: nueve issues cerrados, #12 en curso y #21–23 pendientes (captura del líder, 02/12/2026). Acceso del instructor aún por comprobar.
+[Índice de entrega](documentacion/Indice_entrega_EV05.md) · [Matriz general](sprint-review/Matriz_general_de_trazabilidad.md) · [Informe QA](gestion/Informe_QA_EV05.md) · [Sprint Review](sprint-review/README.md). Migración de 316 archivos aprobada en [PR #29](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/29) e integrada en [main](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/df90261335e68d0f18623da065ee2c333203160d). Estado final: 13/13 issues cerrados; el acceso efectivo del instructor sigue sin comprobación independiente.

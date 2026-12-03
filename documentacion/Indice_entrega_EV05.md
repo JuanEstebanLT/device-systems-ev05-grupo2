@@ -1,6 +1,6 @@
 # Índice de entrega EV05 · Device Systems · Equipo 2
 
-**Corte:** 02/12/2026. **Entrega:** 03/12/2026 según líder; hora por confirmar. Fuente: GA-220501096-05, EV05 pp. 19–22. Cierre de revisión cruzada e integración de HU; estructura definitiva integrada en main, sin resultados de ejecución.
+**Corte de cierre:** 03/12/2026. **Entrega:** confirmada por el líder; hora exacta no registrada. Fuente: GA-220501096-05, EV05 pp. 19–22. Cierre de revisión cruzada e integración de HU; estructura definitiva integrada en main, sin resultados de ejecución.
 
 [Repositorio](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2) · [README](../README.md) · [Project #8](https://github.com/users/JuanEstebanLT/projects/8) · [Organización](../00_Organizacion/) · [Sprint 1](../Sprint_1/) · [Informe QA](../gestion/Informe_QA_EV05.md) · [Matriz general](../sprint-review/Matriz_general_de_trazabilidad.md) · [CSV](../sprint-review/Matriz_general_de_trazabilidad.csv) · [Resumen](../sprint-review/Resumen_de_cobertura.md) · [Guion](../sprint-review/Guion_Sprint_Review.md) · [Recorrido](../sprint-review/Recorrido_de_casos.md) · [Acta](../sprint-review/Acta_de_Sprint_Review.md) · [Retrospectiva](../sprint-review/Retrospectiva_Sprint_1.md).
 
@@ -38,7 +38,7 @@
 
 ## Material de sustentación
 
-[Presentación PowerPoint](../sprint-review/EV05_Equipo2_Sprint_Review.pptx) · [Guion Word](../sprint-review/EV05_Equipo2_Guion_Sprint_Review.docx) · [Distribución por diapositiva](../sprint-review/Distribucion_presentacion_EV05.md). Material preparado para revisión; no acredita una sesión realizada.
+[Presentación PowerPoint](../sprint-review/EV05_Equipo2_Sprint_Review.pptx) · [Guion Word](../sprint-review/EV05_Equipo2_Guion_Sprint_Review.docx) · [Distribución por diapositiva](../sprint-review/Distribucion_presentacion_EV05.md). PowerPoint final de 14 diapositivas integrado en PR #32; guion Word de preparación histórica. Las notas del PPTX son la referencia definitiva de la exposición.
 
 ## Cierre de entrega
 
@@ -46,8 +46,11 @@
 - [x] PR de documentación #28 integrado.
 - [x] Migración por módulo de 316 archivos y validación de los seis CSV.
 - [x] [PR #29](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/29) aprobado e integrado en main; enlaces de las seis HU actualizados en los issues.
-- [x] Issues y Project sincronizados: 12 de 13 cerrados; solo #12 (Sprint Review) en curso.
+- [x] Issues y Project sincronizados: 13 de 13 cerrados y en Hecho.
 - [ ] Comprobar acceso del instructor.
 - [x] Grupo 3: Revisión saliente al Grupo 3 completada el 03/12/2026: seis PR aprobados (#7 y #11 por Juan Esteban, #10 y #12 por Manuela, #8 y #9 por Diego) e integrados por el Grupo 3; issues #21–23 cerrados.
-- [ ] Ensayo, Sprint Review y retrospectiva con acuerdos reales.
+- [x] Sprint Review realizada, acta y retrospectiva MEJ-01 aprobadas e integradas en PR #32; entrega final confirmada.
+- [ ] Ensayo colectivo no acreditado por separado.
 - [ ] Registrar respuestas PO y capacidad cuantitativa si existen evidencias.
+
+Cierre al 03/12/2026: 13/13 issues cerrados como completados y Project #8 en Hecho (captura del líder). Sprint Review realizada con valoración favorable sin observaciones; entrega final en Classroom confirmada por el líder. [PR #32](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/32) aprobado por Manuela e integrado en main ([a9d1645](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/a9d16452350b13ec5d04c4b047317486c7d7db92)). No se acredita ejecución de pruebas, respuesta a las preguntas abiertas, acceso efectivo desde la cuenta del instructor ni calificación.

@@ -1,6 +1,8 @@
 # Guion de Sprint Review · EV05 · Equipo 2
 
-**Versión:** 0.6 · 02/12/2026 · Propuesta para ensayo y revisión del equipo.
+**Versión:** 0.6 · 02/12/2026 · Guion histórico de preparación. No corresponde al reparto final de 14 diapositivas.
+
+**Referencia definitiva:** [PowerPoint final](EV05_Equipo2_Sprint_Review.pptx) y [distribución actualizada](Distribucion_presentacion_EV05.md). Cierre al 03/12/2026: 13/13 issues cerrados como completados y Project #8 en Hecho (captura del líder). Sprint Review realizada con valoración favorable sin observaciones; entrega final en Classroom confirmada por el líder. [PR #32](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/32) aprobado por Manuela e integrado en main ([a9d1645](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/a9d16452350b13ec5d04c4b047317486c7d7db92)). No se acredita ejecución de pruebas, respuesta a las preguntas abiertas, acceso efectivo desde la cuenta del instructor ni calificación.
 **Duración base:** 15 minutos, según PDF del instructor (p. 2: 2 + 6 + 5 + 2). Manuela reportó 20 minutos por equipo en Classroom y entrega de Review el 03/12/2026 a las 14:30 (PR #16 y #18); falta cotejo directo. Extensión opcional solo si se confirma.
 **Alcance:** diseño de pruebas; no demostración de ejecución ni aprobación del producto.
 
@@ -51,4 +53,4 @@ Mantener apertura 00–02 y HU-007 02–08; 08–13 Diego explica HU-029 y riesg
 
 ## Evidencia externa confirmada para el diálogo
 
-El 02/12 Emmanuel Villa verificó y aprobó [PR #14](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/14): antes, el paso 2 de SCR-INT-NAV-009 decía «Se aplica control de rol»; en v0.6 espera Acceso denegado y formulario ausente, registra la dirección de prueba y explicita restauración de E00 después de 005. Mostrar [commit 78c4831](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/78c483179d6b4d581f980f7baff43079dd91d816) y aprobación en el PR. Elegir este cambio como evidencia principal; la regla 28 queda como antecedente interno. La sesión y los acuerdos aún no se han realizado. Entrega 03/12 según líder, horario de Classroom por confirmar.
+El 02/12 Emmanuel Villa verificó y aprobó [PR #14](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/pull/14): antes, el paso 2 de SCR-INT-NAV-009 decía «Se aplica control de rol»; en v0.6 espera Acceso denegado y formulario ausente, registra la dirección de prueba y explicita restauración de E00 después de 005. Mostrar [commit 78c4831](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2/commit/78c483179d6b4d581f980f7baff43079dd91d816) y aprobación en el PR. Elegir este cambio como evidencia principal; la regla 28 queda como antecedente interno. Este era el estado de preparación. Consultar el [acta definitiva](Acta_de_Sprint_Review.md) para el resultado real.
